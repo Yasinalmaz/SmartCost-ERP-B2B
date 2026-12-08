@@ -145,7 +145,7 @@ class _PanelKarti extends StatelessWidget {
             Expanded(
               child: Text(baslik, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: lacivert)),
             ),
-            if (eylem != null) eylem!,
+            ?eylem,
           ]),
           const SizedBox(height: 14),
           child,

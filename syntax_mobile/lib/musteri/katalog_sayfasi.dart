@@ -6,9 +6,10 @@ import '../tema.dart';
 import 'urun_detay.dart';
 
 class KatalogSayfasi extends StatefulWidget {
-  const KatalogSayfasi({super.key, required this.arama, required this.akilliSiparisAc});
+  const KatalogSayfasi({super.key, required this.arama, required this.akilliSiparisAc, required this.ozelOlcuAc});
   final ValueNotifier<String> arama;
   final VoidCallback akilliSiparisAc;
+  final VoidCallback ozelOlcuAc;
 
   @override
   State<KatalogSayfasi> createState() => _KatalogSayfasiState();
@@ -94,7 +95,7 @@ class _KatalogSayfasiState extends State<KatalogSayfasi> {
                 padding: EdgeInsets.fromLTRB(genis ? 16 : 16, 24, genis ? 32 : 16, 0),
                 sliver: SliverList.list(children: [
                   if (_kategori.isEmpty && widget.arama.value.isEmpty) ...[
-                    _Afis(akilliSiparisAc: widget.akilliSiparisAc),
+                    _Afis(akilliSiparisAc: widget.akilliSiparisAc, ozelOlcuAc: widget.ozelOlcuAc),
                     const SizedBox(height: 24),
                   ],
                   if (!genis) ...[
@@ -179,8 +180,9 @@ class _KatalogSayfasiState extends State<KatalogSayfasi> {
 
 // ---------------------------------------------------------------- vitrin afişi
 class _Afis extends StatelessWidget {
-  const _Afis({required this.akilliSiparisAc});
+  const _Afis({required this.akilliSiparisAc, required this.ozelOlcuAc});
   final VoidCallback akilliSiparisAc;
+  final VoidCallback ozelOlcuAc;
 
   @override
   Widget build(BuildContext context) {
@@ -204,12 +206,23 @@ class _Afis extends StatelessWidget {
               style: TextStyle(color: Colors.white.withValues(alpha: 0.75), height: 1.5),
             ),
             const SizedBox(height: 20),
-            FilledButton.icon(
-              style: FilledButton.styleFrom(backgroundColor: vurgu),
-              onPressed: akilliSiparisAc,
-              icon: const Icon(Icons.auto_awesome),
-              label: const Text('Akıllı Sipariş Oluştur'),
-            ),
+            Wrap(spacing: 12, runSpacing: 10, children: [
+              FilledButton.icon(
+                style: FilledButton.styleFrom(backgroundColor: vurgu),
+                onPressed: akilliSiparisAc,
+                icon: const Icon(Icons.auto_awesome),
+                label: const Text('Akıllı Sipariş Oluştur'),
+              ),
+              OutlinedButton.icon(
+                style: OutlinedButton.styleFrom(
+                  foregroundColor: Colors.white,
+                  side: const BorderSide(color: Colors.white54),
+                ),
+                onPressed: ozelOlcuAc,
+                icon: const Icon(Icons.design_services_outlined),
+                label: const Text('Özel Ölçü Tasarla'),
+              ),
+            ]),
           ]),
         ),
         if (MediaQuery.sizeOf(context).width > 1000) ...[

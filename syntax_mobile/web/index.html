@@ -29,7 +29,7 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>syntax_mobile</title>
+  <title>SmartCost B2B</title>
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
@@ -41,6 +41,13 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
+  <script>
+    // "localhost:5000//#/yonetim" gibi çift eğik çizgili adresler Flutter'ın yönlendiricisini bozar; uygulama yüklenmeden düzeltilir.
+    if (/^\/{2,}/.test(window.location.pathname)) {
+      var yol = '/' + window.location.pathname.replace(/^\/+/, '');
+      window.history.replaceState(null, '', yol + window.location.search + window.location.hash);
+    }
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

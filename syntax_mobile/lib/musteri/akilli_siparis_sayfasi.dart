@@ -15,6 +15,19 @@ class AkilliSiparisSayfasi extends StatefulWidget {
 
 class _Bulunan {
   _Bulunan(this.urun) : adet = urun['adet'] as int;
+
+  /// Katalogda olmayan ölçü (ör. "golden yatak 175x210") -> özel ölçü motorunun sonucu
+  _Bulunan.ozel(Map<String, dynamic> sonuc)
+      : urun = {
+          'urun_adi': sonuc['urun_adi'],
+          'kategori': 'OZEL URETIM',
+          'fiyat': (sonuc['fiyat'] as Map<String, dynamic>)['birim_fiyat'],
+          'stok': null,
+          'ozel': sonuc['spec'],
+          'ozel_detay': sonuc,
+          'kaynak_metin': sonuc['kaynak_metin'],
+        },
+        adet = (sonuc['adet'] as num).toInt();
   final Map<String, dynamic> urun;
   int adet;
   bool secili = true;
@@ -49,6 +62,7 @@ class _AkilliSiparisSayfasiState extends State<AkilliSiparisSayfasi> {
       setState(() {
         _bulunanlar = [
           for (final k in cevap['kalemler'] as List<dynamic>) _Bulunan(k as Map<String, dynamic>),
+          for (final o in (cevap['ozel_kalemler'] as List<dynamic>? ?? [])) _Bulunan.ozel(o as Map<String, dynamic>),
         ];
         _anlasilmayan = (cevap['anlasilmayan'] as List<dynamic>).cast<String>();
       });
@@ -224,8 +238,9 @@ class _BulunanSatiri extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final u = bulunan.urun;
-    final stok = u['stok'] as int;
-    final yetersiz = bulunan.adet > stok;
+    final stok = u['stok'] as int?;
+    final ozel = u['ozel'] != null;
+    final yetersiz = stok != null && bulunan.adet > stok;
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
       child: Row(children: [
@@ -250,7 +265,12 @@ class _BulunanSatiri extends StatelessWidget {
             Row(children: [
               Text('${tl(u['fiyat'] as num)} / adet', style: const TextStyle(fontSize: 13)),
               const SizedBox(width: 10),
-              if (yetersiz) Rozet('Stok yetersiz ($stok)', renk: kirmizi) else StokRozeti(stok),
+              if (ozel)
+                const Rozet('Özel ölçü – size özel fiyat', renk: vurgu, ikon: Icons.design_services_outlined)
+              else if (yetersiz)
+                Rozet('Stok yetersiz ($stok)', renk: kirmizi)
+              else
+                StokRozeti(stok ?? 0),
             ]),
           ]),
         ),

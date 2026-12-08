@@ -7,6 +7,7 @@ class SepetSatiri {
   SepetSatiri(this.urun, this.adet);
 
   /// Sunucudan gelen ürün bilgisi: id, urun_adi, kategori, ebat, fiyat, stok ...
+  /// Özel ölçü ürünlerinde ayrıca 'ozel' (ölçü tanımı) ve 'ozel_detay' (fiyatlama sonucu) bulunur.
   final Map<String, dynamic> urun;
   int adet;
 
@@ -14,13 +15,15 @@ class SepetSatiri {
   String get ad => urun['urun_adi'] as String;
   String get kategori => (urun['kategori'] ?? '') as String;
   double get fiyat => (urun['fiyat'] as num).toDouble();
-  int get stok => urun['stok'] as int;
+  bool get ozel => urun['ozel'] != null;
+  int get stok => ozel ? 1000000 : (urun['stok'] as int);
   double get tutar => fiyat * adet;
-  bool get stokYetersiz => adet > stok;
+  bool get stokYetersiz => !ozel && adet > stok;
 }
 
 class Sepet extends ChangeNotifier {
   final List<SepetSatiri> satirlar = [];
+  int _ozelSayac = 0;
 
   /// Akıllı siparişten gelindiyse müşterinin yazdığı orijinal metin.
   String talep = '';
@@ -34,6 +37,13 @@ class Sepet extends ChangeNotifier {
   bool get stokSorunuVar => satirlar.any((s) => s.stokYetersiz);
 
   void ekle(Map<String, dynamic> urun, int adet) {
+    if (urun['ozel'] != null) {
+      // her özel ölçü ayrı satırdır; negatif kimlik katalog ürünleriyle çakışmaz
+      _ozelSayac++;
+      satirlar.add(SepetSatiri({...urun, 'id': -_ozelSayac}, adet));
+      notifyListeners();
+      return;
+    }
     final i = satirlar.indexWhere((s) => s.id == urun['id']);
     if (i >= 0) {
       satirlar[i].adet += adet;
@@ -41,6 +51,18 @@ class Sepet extends ChangeNotifier {
       satirlar.add(SepetSatiri(urun, adet));
     }
     notifyListeners();
+  }
+
+  /// /ozel-olcu/analiz veya /ozel-olcu/fiyatla sonucunu sepete ekler.
+  void ozelEkle(Map<String, dynamic> sonuc, int adet) {
+    ekle({
+      'urun_adi': sonuc['urun_adi'],
+      'kategori': 'OZEL URETIM',
+      'fiyat': (sonuc['fiyat'] as Map<String, dynamic>)['birim_fiyat'],
+      'stok': null,
+      'ozel': sonuc['spec'],
+      'ozel_detay': sonuc,
+    }, adet);
   }
 
   void adetAyarla(int id, int adet) {
@@ -63,8 +85,9 @@ class Sepet extends ChangeNotifier {
     notifyListeners();
   }
 
-  List<Map<String, int>> get istekKalemleri => [
-        for (final s in satirlar) {'urun_id': s.id, 'adet': s.adet},
+  List<Map<String, Object?>> get istekKalemleri => [
+        for (final s in satirlar)
+          if (s.ozel) {'ozel': s.urun['ozel'], 'adet': s.adet} else {'urun_id': s.id, 'adet': s.adet},
       ];
 }
 

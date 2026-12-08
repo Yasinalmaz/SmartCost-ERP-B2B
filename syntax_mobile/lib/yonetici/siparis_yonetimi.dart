@@ -218,8 +218,15 @@ Future<void> siparisDetayGoster(BuildContext context, Map<String, dynamic> s) {
             for (final k in kalemler)
               Padding(
                 padding: const EdgeInsets.symmetric(vertical: 5),
-                child: Row(children: [
-                  Expanded(child: Text(k['urun_adi'] as String)),
+                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Expanded(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text(k['urun_adi'] as String),
+                      // üretim için iş emri bilgisi: kesim planı ve malzeme ihtiyacı
+                      if (k['ozel'] == true && k['ozel_detay'] != null)
+                        OzelDetayOzeti(k['ozel_detay'] as Map<String, dynamic>),
+                    ]),
+                  ),
                   SizedBox(width: 60, child: Text('× ${k['adet']}', textAlign: TextAlign.right)),
                   SizedBox(width: 130, child: Text(tl(k['tutar'] as num), textAlign: TextAlign.right)),
                 ]),

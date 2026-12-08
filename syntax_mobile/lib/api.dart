@@ -99,12 +99,20 @@ class Api {
     oturum.value = Kullanici.fromJson(j['kullanici'] as Map<String, dynamic>);
   }
 
-  static Future<void> girisYap(String eposta, String sifre) async =>
-      _oturumAc(await post('/giris', {'eposta': eposta, 'sifre': sifre}));
+  /// Müşteri ve yönetici ayrı uç noktalardan giriş yapar; sunucu yanlış sayfadan gelen hesabı reddeder.
+  static Future<void> girisYap(String eposta, String sifre, {bool yonetici = false}) async =>
+      _oturumAc(await post(yonetici ? '/giris/yonetici' : '/giris/musteri', {'eposta': eposta, 'sifre': sifre}));
 
-  static Future<void> kayitOl(
+  /// Kayıt 1. adım: bilgileri gönderir, sunucu e-postaya 6 haneli doğrulama kodu yollar.
+  /// Dönen sözlük: {eposta, demo, gecerlilik_dk, tekrar_bekleme_sn}. demo=true ise kod backend terminalindedir.
+  static Future<Map<String, dynamic>> kayitKoduGonder(
           {required String eposta, required String sifre, required String adSoyad, required String firma}) async =>
-      _oturumAc(await post('/kayit', {'eposta': eposta, 'sifre': sifre, 'ad_soyad': adSoyad, 'firma': firma}));
+      await post('/kayit/kod-gonder', {'eposta': eposta, 'sifre': sifre, 'ad_soyad': adSoyad, 'firma': firma})
+          as Map<String, dynamic>;
+
+  /// Kayıt 2. adım: kod doğruysa hesap oluşturulur ve oturum açılır.
+  static Future<void> kayitDogrula(String eposta, String kod) async =>
+      _oturumAc(await post('/kayit/dogrula', {'eposta': eposta, 'kod': kod}));
 
   static void cikis() {
     _token = null;

@@ -80,7 +80,8 @@ class _UrunYonetimiState extends State<UrunYonetimi> {
               value: _kategori,
               items: [
                 const DropdownMenuItem(value: '', child: Text('Tüm kategoriler')),
-                for (final e in kategoriBilgileri.entries) DropdownMenuItem(value: e.key, child: Text(e.value.ad)),
+                for (final e in kategoriBilgileri.entries)
+                  if (e.key != 'OZEL URETIM') DropdownMenuItem(value: e.key, child: Text(e.value.ad)),
               ],
               onChanged: (v) => _filtrele(() => _kategori = v ?? ''),
             ),

@@ -132,6 +132,7 @@ const Map<String, KategoriBilgi> kategoriBilgileri = {
   'AYDINLATMA': KategoriBilgi('Aydınlatma', Icons.light_outlined, Color(0xFFEAB308)),
   'AKSESUAR': KategoriBilgi('Puf & Aksesuar', Icons.chair_outlined, Color(0xFF57534E)),
   'BAHCE MOBILYASI': KategoriBilgi('Bahçe Mobilyası', Icons.deck_outlined, Color(0xFF15803D)),
+  'OZEL URETIM': KategoriBilgi('Özel Üretim', Icons.design_services_outlined, Color(0xFFE07A1F)),
 };
 
 KategoriBilgi kategoriBilgi(String kod) =>

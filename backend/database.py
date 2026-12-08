@@ -4,8 +4,8 @@ import hashlib
 from datetime import datetime
 from pathlib import Path
 
-from sqlalchemy import (Column, DateTime, Float, ForeignKey, Integer, String,
-                        Text, create_engine)
+from sqlalchemy import (Boolean, Column, DateTime, Float, ForeignKey, Integer, String,
+                        Text, create_engine, inspect, text)
 from sqlalchemy.orm import declarative_base, relationship, sessionmaker
 
 KLASOR = Path(__file__).resolve().parent
@@ -50,6 +50,21 @@ class Kullanici(Base):
     ad_soyad = Column(String, nullable=False)
     firma = Column(String, default="")
     rol = Column(String, default="musteri")
+    aktif = Column(Boolean, default=True, nullable=False)          # pasif hesap giriş yapamaz
+    kayit_tarihi = Column(DateTime, nullable=True, default=datetime.now)
+
+
+class KayitDogrulama(Base):
+    """E-posta doğrulaması bekleyen müşteri kayıtları. Kodun kendisi değil, HMAC özeti saklanır."""
+    __tablename__ = "kayit_dogrulamalari"
+    eposta = Column(String, primary_key=True)
+    kod_ozeti = Column(String, nullable=False)
+    sifre_hash = Column(String, nullable=False)
+    ad_soyad = Column(String, nullable=False)
+    firma = Column(String, default="")
+    son_gecerlilik = Column(DateTime, nullable=False)
+    son_gonderim = Column(DateTime, nullable=False)
+    hatali_deneme = Column(Integer, default=0)
 
 
 class TeklifArsivi(Base):
@@ -70,23 +85,79 @@ class TeklifArsivi(Base):
 
 
 class TeklifKalemi(Base):
-    """Bir siparişin satırları (hangi üründen kaç adet, o anki fiyatla)."""
+    """Bir siparişin satırları (hangi üründen kaç adet, o anki fiyatla).
+
+    Özel ölçü kalemlerinde urun_id boştur; ölçüler, malzemeler, kesim planı ve fiyatlama
+    yöntemi ozel_detay alanında JSON olarak saklanır.
+    """
     __tablename__ = "teklif_kalemleri"
     id = Column(Integer, primary_key=True)
     teklif_id = Column(Integer, ForeignKey("teklif_arsivi.id"), nullable=False)
-    urun_id = Column(Integer, ForeignKey("urunler.id"), nullable=False)
+    urun_id = Column(Integer, ForeignKey("urunler.id"), nullable=True)
     urun_adi = Column(String, nullable=False)
     adet = Column(Integer, nullable=False)
     birim_fiyat = Column(Float, nullable=False)
     tutar = Column(Float, nullable=False)
+    ozel_detay = Column(Text, nullable=True)
     teklif = relationship("TeklifArsivi", back_populates="kalemler")
 
 
+class OzelParametre(Base):
+    """Özel ölçü fiyatlamasında kullanılan birim maliyetler ve oranlar (yönetici düzenler)."""
+    __tablename__ = "ozel_parametreler"
+    anahtar = Column(String, primary_key=True)
+    deger = Column(Float, nullable=False)
+    birim = Column(String, default="")
+    grup = Column(String, default="")
+    aciklama = Column(String, default="")
+
+
+def _eski_semayi_guncelle() -> None:
+    """v1 veritabanında teklif_kalemleri.urun_id zorunluydu ve ozel_detay yoktu; tabloyu verilerle birlikte yeniler."""
+    ins = inspect(engine)
+    if "teklif_kalemleri" not in ins.get_table_names():
+        return
+    if "ozel_detay" in {c["name"] for c in ins.get_columns("teklif_kalemleri")}:
+        return
+    with engine.begin() as con:
+        con.execute(text("ALTER TABLE teklif_kalemleri RENAME TO teklif_kalemleri_v1"))
+    TeklifKalemi.__table__.create(bind=engine)
+    with engine.begin() as con:
+        con.execute(text("INSERT INTO teklif_kalemleri (id, teklif_id, urun_id, urun_adi, adet, birim_fiyat, tutar) "
+                         "SELECT id, teklif_id, urun_id, urun_adi, adet, birim_fiyat, tutar FROM teklif_kalemleri_v1"))
+        con.execute(text("DROP TABLE teklif_kalemleri_v1"))
+    print("Veritabanı v2 şemasına güncellendi (özel ölçü desteği).")
+
+
+def _kullanici_sutunlarini_ekle() -> None:
+    """v3.3 öncesi veritabanına hesap durumu (aktif) ve kayıt tarihi sütunlarını ekler; mevcut veriler korunur."""
+    ins = inspect(engine)
+    if "kullanicilar" not in ins.get_table_names():
+        return
+    sutunlar = {c["name"] for c in ins.get_columns("kullanicilar")}
+    with engine.begin() as con:
+        if "aktif" not in sutunlar:
+            con.execute(text("ALTER TABLE kullanicilar ADD COLUMN aktif BOOLEAN NOT NULL DEFAULT 1"))
+        if "kayit_tarihi" not in sutunlar:
+            con.execute(text("ALTER TABLE kullanicilar ADD COLUMN kayit_tarihi DATETIME"))
+    if {"aktif", "kayit_tarihi"} - sutunlar:
+        print("Kullanıcı tablosuna hesap durumu ve kayıt tarihi sütunları eklendi.")
+
+
 def veritabanini_hazirla() -> None:
-    """Tabloları oluşturur; ürün tablosu boşsa CSV'den doldurur."""
+    """Tabloları oluşturur; ürün tablosu boşsa CSV'den doldurur, eksik parametreleri ekler."""
+    from ozel_olcu import VARSAYILAN_PARAMETRELER
+
+    _eski_semayi_guncelle()
+    _kullanici_sutunlarini_ekle()
     Base.metadata.create_all(bind=engine)
     db = SessionLocal()
     try:
+        mevcut = {p.anahtar for p in db.query(OzelParametre).all()}
+        for anahtar, deger, birim, grup, aciklama in VARSAYILAN_PARAMETRELER:
+            if anahtar not in mevcut:
+                db.add(OzelParametre(anahtar=anahtar, deger=deger, birim=birim, grup=grup, aciklama=aciklama))
+        db.commit()
         if db.query(Urun).count() == 0:
             with open(CSV_YOLU, encoding="utf-8") as f:
                 for r in csv.DictReader(f):

@@ -119,8 +119,14 @@ class _SiparisKarti extends StatelessWidget {
               for (final k in kalemler)
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 6),
-                  child: Row(children: [
-                    Expanded(child: Text(k['urun_adi'] as String)),
+                  child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Expanded(
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        Text(k['urun_adi'] as String),
+                        if (k['ozel'] == true && k['ozel_detay'] != null)
+                          OzelDetayOzeti(k['ozel_detay'] as Map<String, dynamic>, malzemeler: false),
+                      ]),
+                    ),
                     SizedBox(width: 80, child: Text('× ${k['adet']}', textAlign: TextAlign.right)),
                     SizedBox(
                       width: 140,

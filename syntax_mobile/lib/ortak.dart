@@ -245,7 +245,7 @@ class BolumBasligi extends StatelessWidget {
             if (alt != null) Text(alt!, style: const TextStyle(color: gri)),
           ]),
         ),
-        if (sag != null) sag!,
+        ?sag,
       ]),
     );
   }
@@ -271,4 +271,40 @@ class TutarSatiri extends StatelessWidget {
       ]),
     );
   }
+}
+
+/// Özel ölçü kaleminin üretim özeti (yöntem, kesim planı, malzemeler) – sepet, sipariş ve yönetici ekranlarında.
+class OzelDetayOzeti extends StatelessWidget {
+  const OzelDetayOzeti(this.detay, {super.key, this.malzemeler = true});
+  final Map<String, dynamic> detay;
+  final bool malzemeler;
+
+  @override
+  Widget build(BuildContext context) {
+    const stil = TextStyle(color: gri, fontSize: 12);
+    final plan = detay['kesim_plani'] as Map<String, dynamic>?;
+    final liste = (detay['malzeme_listesi'] as List<dynamic>? ?? []).cast<Map<String, dynamic>>();
+    final satirlar = <String>[
+      '${detay['yontem_adi']}',
+      if (plan != null)
+        'Kesim: ${plan['rulo_eni_cm']} cm rulo · ${ondalik(plan['uzunluk_m'] as num)} m kumaş · '
+            '${plan['parca_sayisi']} parça · fire %${ondalik(plan['fire_yuzde'] as num, 1)}',
+      if (malzemeler)
+        for (final m in liste.where((m) => !(m['kalem'] as String).startsWith('Kesim')))
+          '• ${(m['kalem'] as String).split(' (').first}: ${ondalik(m['miktar'] as num)} ${m['birim']}'
+              '${m['birim_fiyat'] == null ? '' : ' × ${tl(m['birim_fiyat'] as num)} = ${tl(m['tutar'] as num)}'}',
+    ];
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      for (final s in satirlar) Text(s, style: stil),
+    ]);
+  }
+}
+
+String ondalik(num x, [int basamak = 2]) {
+  var s = x.toStringAsFixed(basamak).replaceAll('.', ',');
+  if (s.contains(',')) {
+    s = s.replaceAll(RegExp(r'0+$'), '');
+    if (s.endsWith(',')) s = s.substring(0, s.length - 1);
+  }
+  return s;
 }

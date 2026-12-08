@@ -9,8 +9,11 @@ Demo hesaplar:
 """
 import hashlib
 import hmac
+import json
+import re
+import secrets
 from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import Optional
 
 from fastapi import Depends, FastAPI, Header, HTTPException
@@ -20,9 +23,13 @@ from pydantic import BaseModel, Field
 from sqlalchemy import func
 from sqlalchemy.orm import Session
 
-from database import (SIPARIS_DURUMLARI, Kullanici, SessionLocal, TeklifArsivi,
+from database import (SIPARIS_DURUMLARI, KayitDogrulama, Kullanici, OzelParametre, SessionLocal, TeklifArsivi,
                       TeklifKalemi, Urun, get_db, sifre_ozeti, veritabanini_hazirla)
+from eposta import EpostaHatasi, demo_modu, dogrulama_kodu_gonder
 from nlp import Ayristirici
+from teklif_metni import BilgiBankasi, teklif_uret
+from ozel_olcu import (DOLGU_KELIMELERI, KUMAS_KELIMELERI, MALZEME_ADLARI, SUNGER_KELIMELERI, TIPLER,
+                       OzelOlcuMotoru)
 
 # ------------------------------------------------------------------ iş kuralları
 OPERASYON_ORANI = 0.15   # işçilik / operasyon gideri
@@ -30,13 +37,27 @@ KAR_ORANI = 0.20         # şirket kâr marjı
 KRITIK_STOK = 20
 GIZLI_ANAHTAR = b"smartcost-gedik-2026"   # oturum anahtarlarını imzalamak için
 
-app = FastAPI(title="SmartCost ERP & B2B Portalı", version="2.0")
+app = FastAPI(title="SmartCost ERP & B2B Portalı", version="3.1")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 
 veritabanini_hazirla()
 _db = SessionLocal()
 ayristirici = Ayristirici(_db.query(Urun).all())
 _db.close()
+
+
+def _motor_kur() -> OzelOlcuMotoru:
+    """Özel ölçü motorunu güncel katalog fiyatları ve parametrelerle (yeniden) kurar."""
+    db = SessionLocal()
+    try:
+        parametreler = {p.anahtar: p.deger for p in db.query(OzelParametre).all()}
+        return OzelOlcuMotoru(db.query(Urun).all(), parametreler)
+    finally:
+        db.close()
+
+
+ozel_motor = _motor_kur()
+bilgi_bankasi = BilgiBankasi()   # teklif metninde kullanılabilecek doğrulanmış kurumsal bilgiler (veri/bilgi_bankasi.json)
 
 
 # ------------------------------------------------------------------ şemalar
@@ -52,18 +73,47 @@ class KayitIstegi(BaseModel):
     firma: str
 
 
+class KodDogrulamaIstegi(BaseModel):
+    eposta: str
+    kod: str
+
+
 class MetinIstegi(BaseModel):
     talep: str
 
 
+class OzelOlcuSpec(BaseModel):
+    """Özel ölçü ürün tanımı (formdan ya da komut ayrıştırmadan gelir)."""
+    tip: str
+    en_cm: Optional[float] = None
+    boy_cm: Optional[float] = None
+    yukseklik_cm: Optional[float] = None
+    sekil: str = "dikdortgen"
+    kumas: Optional[str] = None
+    dolgu: Optional[str] = None
+    sunger: Optional[str] = None
+    model: Optional[str] = None
+    adet: int = Field(default=1, gt=0)
+
+
 class SepetKalemi(BaseModel):
-    urun_id: int
+    urun_id: Optional[int] = None          # katalog ürünü
+    ozel: Optional[OzelOlcuSpec] = None    # ya da özel ölçü ürünü
     adet: int = Field(gt=0)
+
+
+class ParametreGuncelle(BaseModel):
+    degerler: dict[str, float]
 
 
 class SepetIstegi(BaseModel):
     kalemler: list[SepetKalemi]
     talep: str = ""          # akıllı siparişten geldiyse orijinal metin
+
+
+class TeklifMetniIstegi(SepetIstegi):
+    musteri_adi: str = ""
+    mod: str = "otomatik"    # sablon | llm | otomatik
 
 
 class UrunGuncelle(BaseModel):
@@ -73,6 +123,16 @@ class UrunGuncelle(BaseModel):
 
 class DurumGuncelle(BaseModel):
     durum: str
+
+
+class PersonelIstegi(BaseModel):
+    eposta: str
+    ad_soyad: str
+    sifre: str = Field(min_length=8)
+
+
+class HesapDurumu(BaseModel):
+    aktif: bool
 
 
 class TalepIstegi(BaseModel):     # eski (tek adımlı) uç noktalar için
@@ -94,7 +154,7 @@ def aktif_kullanici(authorization: str = Header(default=""), db: Session = Depen
         kid, imza = authorization.removeprefix("Bearer ").split(".")
         assert hmac.compare_digest(imza, _imza(int(kid)))
         k = db.get(Kullanici, int(kid))
-        assert k is not None
+        assert k is not None and k.aktif     # pasifleştirilen hesabın oturumu da hemen geçersiz olur
         return k
     except Exception:
         raise HTTPException(401, "Oturum geçersiz, lütfen tekrar giriş yapın.")
@@ -117,11 +177,34 @@ def _urun_json(u: Urun) -> dict:
             "indirimli_fiyat": u.indirimli_fiyat, "fiyat": u.gecerli_fiyat, "stok": u.stok_adedi}
 
 
-def _hesapla(kalemler: list[tuple[int, int]], db: Session) -> dict:
-    """(urun_id, adet) listesinden maliyet dökümü üretir. Veritabanını değiştirmez."""
+def _ozel_satir(spec: dict, adet: int) -> dict:
+    """Özel ölçü kalemini sunucuda yeniden fiyatlar (istemciden gelen fiyata güvenilmez)."""
+    sonuc = ozel_motor.fiyatla({**spec, "adet": adet})
+    if not sonuc["gecerli"]:
+        raise HTTPException(422, {"mesaj": "Özel ölçü geçersiz", "detay": sonuc["hatalar"]})
+    birim = sonuc["fiyat"]["birim_fiyat"]
+    return {"id": None, "urun_id": None, "ozel": True, "kategori": "OZEL URETIM", "model": sonuc.get("model"),
+            "ebat": "", "urun_adi": sonuc["urun_adi"], "liste_fiyati": birim, "indirimli_fiyat": None,
+            "fiyat": birim, "stok": None, "adet": adet, "birim_fiyat": birim, "tutar": round(birim * adet, 2),
+            "ozel_detay": sonuc}
+
+
+def _hesapla(kalemler: list, db: Session) -> dict:
+    """Maliyet dökümü üretir. Veritabanını değiştirmez.
+
+    kalemler: (urun_id, adet) demetleri ya da {"ozel": spec, "adet": n} sözlükleri.
+    """
     birlesik: dict[int, int] = defaultdict(int)
-    for urun_id, adet in kalemler:
-        birlesik[urun_id] += adet
+    ozel_satirlar = []
+    for k in kalemler:
+        if isinstance(k, dict):
+            satir = _ozel_satir(k["ozel"], k["adet"])
+            if satir["ozel_detay"].get("standart_urun"):        # istenen ölçü katalogda birebir var -> stoklu ürün
+                birlesik[satir["ozel_detay"]["katalog_urun_id"]] += k["adet"]
+            else:
+                ozel_satirlar.append(satir)
+        else:
+            birlesik[k[0]] += k[1]
 
     satirlar, stok_hatalari = [], []
     for urun_id, adet in birlesik.items():
@@ -133,6 +216,7 @@ def _hesapla(kalemler: list[tuple[int, int]], db: Session) -> dict:
                          "birim_fiyat": u.gecerli_fiyat, "tutar": tutar})
         if adet > u.stok_adedi:
             stok_hatalari.append(f"{u.urun_adi}: istenen {adet}, stokta {u.stok_adedi}")
+    satirlar += ozel_satirlar                      # özel üretim siparişe göre yapılır, stok kontrolü yok
 
     malzeme = round(sum(s["tutar"] for s in satirlar), 2)
     operasyon = round(malzeme * OPERASYON_ORANI, 2)
@@ -157,6 +241,10 @@ def _siparis_olustur(hesap: dict, musteri_adi: str, talep: str, kullanici_id, db
         kar_marji=hesap["kar_marji"], toplam_tutar=hesap["genel_toplam"],
     )
     for k in hesap["kalemler"]:
+        if k.get("ozel"):
+            t.kalemler.append(TeklifKalemi(urun_id=None, urun_adi=k["urun_adi"], adet=k["adet"], birim_fiyat=k["birim_fiyat"],
+                                           tutar=k["tutar"], ozel_detay=json.dumps(k["ozel_detay"], ensure_ascii=False)))
+            continue
         db.get(Urun, k["urun_id"]).stok_adedi -= k["adet"]
         t.kalemler.append(TeklifKalemi(urun_id=k["urun_id"], urun_adi=k["urun_adi"], adet=k["adet"],
                                        birim_fiyat=k["birim_fiyat"], tutar=k["tutar"]))
@@ -177,7 +265,8 @@ def _siparis_json(t: TeklifArsivi, detay: bool = False) -> dict:
             "talep": t.talep, "malzeme_toplami": t.malzeme_toplami,
             "operasyon_gideri": t.operasyon_gideri, "kar_marji": t.kar_marji,
             "kalemler": [{"urun_id": k.urun_id, "urun_adi": k.urun_adi, "adet": k.adet,
-                          "birim_fiyat": k.birim_fiyat, "tutar": k.tutar} for k in t.kalemler],
+                          "birim_fiyat": k.birim_fiyat, "tutar": k.tutar, "ozel": k.ozel_detay is not None,
+                          "ozel_detay": json.loads(k.ozel_detay) if k.ozel_detay else None} for k in t.kalemler],
         })
     return d
 
@@ -188,24 +277,136 @@ def ana_sayfa():
     return {"mesaj": "SmartCost ERP çalışıyor. Test için /docs adresine gidin."}
 
 
-@app.post("/giris")
-def giris(istek: GirisIstegi, db: Session = Depends(get_db)):
-    k = db.query(Kullanici).filter(Kullanici.eposta == istek.eposta.strip().lower()).first()
+# Müşteri ve yönetici girişleri ayrı uç noktalardan yapılır (rol bazlı erişim).
+# Yönetici girişinde art arda 5 hatalı denemede hesap 15 dakika kilitlenir.
+YONETICI_DENEME_SINIRI = 5
+YONETICI_KILIT_SURESI = timedelta(minutes=15)
+_hatali_denemeler: dict[str, list] = {}       # e-posta -> [hatalı deneme sayısı, kilit bitiş zamanı]
+
+
+def _giris_yap(istek: GirisIstegi, rol: str, db: Session) -> dict:
+    eposta = istek.eposta.strip().lower()
+    simdi = datetime.now()
+    kayit = _hatali_denemeler.get(eposta) if rol == "yonetici" else None
+    if kayit and kayit[1] and kayit[1] > simdi:
+        dakika = max(1, int((kayit[1] - simdi).total_seconds() // 60) + 1)
+        raise HTTPException(423, f"Çok sayıda hatalı deneme nedeniyle giriş {dakika} dakika kilitlendi.")
+
+    k = db.query(Kullanici).filter(Kullanici.eposta == eposta).first()
     if not k or k.sifre_hash != sifre_ozeti(istek.sifre):
+        if rol == "yonetici":
+            kayit = _hatali_denemeler.setdefault(eposta, [0, None])
+            if kayit[1] and kayit[1] <= simdi:            # süresi dolmuş kilit: sayaç sıfırdan başlar
+                kayit[:] = [0, None]
+            kayit[0] += 1
+            kalan = YONETICI_DENEME_SINIRI - kayit[0]
+            if kalan <= 0:
+                kayit[1] = simdi + YONETICI_KILIT_SURESI
+                raise HTTPException(423, "Çok sayıda hatalı deneme nedeniyle giriş 15 dakika kilitlendi.")
+            raise HTTPException(401, f"E-posta veya şifre hatalı. Kalan deneme hakkı: {kalan}.")
         raise HTTPException(401, "E-posta veya şifre hatalı.")
+    if k.rol != rol:
+        # şifre doğru ama yanlış giriş sayfası: hesap türü yalnızca doğru şifreyle öğrenilebilir
+        hedef = "yönetim paneli girişini" if k.rol == "yonetici" else "müşteri portalı girişini"
+        raise HTTPException(403, f"Bu hesap bu giriş sayfasından kullanılamaz. Lütfen {hedef} kullanın.")
+    if not k.aktif:
+        raise HTTPException(403, "Bu hesap pasif durumda. Lütfen yöneticinizle iletişime geçin.")
+    _hatali_denemeler.pop(eposta, None)
     return {"token": _token(k), "kullanici": _kullanici_json(k)}
 
 
-@app.post("/kayit")
-def kayit(istek: KayitIstegi, db: Session = Depends(get_db)):
+@app.post("/giris/musteri")
+def musteri_girisi(istek: GirisIstegi, db: Session = Depends(get_db)):
+    """Müşteri portalı girişi: yalnızca müşteri hesaplarını kabul eder."""
+    return _giris_yap(istek, "musteri", db)
+
+
+@app.post("/giris/yonetici")
+def yonetici_girisi(istek: GirisIstegi, db: Session = Depends(get_db)):
+    """Yönetim paneli girişi: yalnızca yönetici hesaplarını kabul eder; 5 hatalı denemede 15 dakika kilit."""
+    return _giris_yap(istek, "yonetici", db)
+
+
+# Müşteri kaydı iki adımlıdır: 1) e-postaya 6 haneli kod gönderilir, 2) kod doğrulanınca hesap oluşur.
+KOD_GECERLILIK = timedelta(minutes=10)
+KOD_TEKRAR_BEKLEME = timedelta(seconds=60)
+KOD_DENEME_SINIRI = 5
+
+
+def _kod_ozeti(eposta: str, kod: str) -> str:
+    return hmac.new(GIZLI_ANAHTAR, f"{eposta}:{kod}".encode(), hashlib.sha256).hexdigest()
+
+
+@app.post("/kayit/kod-gonder")
+def kayit_kod_gonder(istek: KayitIstegi, db: Session = Depends(get_db)):
+    """Kayıt bilgilerini geçici olarak saklar ve e-posta adresine 6 haneli doğrulama kodu gönderir."""
     eposta = istek.eposta.strip().lower()
+    if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", eposta):
+        raise HTTPException(422, "Geçerli bir e-posta adresi girin.")
+    if not istek.ad_soyad.strip() or not istek.firma.strip():
+        raise HTTPException(422, "Ad soyad ve firma unvanı gerekli.")
     if db.query(Kullanici).filter(Kullanici.eposta == eposta).first():
         raise HTTPException(409, "Bu e-posta ile kayıtlı bir hesap var.")
-    k = Kullanici(eposta=eposta, sifre_hash=sifre_ozeti(istek.sifre), ad_soyad=istek.ad_soyad,
-                  firma=istek.firma, rol="musteri")
+    simdi = datetime.now()
+    bekleyen = db.get(KayitDogrulama, eposta)
+    if bekleyen and simdi - bekleyen.son_gonderim < KOD_TEKRAR_BEKLEME:
+        kalan = int((KOD_TEKRAR_BEKLEME - (simdi - bekleyen.son_gonderim)).total_seconds()) + 1
+        raise HTTPException(429, f"Yeni kod istemek için {kalan} saniye bekleyin.")
+    kod = f"{secrets.randbelow(10 ** 6):06d}"
+    if bekleyen is None:
+        bekleyen = KayitDogrulama(eposta=eposta)
+        db.add(bekleyen)
+    bekleyen.kod_ozeti = _kod_ozeti(eposta, kod)
+    bekleyen.sifre_hash = sifre_ozeti(istek.sifre)
+    bekleyen.ad_soyad = istek.ad_soyad.strip()
+    bekleyen.firma = istek.firma.strip()
+    bekleyen.son_gecerlilik = simdi + KOD_GECERLILIK
+    bekleyen.son_gonderim = simdi
+    bekleyen.hatali_deneme = 0
+    try:
+        gonderildi = dogrulama_kodu_gonder(eposta, bekleyen.ad_soyad, kod, int(KOD_GECERLILIK.total_seconds() // 60))
+    except EpostaHatasi as e:
+        db.rollback()
+        raise HTTPException(502, str(e))
+    db.commit()
+    return {"eposta": eposta, "demo": not gonderildi, "gecerlilik_dk": int(KOD_GECERLILIK.total_seconds() // 60),
+            "tekrar_bekleme_sn": int(KOD_TEKRAR_BEKLEME.total_seconds())}
+
+
+@app.post("/kayit/dogrula")
+def kayit_dogrula(istek: KodDogrulamaIstegi, db: Session = Depends(get_db)):
+    """Kod doğruysa müşteri hesabını oluşturur ve oturum açar."""
+    eposta = istek.eposta.strip().lower()
+    bekleyen = db.get(KayitDogrulama, eposta)
+    if bekleyen is None:
+        raise HTTPException(404, "Bu e-posta için bekleyen bir kayıt yok. Lütfen yeniden kod isteyin.")
+    if datetime.now() > bekleyen.son_gecerlilik:
+        raise HTTPException(410, "Kodun süresi doldu. Lütfen yeni kod isteyin.")
+    if bekleyen.hatali_deneme >= KOD_DENEME_SINIRI:
+        raise HTTPException(429, "Çok sayıda hatalı deneme yapıldı. Lütfen yeni kod isteyin.")
+    if not hmac.compare_digest(bekleyen.kod_ozeti, _kod_ozeti(eposta, istek.kod.strip())):
+        bekleyen.hatali_deneme += 1
+        db.commit()
+        kalan = KOD_DENEME_SINIRI - bekleyen.hatali_deneme
+        if kalan <= 0:
+            raise HTTPException(429, "Çok sayıda hatalı deneme yapıldı. Lütfen yeni kod isteyin.")
+        raise HTTPException(400, f"Kod hatalı. Kalan deneme hakkı: {kalan}.")
+    if db.query(Kullanici).filter(Kullanici.eposta == eposta).first():
+        db.delete(bekleyen)
+        db.commit()
+        raise HTTPException(409, "Bu e-posta ile kayıtlı bir hesap var.")
+    k = Kullanici(eposta=eposta, sifre_hash=bekleyen.sifre_hash, ad_soyad=bekleyen.ad_soyad,
+                  firma=bekleyen.firma, rol="musteri", aktif=True, kayit_tarihi=datetime.now())
     db.add(k)
+    db.delete(bekleyen)
     db.commit()
     return {"token": _token(k), "kullanici": _kullanici_json(k)}
+
+
+@app.get("/kayit/eposta-durumu")
+def eposta_durumu():
+    """E-posta servisi yapılandırılmış mı (demo modunda kod terminale yazılır)."""
+    return {"demo": demo_modu()}
 
 
 @app.get("/kategoriler")
@@ -267,21 +468,117 @@ def metin_ayristir(istek: MetinIstegi, db: Session = Depends(get_db)):
     for k in sonuc["kalemler"]:
         u = db.get(Urun, k["urun_id"])
         kalemler.append({**_urun_json(u), "adet": k["adet"], "kaynak_metin": k["kaynak_metin"]})
-    return {"kalemler": kalemler, "anlasilmayan": sonuc["anlasilmayan"]}
+    # katalogda olmayan ölçüler özel ölçü motoruna yönlendirilir (ör. "golden yatak 175x210")
+    ozel_kalemler, anlasilmayan = [], []
+    for parca in sonuc["anlasilmayan"]:
+        ozel = [ozel_motor.fiyatla(s) for s in ozel_motor.komut_ayristir(parca)["kalemler"]]
+        ozel = [o for o in ozel if o["gecerli"] and o["spec"].get("en_cm")]
+        if ozel:
+            ozel_kalemler += [{**o, "adet": o["spec"]["adet"], "kaynak_metin": parca} for o in ozel]
+        else:
+            anlasilmayan.append(parca)
+    return {"kalemler": kalemler, "ozel_kalemler": ozel_kalemler, "anlasilmayan": anlasilmayan}
+
+
+def _istek_kalemleri(kalemler: list[SepetKalemi]) -> list:
+    sonuc = []
+    for k in kalemler:
+        if k.ozel is not None:
+            sonuc.append({"ozel": k.ozel.model_dump(exclude={"adet"}), "adet": k.adet})
+        elif k.urun_id is not None:
+            sonuc.append((k.urun_id, k.adet))
+        else:
+            raise HTTPException(422, "Her kalemde urun_id ya da ozel tanımı olmalı.")
+    return sonuc
 
 
 @app.post("/sepet/teklif")
 def sepet_teklif(istek: SepetIstegi, db: Session = Depends(get_db)):
     """1. aşama: ön izleme. Stoktan hiçbir şey düşmez."""
-    return _hesapla([(k.urun_id, k.adet) for k in istek.kalemler], db)
+    return _hesapla(_istek_kalemleri(istek.kalemler), db)
 
 
 @app.post("/sepet/onayla")
 def sepet_onayla(istek: SepetIstegi, k: Kullanici = Depends(aktif_kullanici), db: Session = Depends(get_db)):
     """2. aşama: stok düşülür, sipariş arşive yazılır."""
-    hesap = _hesapla([(x.urun_id, x.adet) for x in istek.kalemler], db)
+    hesap = _hesapla(_istek_kalemleri(istek.kalemler), db)
     t = _siparis_olustur(hesap, k.firma or k.ad_soyad, istek.talep, k.id, db)
     return _siparis_json(t, detay=True)
+
+
+def _arsiv_hesap(t: TeklifArsivi, db: Session) -> dict:
+    """Arşivdeki siparişten teklif metni üretimi için hesap sözlüğünü yeniden kurar (fiyatlar sipariş anındaki gibi)."""
+    kalemler = []
+    for k in t.kalemler:
+        satir = {"urun_id": k.urun_id, "urun_adi": k.urun_adi, "adet": k.adet, "birim_fiyat": k.birim_fiyat, "tutar": k.tutar}
+        if k.ozel_detay:
+            satir.update({"ozel": True, "kategori": "OZEL URETIM", "ozel_detay": json.loads(k.ozel_detay)})
+        else:
+            u = db.get(Urun, k.urun_id) if k.urun_id else None
+            satir.update({"kategori": u.kategori if u else "", "indirimli_fiyat": None})
+        kalemler.append(satir)
+    return {"kalemler": kalemler, "malzeme_toplami": t.malzeme_toplami, "operasyon_gideri": t.operasyon_gideri,
+            "ara_toplam": round(t.malzeme_toplami + t.operasyon_gideri, 2), "kar_marji": t.kar_marji,
+            "genel_toplam": t.toplam_tutar, "operasyon_orani": OPERASYON_ORANI, "kar_orani": KAR_ORANI}
+
+
+@app.post("/teklif-metni")
+def teklif_metni(istek: TeklifMetniIstegi, db: Session = Depends(get_db)):
+    """Sepetteki kalemler için yapay zekâ destekli teklif metni üretir ve otomatik doğrular (veritabanını değiştirmez)."""
+    hesap = _hesapla(_istek_kalemleri(istek.kalemler), db)
+    if not hesap["kalemler"]:
+        raise HTTPException(422, "Sepet boş.")
+    return teklif_uret(hesap, istek.musteri_adi or "Değerli Müşterimiz", "TASLAK", bilgi=bilgi_bankasi, mod=istek.mod)
+
+
+@app.get("/teklif-metni/{siparis_id}")
+def arsiv_teklif_metni(siparis_id: int, k: Kullanici = Depends(aktif_kullanici), db: Session = Depends(get_db)):
+    t = db.get(TeklifArsivi, siparis_id)
+    if not t:
+        raise HTTPException(404, "Sipariş bulunamadı")
+    if k.rol != "yonetici" and t.kullanici_id != k.id:
+        raise HTTPException(403, "Bu siparişi görüntüleme yetkiniz yok.")
+    return teklif_uret(_arsiv_hesap(t, db), t.musteri_adi, t.seri_no, t.tarih, bilgi=bilgi_bankasi, mod="sablon")
+
+
+@app.get("/admin/bilgi-bankasi")
+def admin_bilgi_bankasi(_: Kullanici = Depends(yonetici)):
+    return {"surum": bilgi_bankasi.surum, "kayitlar": list(bilgi_bankasi.tum.values())}
+
+
+# ================================================================== ÖZEL ÖLÇÜ
+@app.get("/ozel-olcu/secenekler")
+def ozel_secenekler():
+    """Form için ürün tipleri, ölçü sınırları, malzeme seçenekleri ve katalog modelleri."""
+    tipler = []
+    for anahtar, t in TIPLER.items():
+        sinir = t["sinir"]
+        tipler.append({
+            "tip": anahtar, "ad": t["ad"], "kategori": t["kategori"],
+            "en": sinir[0], "boy": sinir[1], "yukseklik": sinir[2], "std_yukseklik": t.get("std_h"),
+            "malzemeler": {alan: t.get(alan) for alan in ("kumas", "sunger", "dolgu") if alan in t},
+            "modeller": ozel_motor.model.kategori_modelleri(t["kategori"]) if t["kategori"] in ozel_motor.model.beta else [],
+            "yontem": "katalog_olcek" if t["kategori"] in ozel_motor.model.beta else "malzeme_listesi",
+        })
+    secenek = lambda liste: [{"kod": k, "ad": MALZEME_ADLARI[k]} for k in dict.fromkeys(v for _, v in liste)]
+    return {"tipler": tipler, "kumaslar": secenek(KUMAS_KELIMELERI), "sungerler": secenek(SUNGER_KELIMELERI),
+            "dolgular": secenek(DOLGU_KELIMELERI), "model_basarimi": ozel_motor.model.ozet()}
+
+
+@app.post("/ozel-olcu/analiz")
+def ozel_analiz(istek: MetinIstegi):
+    """Müşteri komutunu anlar, ölçüp biçer ve her kalemi fiyatlar."""
+    ayr = ozel_motor.komut_ayristir(istek.talep)
+    kalemler = [ozel_motor.fiyatla(s) for s in ayr["kalemler"]]
+    return {"kalemler": kalemler, "anlasilmayan": ayr["anlasilmayan"]}
+
+
+@app.post("/ozel-olcu/fiyatla")
+def ozel_fiyatla(spec: OzelOlcuSpec):
+    """Formdan gelen yapılandırılmış tanımı fiyatlar."""
+    if spec.tip not in TIPLER:
+        raise HTTPException(422, "Bilinmeyen ürün tipi.")
+    return ozel_motor.fiyatla(spec.model_dump())
 
 
 @app.get("/siparislerim")
@@ -321,11 +618,133 @@ def arsiv_pdf_indir(siparis_id: int, token: str = "", db: Session = Depends(get_
         raise HTTPException(404, "Sipariş bulunamadı")
     if k.rol != "yonetici" and t.kullanici_id != k.id:
         raise HTTPException(403, "Bu siparişi görüntüleme yetkiniz yok.")
-    return Response(teklif_pdf(t), media_type="application/pdf",
+    mektup = teklif_uret(_arsiv_hesap(t, db), t.musteri_adi, t.seri_no, t.tarih, bilgi=bilgi_bankasi, mod="sablon")
+    return Response(teklif_pdf(t, mektup), media_type="application/pdf",
                     headers={"Content-Disposition": f'inline; filename="{t.seri_no}.pdf"'})
 
 
 # ================================================================== YÖNETİCİ
+# ------------------------------------------------------------------ personel (yönetici hesapları)
+def _tarih(t) -> Optional[str]:
+    return t.isoformat(timespec="seconds") if t else None
+
+
+def _personel_json(k: Kullanici, ben: Kullanici) -> dict:
+    return {"id": k.id, "eposta": k.eposta, "ad_soyad": k.ad_soyad, "aktif": bool(k.aktif),
+            "kayit_tarihi": _tarih(k.kayit_tarihi), "ben": k.id == ben.id}
+
+
+@app.get("/admin/personel")
+def admin_personel(ben: Kullanici = Depends(yonetici), db: Session = Depends(get_db)):
+    """Yönetim paneline erişebilen personel (yönetici rolündeki hesaplar)."""
+    liste = db.query(Kullanici).filter(Kullanici.rol == "yonetici").order_by(Kullanici.id).all()
+    return [_personel_json(k, ben) for k in liste]
+
+
+@app.post("/admin/personel")
+def admin_personel_ekle(istek: PersonelIstegi, ben: Kullanici = Depends(yonetici), db: Session = Depends(get_db)):
+    """Yeni yetkili personel ekler. Hesap yönetim paneli girişinden (/#/yonetim) kullanılır."""
+    eposta = istek.eposta.strip().lower()
+    if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", eposta):
+        raise HTTPException(422, "Geçerli bir e-posta adresi girin.")
+    if not istek.ad_soyad.strip():
+        raise HTTPException(422, "Ad soyad gerekli.")
+    mevcut = db.query(Kullanici).filter(Kullanici.eposta == eposta).first()
+    if mevcut:
+        tur = "bir yönetici" if mevcut.rol == "yonetici" else "bir müşteri"
+        raise HTTPException(409, f"Bu e-posta zaten {tur} hesabına ait.")
+    k = Kullanici(eposta=eposta, sifre_hash=sifre_ozeti(istek.sifre), ad_soyad=istek.ad_soyad.strip(),
+                  firma="SmartCost", rol="yonetici", aktif=True, kayit_tarihi=datetime.now())
+    db.add(k)
+    db.commit()
+    return _personel_json(k, ben)
+
+
+@app.patch("/admin/personel/{kullanici_id}")
+def admin_personel_durum(kullanici_id: int, istek: HesapDurumu, ben: Kullanici = Depends(yonetici),
+                         db: Session = Depends(get_db)):
+    k = db.get(Kullanici, kullanici_id)
+    if not k or k.rol != "yonetici":
+        raise HTTPException(404, "Personel bulunamadı.")
+    if not istek.aktif:
+        if k.id == ben.id:
+            raise HTTPException(409, "Kendi hesabınızı pasifleştiremezsiniz.")
+        aktif_sayisi = db.query(Kullanici).filter(Kullanici.rol == "yonetici", Kullanici.aktif.is_(True)).count()
+        if k.aktif and aktif_sayisi <= 1:
+            raise HTTPException(409, "Sistemde en az bir aktif yönetici kalmalıdır.")
+    k.aktif = istek.aktif
+    db.commit()
+    return _personel_json(k, ben)
+
+
+# ------------------------------------------------------------------ müşteri hesapları
+def _musteri_ozeti(k: Kullanici, siparisler: list) -> dict:
+    gecerli = [t for t in siparisler if t.durum != "İptal"]
+    ciro = round(sum(t.toplam_tutar for t in gecerli), 2)
+    son = max((t.tarih for t in siparisler), default=None)
+    return {"id": k.id, "eposta": k.eposta, "ad_soyad": k.ad_soyad, "firma": k.firma, "aktif": bool(k.aktif),
+            "kayit_tarihi": _tarih(k.kayit_tarihi), "siparis_sayisi": len(gecerli), "iptal_sayisi": len(siparisler) - len(gecerli),
+            "toplam_ciro": ciro, "ortalama_sepet": round(ciro / len(gecerli), 2) if gecerli else 0.0,
+            "son_siparis": _tarih(son)}
+
+
+@app.get("/admin/musteriler")
+def admin_musteriler(q: str = "", _: Kullanici = Depends(yonetici), db: Session = Depends(get_db)):
+    """Kayıtlı müşteri hesaplarının özeti: sipariş sayısı, ciro, ortalama sepet, son sipariş."""
+    sorgu = db.query(Kullanici).filter(Kullanici.rol == "musteri")
+    if q.strip():
+        a = f"%{q.strip()}%"
+        sorgu = sorgu.filter(Kullanici.firma.like(a) | Kullanici.ad_soyad.like(a) | Kullanici.eposta.like(a))
+    musteriler = sorgu.all()
+    siparisler = defaultdict(list)
+    for t in db.query(TeklifArsivi).filter(TeklifArsivi.kullanici_id.in_([k.id for k in musteriler])).all():
+        siparisler[t.kullanici_id].append(t)
+    liste = sorted((_musteri_ozeti(k, siparisler[k.id]) for k in musteriler), key=lambda m: -m["toplam_ciro"])
+    tum = db.query(Kullanici).filter(Kullanici.rol == "musteri").all()
+    otuz_gun = datetime.now() - timedelta(days=30)
+    return {
+        "ozet": {
+            "toplam": len(tum),
+            "aktif": sum(1 for k in tum if k.aktif),
+            "son_30_gun": sum(1 for k in tum if k.kayit_tarihi and k.kayit_tarihi >= otuz_gun),
+            "siparis_veren": sum(1 for m in liste if m["siparis_sayisi"] > 0),
+            "toplam_ciro": round(sum(m["toplam_ciro"] for m in liste), 2),
+        },
+        "musteriler": liste,
+    }
+
+
+@app.get("/admin/musteriler/{kullanici_id}")
+def admin_musteri_detay(kullanici_id: int, _: Kullanici = Depends(yonetici), db: Session = Depends(get_db)):
+    k = db.get(Kullanici, kullanici_id)
+    if not k or k.rol != "musteri":
+        raise HTTPException(404, "Müşteri bulunamadı.")
+    siparisler = db.query(TeklifArsivi).filter(TeklifArsivi.kullanici_id == k.id).order_by(TeklifArsivi.id.desc()).all()
+    urunler = defaultdict(lambda: [0, 0.0])
+    for t in siparisler:
+        if t.durum == "İptal":
+            continue
+        for kalem in t.kalemler:
+            urunler[kalem.urun_adi][0] += kalem.adet
+            urunler[kalem.urun_adi][1] += kalem.tutar
+    en_cok = sorted(urunler.items(), key=lambda x: -x[1][1])[:5]
+    return {**_musteri_ozeti(k, siparisler),
+            "siparisler": [_siparis_json(t) for t in siparisler],
+            "en_cok_alinanlar": [{"urun_adi": a, "adet": v[0], "tutar": round(v[1], 2)} for a, v in en_cok]}
+
+
+@app.patch("/admin/musteriler/{kullanici_id}")
+def admin_musteri_durum(kullanici_id: int, istek: HesapDurumu, _: Kullanici = Depends(yonetici),
+                        db: Session = Depends(get_db)):
+    """Müşteri hesabını askıya alır ya da yeniden etkinleştirir (pasif hesap giriş yapamaz)."""
+    k = db.get(Kullanici, kullanici_id)
+    if not k or k.rol != "musteri":
+        raise HTTPException(404, "Müşteri bulunamadı.")
+    k.aktif = istek.aktif
+    db.commit()
+    return {"id": k.id, "aktif": bool(k.aktif)}
+
+
 @app.get("/admin/ozet")
 def admin_ozet(_: Kullanici = Depends(yonetici), db: Session = Depends(get_db)):
     siparisler = db.query(TeklifArsivi).filter(TeklifArsivi.durum != "İptal").all()
@@ -337,8 +756,8 @@ def admin_ozet(_: Kullanici = Depends(yonetici), db: Session = Depends(get_db)):
     for t in siparisler:
         gunluk[t.tarih.strftime("%Y-%m-%d")] += t.toplam_tutar
         for k in t.kalemler:
-            u = db.get(Urun, k.urun_id)
-            kategori_satis[u.kategori if u else "DIGER"] += k.tutar
+            u = db.get(Urun, k.urun_id) if k.urun_id else None
+            kategori_satis[u.kategori if u else "OZEL URETIM"] += k.tutar
             urun_satis[k.urun_adi] += k.adet
 
     kritik = db.query(Urun).filter(Urun.stok_adedi < KRITIK_STOK).order_by(Urun.stok_adedi).all()
@@ -360,6 +779,7 @@ def admin_ozet(_: Kullanici = Depends(yonetici), db: Session = Depends(get_db)):
                                key=lambda x: -x["adet"])[:5],
         "gunluk_ciro": [{"gun": g, "tutar": round(v, 2)} for g, v in sorted(gunluk.items())][-14:],
         "son_siparisler": [_siparis_json(t) for t in son],
+        "ozel_uretim_kalemi": sum(1 for t in siparisler for k in t.kalemler if k.ozel_detay),
     }
 
 
@@ -383,7 +803,8 @@ def admin_siparis_durum(siparis_id: int, istek: DurumGuncelle, _: Kullanici = De
         raise HTTPException(404, "Sipariş bulunamadı")
     if istek.durum == "İptal" and t.durum != "İptal":          # iptalde stok geri eklenir
         for k in t.kalemler:
-            db.get(Urun, k.urun_id).stok_adedi += k.adet
+            if k.urun_id:                                     # özel üretim kalemlerinin stoğu yoktur
+                db.get(Urun, k.urun_id).stok_adedi += k.adet
     t.durum = istek.durum
     db.commit()
     return _siparis_json(t, detay=True)
@@ -422,4 +843,32 @@ def admin_urun_guncelle(urun_id: int, istek: UrunGuncelle, _: Kullanici = Depend
     if istek.stok_adedi is not None:
         u.stok_adedi = istek.stok_adedi
     db.commit()
+    if istek.birim_fiyati is not None:
+        global ozel_motor
+        ozel_motor = _motor_kur()                             # ölçek modeli yeni fiyatlarla yeniden öğrenilir
     return _urun_json(u)
+
+
+@app.get("/admin/ozel-parametreler")
+def admin_ozel_parametreler(_: Kullanici = Depends(yonetici), db: Session = Depends(get_db)):
+    return {
+        "parametreler": [{"anahtar": p.anahtar, "deger": p.deger, "birim": p.birim, "grup": p.grup, "aciklama": p.aciklama}
+                         for p in db.query(OzelParametre).all()],
+        "model_basarimi": ozel_motor.model.ozet(),
+    }
+
+
+@app.patch("/admin/ozel-parametreler")
+def admin_ozel_parametre_guncelle(istek: ParametreGuncelle, _: Kullanici = Depends(yonetici),
+                                  db: Session = Depends(get_db)):
+    for anahtar, deger in istek.degerler.items():
+        p = db.get(OzelParametre, anahtar)
+        if not p:
+            raise HTTPException(404, f"Parametre bulunamadı: {anahtar}")
+        if deger < 0:
+            raise HTTPException(422, f"{anahtar} negatif olamaz.")
+        p.deger = deger
+    db.commit()
+    global ozel_motor
+    ozel_motor = _motor_kur()
+    return admin_ozel_parametreler(_, db)

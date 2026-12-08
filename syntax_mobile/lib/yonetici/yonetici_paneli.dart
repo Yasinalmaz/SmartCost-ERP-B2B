@@ -3,6 +3,9 @@ import 'package:flutter/material.dart';
 import '../api.dart';
 import '../tema.dart';
 import 'gosterge_paneli.dart';
+import 'musteri_yonetimi.dart';
+import 'ozel_uretim_ayarlari.dart';
+import 'personel_yonetimi.dart';
 import 'siparis_yonetimi.dart';
 import 'urun_yonetimi.dart';
 
@@ -21,6 +24,9 @@ class _YoneticiPaneliState extends State<YoneticiPaneli> {
     (Icons.space_dashboard_outlined, Icons.space_dashboard, 'Gösterge Paneli'),
     (Icons.receipt_long_outlined, Icons.receipt_long, 'Siparişler'),
     (Icons.inventory_2_outlined, Icons.inventory_2, 'Ürün & Stok'),
+    (Icons.design_services_outlined, Icons.design_services, 'Özel Üretim'),
+    (Icons.groups_outlined, Icons.groups, 'Müşteriler'),
+    (Icons.admin_panel_settings_outlined, Icons.admin_panel_settings, 'Personel'),
   ];
 
   @override
@@ -31,7 +37,10 @@ class _YoneticiPaneliState extends State<YoneticiPaneli> {
     final Widget icerik = switch (_sayfa) {
       0 => GostergePaneli(sayfayaGit: (i) => setState(() => _sayfa = i)),
       1 => const SiparisYonetimi(),
-      _ => const UrunYonetimi(),
+      2 => const UrunYonetimi(),
+      3 => const OzelUretimAyarlari(),
+      4 => const MusteriYonetimi(),
+      _ => const PersonelYonetimi(),
     };
 
     return Scaffold(

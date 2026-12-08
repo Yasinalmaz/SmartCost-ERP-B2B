@@ -84,6 +84,10 @@ class _SepetListesi extends StatelessWidget {
                   const SizedBox(height: 2),
                   Text('${kategoriBilgi(s.kategori).ad} · ${tl(s.fiyat)} / adet',
                       style: const TextStyle(color: gri, fontSize: 13)),
+                  if (s.ozel && s.urun['ozel_detay'] != null) ...[
+                    const SizedBox(height: 4),
+                    OzelDetayOzeti(s.urun['ozel_detay'] as Map<String, dynamic>, malzemeler: false),
+                  ],
                   if (s.stokYetersiz) ...[
                     const SizedBox(height: 6),
                     Rozet('Stokta yalnızca ${s.stok} adet var', renk: kirmizi, ikon: Icons.warning_amber),

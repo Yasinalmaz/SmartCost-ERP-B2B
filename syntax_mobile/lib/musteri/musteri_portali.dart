@@ -5,6 +5,7 @@ import '../sepet.dart';
 import '../tema.dart';
 import 'akilli_siparis_sayfasi.dart';
 import 'katalog_sayfasi.dart';
+import 'ozel_olcu_sayfasi.dart';
 import 'sepet_sayfasi.dart';
 import 'siparislerim_sayfasi.dart';
 
@@ -25,6 +26,7 @@ class _MusteriPortaliState extends State<MusteriPortali> {
   static const _menu = [
     (Icons.storefront_outlined, 'Ürünler'),
     (Icons.auto_awesome_outlined, 'Akıllı Sipariş'),
+    (Icons.design_services_outlined, 'Özel Ölçü'),
     (Icons.shopping_cart_outlined, 'Sepetim'),
     (Icons.receipt_long_outlined, 'Siparişlerim'),
   ];
@@ -38,7 +40,7 @@ class _MusteriPortaliState extends State<MusteriPortali> {
 
   void _git(int sayfa) => setState(() {
         _sayfa = sayfa;
-        if (sayfa == 3) _siparisYenile++;
+        if (sayfa == 4) _siparisYenile++;
       });
 
   void _ara(String metin) {
@@ -87,7 +89,14 @@ class _MusteriPortaliState extends State<MusteriPortali> {
               const SizedBox(width: 16),
               if (genis)
                 for (var i = 0; i < _menu.length; i++)
-                  if (i != 2) _MenuDugmesi(ikon: _menu[i].$1, metin: _menu[i].$2, secili: _sayfa == i, tiklandi: () => _git(i)),
+                  if (i != 3)
+                    _MenuDugmesi(
+                      ikon: _menu[i].$1,
+                      metin: _menu[i].$2,
+                      secili: _sayfa == i,
+                      kompakt: MediaQuery.sizeOf(context).width < 1280,
+                      tiklandi: () => _git(i),
+                    ),
               const SizedBox(width: 8),
               ListenableBuilder(
                 listenable: sepet,
@@ -95,10 +104,10 @@ class _MusteriPortaliState extends State<MusteriPortali> {
                   padding: const EdgeInsets.only(left: 4),
                   child: FilledButton.icon(
                     style: FilledButton.styleFrom(
-                      backgroundColor: _sayfa == 2 ? vurgu : lacivert,
+                      backgroundColor: _sayfa == 3 ? vurgu : lacivert,
                       padding: const EdgeInsets.symmetric(horizontal: 16),
                     ),
-                    onPressed: () => _git(2),
+                    onPressed: () => _git(3),
                     icon: Badge(
                       isLabelVisible: sepet.toplamAdet > 0,
                       label: Text('${sepet.toplamAdet}'),
@@ -114,9 +123,10 @@ class _MusteriPortaliState extends State<MusteriPortali> {
         ),
         Expanded(
           child: IndexedStack(index: _sayfa, children: [
-            KatalogSayfasi(arama: _arama, akilliSiparisAc: () => _git(1)),
-            AkilliSiparisSayfasi(sepeteGit: () => _git(2)),
-            SepetSayfasi(alisveriseDon: () => _git(0), siparislerimeGit: () => _git(3)),
+            KatalogSayfasi(arama: _arama, akilliSiparisAc: () => _git(1), ozelOlcuAc: () => _git(2)),
+            AkilliSiparisSayfasi(sepeteGit: () => _git(3)),
+            OzelOlcuSayfasi(sepeteGit: () => _git(3)),
+            SepetSayfasi(alisveriseDon: () => _git(0), siparislerimeGit: () => _git(4)),
             SiparislerimSayfasi(key: ValueKey(_siparisYenile)),
           ]),
         ),
@@ -203,14 +213,25 @@ class _Logo extends StatelessWidget {
 }
 
 class _MenuDugmesi extends StatelessWidget {
-  const _MenuDugmesi({required this.ikon, required this.metin, required this.secili, required this.tiklandi});
+  const _MenuDugmesi(
+      {required this.ikon, required this.metin, required this.secili, required this.tiklandi, this.kompakt = false});
   final IconData ikon;
   final String metin;
   final bool secili;
   final VoidCallback tiklandi;
+  final bool kompakt;
 
   @override
   Widget build(BuildContext context) {
+    if (kompakt) {
+      return IconButton(
+        tooltip: metin,
+        onPressed: tiklandi,
+        isSelected: secili,
+        style: IconButton.styleFrom(backgroundColor: secili ? vurgu.withValues(alpha: 0.08) : null),
+        icon: Icon(ikon, color: secili ? vurgu : lacivert),
+      );
+    }
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 2),
       child: TextButton.icon(
