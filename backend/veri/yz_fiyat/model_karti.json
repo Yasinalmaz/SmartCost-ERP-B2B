@@ -1,0 +1,288 @@
+{
+ "surum": 5,
+ "egitim_tarihi": "2026-11-27 04:01",
+ "sure_sn": 18.6,
+ "veri": {
+  "kayit": 5000,
+  "egitim": 4000,
+  "test": 1000,
+  "ozellik": 55,
+  "kaynak": "Sentetik geçmiş iş simülasyonu (yz_fiyat/veri_uret.py)",
+  "tipler": {
+   "yatak": 1157,
+   "yatak_pedi": 407,
+   "baza": 682,
+   "baslik": 612,
+   "yorgan": 587,
+   "yastik": 576,
+   "nevresim": 393,
+   "alez": 303,
+   "minder": 283
+  },
+  "alanlar": [
+   "ürün tipi",
+   "en-boy-yükseklik",
+   "kumaş",
+   "dolgu/sünger",
+   "yay",
+   "konfor katmanı",
+   "çekmece / havuz kapağı",
+   "kapitone düğme",
+   "işçilik seviyesi",
+   "aksesuarlar",
+   "adet",
+   "acil teslim",
+   "müşteri tipi",
+   "sipariş dönemi",
+   "gerçekleşen maliyet bileşenleri",
+   "üretim süresi",
+   "satış fiyatı"
+  ]
+ },
+ "secilen_model": "LightGBM",
+ "hedef": "Birim satış fiyatı (₺, log dönüşümlü regresyon)",
+ "karsilastirma": {
+  "Formül (mevcut sistem)": {
+   "MAE": 2616.19,
+   "RMSE": 4027.59,
+   "MAPE": 24.55,
+   "n": 1000
+  },
+  "Random Forest": {
+   "MAE": 1608.82,
+   "RMSE": 2699.69,
+   "MAPE": 14.57,
+   "n": 1000
+  },
+  "XGBoost": {
+   "MAE": 801.76,
+   "RMSE": 1325.55,
+   "MAPE": 7.86,
+   "n": 1000
+  },
+  "LightGBM": {
+   "MAE": 721.44,
+   "RMSE": 1196.61,
+   "MAPE": 6.7,
+   "n": 1000
+  }
+ },
+ "iyilesme_yuzde": 72.7,
+ "capraz_dogrulama": {
+  "MAPE_ort": 6.56,
+  "MAPE_std": 0.29,
+  "katlar": [
+   6.01,
+   6.78,
+   6.81,
+   6.63,
+   6.59
+  ]
+ },
+ "tip_bazinda": {
+  "yatak": {
+   "ad": "Yatak",
+   "n": 237,
+   "ai_MAPE": 5.64,
+   "formul_MAPE": 24.97
+  },
+  "yatak_pedi": {
+   "ad": "Yatak Pedi (Topper)",
+   "n": 89,
+   "ai_MAPE": 7.17,
+   "formul_MAPE": 22.74
+  },
+  "baza": {
+   "ad": "Baza",
+   "n": 144,
+   "ai_MAPE": 5.29,
+   "formul_MAPE": 27.07
+  },
+  "baslik": {
+   "ad": "Başlık",
+   "n": 104,
+   "ai_MAPE": 5.05,
+   "formul_MAPE": 16.66
+  },
+  "yorgan": {
+   "ad": "Yorgan",
+   "n": 127,
+   "ai_MAPE": 7.91,
+   "formul_MAPE": 28.34
+  },
+  "yastik": {
+   "ad": "Yastık",
+   "n": 117,
+   "ai_MAPE": 7.69,
+   "formul_MAPE": 26.31
+  },
+  "nevresim": {
+   "ad": "Nevresim Takımı",
+   "n": 68,
+   "ai_MAPE": 3.83,
+   "formul_MAPE": 25.35
+  },
+  "alez": {
+   "ad": "Alez",
+   "n": 59,
+   "ai_MAPE": 7.94,
+   "formul_MAPE": 19.14
+  },
+  "minder": {
+   "ad": "Minder",
+   "n": 55,
+   "ai_MAPE": 14.66,
+   "formul_MAPE": 26.38
+  }
+ },
+ "bilesenler": {
+  "malzeme": {
+   "AI": {
+    "MAE": 419.33,
+    "RMSE": 746.19,
+    "MAPE": 7.47,
+    "n": 1000
+   },
+   "Formül": {
+    "MAE": 1458.73,
+    "RMSE": 2300.34,
+    "MAPE": 23.45,
+    "n": 1000
+   }
+  },
+  "iscilik": {
+   "AI": {
+    "MAE": 101.57,
+    "RMSE": 236.11,
+    "MAPE": 5.54,
+    "n": 1000
+   },
+   "Formül": {
+    "MAE": 452.45,
+    "RMSE": 756.81,
+    "MAPE": 35.3,
+    "n": 1000
+   }
+  },
+  "aksesuar": {
+   "AI": {
+    "MAE": 19.88,
+    "RMSE": 42.79,
+    "MAPE": 5.48,
+    "n": 620
+   },
+   "Formül": {
+    "MAE": 107.75,
+    "RMSE": 239.81,
+    "MAPE": 24.56,
+    "n": 620
+   }
+  },
+  "genel_gider": {
+   "AI": {
+    "MAE": 53.08,
+    "RMSE": 93.06,
+    "MAPE": 6.27,
+    "n": 1000
+   },
+   "Formül": {
+    "MAE": 693.88,
+    "RMSE": 1003.56,
+    "MAPE": 91.35,
+    "n": 1000
+   }
+  },
+  "uretim_suresi_gun": {
+   "AI": {
+    "MAE": 1.55,
+    "RMSE": 2.31,
+    "MAPE": 17.48,
+    "n": 1000
+   },
+   "Formül": {
+    "MAE": 8.92,
+    "RMSE": 19.31,
+    "MAPE": 60.62,
+    "n": 1000
+   }
+  },
+  "maliyet": {
+   "AI": {
+    "MAE": 474.2,
+    "RMSE": 830.04,
+    "MAPE": 5.7,
+    "n": 1000
+   },
+   "Formül": {
+    "MAE": 2374.4,
+    "RMSE": 3597.23,
+    "MAPE": 27.01,
+    "n": 1000
+   }
+  }
+ },
+ "guven": {
+  "kalibrasyon": [
+   {
+    "seviye": "Yüksek (≥75)",
+    "n": 445,
+    "MAPE": 5.66
+   },
+   {
+    "seviye": "Orta (50–75)",
+    "n": 322,
+    "MAPE": 5.82
+   },
+   {
+    "seviye": "Düşük (<50)",
+    "n": 233,
+    "MAPE": 9.91
+   }
+  ],
+  "aralik_kapsama_yuzde": 80.4,
+  "aralik": "%80 tahmin aralığı (konformal kantil regresyon)",
+  "aciklama": "Güven puanı; %10–%90 kantil aralığının genişliği, en yakın 5 geçmiş işe uzaklık ve eğitim aralığı dışında kalan değerlerden hesaplanır. 50'nin altında manuel kontrol önerilir."
+ },
+ "shap_genel_onem": [
+  {
+   "ozellik": "Yükseklik / kalınlık",
+   "deger": 0.4732
+  },
+  {
+   "ozellik": "Ölçü (alan)",
+   "deger": 0.3148
+  },
+  {
+   "ozellik": "Dolgu / sünger",
+   "deger": 0.2858
+  },
+  {
+   "ozellik": "Kumaş",
+   "deger": 0.1093
+  },
+  {
+   "ozellik": "Sipariş dönemi",
+   "deger": 0.092
+  },
+  {
+   "ozellik": "Konfor katmanı",
+   "deger": 0.0851
+  },
+  {
+   "ozellik": "Adet",
+   "deger": 0.0806
+  },
+  {
+   "ozellik": "Yay sistemi",
+   "deger": 0.059
+  },
+  {
+   "ozellik": "İşçilik seviyesi",
+   "deger": 0.0584
+  },
+  {
+   "ozellik": "Kapitone düğme",
+   "deger": 0.0448
+  }
+ ]
+}

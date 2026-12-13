@@ -65,6 +65,26 @@ class Sepet extends ChangeNotifier {
     }, adet);
   }
 
+  /// Yapay zekâ fiyat analizinden seçilen senaryoyu sepete ekler. Satış fiyatı, sepetin %15 operasyon + %20 kâr
+  /// eklemesinden sonra aynı tutara ulaşacak baz bedele çevrilir; sunucu fiyatı siparişte yeniden hesaplar.
+  void yzEkle(Map<String, dynamic> spec, double satisFiyati, int adet, String senaryo) {
+    final baz = satisFiyati / ((1 + operasyonOrani) * (1 + karOrani));
+    final olcu = '${spec['en_cm']}x${spec['boy_cm']}${(spec['yukseklik_cm'] ?? 0) != 0 ? 'x${spec['yukseklik_cm']}' : ''} cm';
+    ekle({
+      'urun_adi': 'ÖZEL ÜRETİM ${(spec['tip'] as String).toUpperCase().replaceAll('_', ' ')} $olcu',
+      'kategori': 'OZEL URETIM',
+      'fiyat': baz,
+      'stok': null,
+      'ozel': spec,
+      'yz': spec,
+      'ozel_detay': {
+        'yontem_adi': 'Yapay zekâ fiyat tahmini · $senaryo',
+        'kesim_plani': null,
+        'malzeme_listesi': <dynamic>[],
+      },
+    }, adet);
+  }
+
   void adetAyarla(int id, int adet) {
     if (adet <= 0) {
       cikar(id);
@@ -87,7 +107,12 @@ class Sepet extends ChangeNotifier {
 
   List<Map<String, Object?>> get istekKalemleri => [
         for (final s in satirlar)
-          if (s.ozel) {'ozel': s.urun['ozel'], 'adet': s.adet} else {'urun_id': s.id, 'adet': s.adet},
+          if (s.urun['yz'] != null)
+            {'yz': s.urun['yz'], 'kaynak': 'ai', 'adet': s.adet}
+          else if (s.ozel)
+            {'ozel': s.urun['ozel'], 'adet': s.adet}
+          else
+            {'urun_id': s.id, 'adet': s.adet},
       ];
 }
 

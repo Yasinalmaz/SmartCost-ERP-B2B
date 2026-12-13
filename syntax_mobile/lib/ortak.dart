@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'api.dart';
 import 'tema.dart';
 
 void bildir(BuildContext context, String mesaj, {bool hata = false}) {
@@ -96,6 +97,45 @@ class KategoriGorseli extends StatelessWidget {
         ),
       ),
       child: Center(child: Icon(b.ikon, size: ikonBoyutu ?? (boyut ?? 120) * 0.45, color: b.renk)),
+    );
+  }
+}
+
+/// Ürün görseli: sunucudaki gerçek fotoğraf ya da üretilmiş 3B stüdyo görseli (/gorseller/...).
+/// Görsel yoksa ya da yüklenemezse kategoriye özel renkli simgeye düşer.
+class UrunGorseli extends StatelessWidget {
+  const UrunGorseli(
+      {super.key, required this.yol, required this.kategori, this.boyut, this.yuvarlak = 12, this.ikonBoyutu});
+  final String? yol;
+  final String kategori;
+  final double? boyut;
+  final double yuvarlak;
+  final double? ikonBoyutu;
+
+  @override
+  Widget build(BuildContext context) {
+    final yedek = KategoriGorseli(kategori: kategori, boyut: boyut, yuvarlak: yuvarlak, ikonBoyutu: ikonBoyutu);
+    if (yol == null || yol!.isEmpty) return yedek;
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(yuvarlak),
+      child: SizedBox(
+        width: boyut,
+        height: boyut,
+        child: ColoredBox(
+          color: const Color(0xFFF3F1ED),
+          child: Image.network(
+            '$apiAdresi${yol!}',
+            fit: BoxFit.cover,
+            filterQuality: FilterQuality.medium,
+            errorBuilder: (_, _, _) => yedek,
+            frameBuilder: (context, child, kare, senkron) => AnimatedOpacity(
+              opacity: senkron || kare != null ? 1 : 0,
+              duration: const Duration(milliseconds: 250),
+              child: child,
+            ),
+          ),
+        ),
+      ),
     );
   }
 }
@@ -284,8 +324,13 @@ class OzelDetayOzeti extends StatelessWidget {
     const stil = TextStyle(color: gri, fontSize: 12);
     final plan = detay['kesim_plani'] as Map<String, dynamic>?;
     final liste = (detay['malzeme_listesi'] as List<dynamic>? ?? []).cast<Map<String, dynamic>>();
+    final yz = detay['yz'] as Map<String, dynamic>?;
     final satirlar = <String>[
       '${detay['yontem_adi']}',
+      if (detay['ozet'] != null) '${detay['ozet']}',
+      if (yz != null && yz['ai'] != null)
+        'Formül ${tl(((yz['formul'] as Map)['satis_fiyati'] as num))} · yapay zekâ ${tl((yz['satis_fiyati'] as num))}'
+            '${yz['guven'] != null ? ' · güven %${(yz['guven'] as Map)['puan']}' : ''}',
       if (plan != null)
         'Kesim: ${plan['rulo_eni_cm']} cm rulo · ${ondalik(plan['uzunluk_m'] as num)} m kumaş · '
             '${plan['parca_sayisi']} parça · fire %${ondalik(plan['fire_yuzde'] as num, 1)}',

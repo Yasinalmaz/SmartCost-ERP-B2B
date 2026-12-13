@@ -118,6 +118,15 @@ def _dayanak(k: dict) -> str:
         return "Fiyat dayanağı: katalog liste fiyatı" + (" (kampanyalı fiyat uygulanmıştır)." if k.get("indirimli_fiyat") else ".")
     d = k["ozel_detay"]
     f = d["fiyat"]
+    if d.get("yz"):
+        y = d["yz"]
+        if y["kaynak"] == "ai" and y.get("ai"):
+            s = (f"Fiyat dayanağı: yapay zekâ fiyat tahmini ({y['ai']['model']}, geçmiş işlerden öğrenilmiş model); "
+                 f"tahmini birim satış {tl(y['satis_fiyati'])}, formül fiyatı {tl(y['formul']['satis_fiyati'])}")
+            if y.get("guven"):
+                s += f", tahmin güveni %{y['guven']['puan']}"
+            return s + "."
+        return f"Fiyat dayanağı: formül (malzeme listesi + standart işçilik), birim satış {tl(y['formul']['satis_fiyati'])}."
     if d["yontem"] == "katalog_olcek":
         s = (f"Fiyat dayanağı: katalog ölçek modeli; {d['model']} serisinin katalog ebatlarından öğrenilen modelle "
              f"baz fiyat {tl(f['baz_fiyat'])}")
@@ -291,6 +300,12 @@ def dogrula(metin: str, hesap: dict, bilgi: BilgiBankasi, tarih: datetime, gecer
             f = k["ozel_detay"]["fiyat"]
             izinli_tutar |= {round(f["baz_fiyat"], 2), round(f.get("ozel_uretim_farki", 0), 2)}
     izinli_yuzde = {round(hesap["operasyon_orani"] * 100, 2), round(hesap["kar_orani"] * 100, 2)}
+    for k in hesap["kalemler"]:            # yapay zekâ ile fiyatlanan kalem: tahmin, formül fiyatı ve güven puanı
+        y = (k.get("ozel_detay") or {}).get("yz") if k.get("ozel") else None
+        if y:
+            izinli_tutar |= {round(y["satis_fiyati"], 2), round(y["formul"]["satis_fiyati"], 2)}
+            if y.get("guven"):
+                izinli_yuzde.add(round(float(y["guven"]["puan"]), 2))
     tutar_sayisi = 0
     for s in satirlar:
         kaynakli = bool(KAYNAK_RE.search(s))

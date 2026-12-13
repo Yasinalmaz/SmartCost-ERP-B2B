@@ -1,0 +1,5 @@
+# E-posta servisinin gizli anahtarları GitHub’a yüklenmez
+backend/eposta_ayar.json
+
+# Yapay zekâ fiyat modeli ilk açılışta yerelde eğitilir (kütüphane sürümüne bağlı ikili dosya)
+backend/veri/yz_fiyat/modeller.joblib

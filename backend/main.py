@@ -19,6 +19,7 @@ from typing import Optional
 from fastapi import Depends, FastAPI, Header, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import Response
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from sqlalchemy import func
 from sqlalchemy.orm import Session
@@ -27,7 +28,14 @@ from database import (SIPARIS_DURUMLARI, KayitDogrulama, Kullanici, OzelParametr
                       TeklifKalemi, Urun, get_db, sifre_ozeti, veritabanini_hazirla)
 from eposta import EpostaHatasi, demo_modu, dogrulama_kodu_gonder
 from nlp import Ayristirici
+from asistan import SatisAsistani
+from gorsel import GERCEK_KLASORU, GORSEL_KLASORU, gorsel_yolu
 from teklif_metni import BilgiBankasi, teklif_uret
+import yz_fiyat
+from yz_fiyat.tanim import (AKSESUARLAR as YZ_AKSESUAR, DOLGULAR as YZ_DOLGU, ISCILIK as YZ_ISCILIK, KUMASLAR as YZ_KUMAS,
+                            MUSTERI as YZ_MUSTERI, TIPLER as YZ_TIPLER, UYGUN as YZ_UYGUN, YAYLAR as YZ_YAY,
+                            formul_fiyati, ozet_metni as yz_ozet, parametreleri_uygula as yz_parametre_uygula,
+                            tamamla as yz_tamamla)
 from ozel_olcu import (DOLGU_KELIMELERI, KUMAS_KELIMELERI, MALZEME_ADLARI, SUNGER_KELIMELERI, TIPLER,
                        OzelOlcuMotoru)
 
@@ -39,6 +47,14 @@ GIZLI_ANAHTAR = b"smartcost-gedik-2026"   # oturum anahtarlarını imzalamak iç
 
 app = FastAPI(title="SmartCost ERP & B2B Portalı", version="3.1")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+GERCEK_KLASORU.mkdir(parents=True, exist_ok=True)
+# ürün görselleri: üretilmiş 3B stüdyo görselleri + (varsa) gerçek fotoğraflar (gorsel.py)
+app.mount("/gorseller", StaticFiles(directory=GORSEL_KLASORU), name="gorseller")
+# etkileşimli 3B önizleme (three.js): Flutter web bunu iframe olarak gömer (web3d/onizleme.html)
+# Windows kayıt defteri .js dosyalarını text/plain bildirebilir; tarayıcı ES modüllerini o zaman yüklemez.
+import mimetypes  # noqa: E402
+mimetypes.add_type("text/javascript", ".js")
+app.mount("/3b", StaticFiles(directory=GORSEL_KLASORU.parent.parent / "web3d"), name="web3d")
 
 veritabanini_hazirla()
 _db = SessionLocal()
@@ -51,12 +67,16 @@ def _motor_kur() -> OzelOlcuMotoru:
     db = SessionLocal()
     try:
         parametreler = {p.anahtar: p.deger for p in db.query(OzelParametre).all()}
+        yz_parametre_uygula(parametreler)      # yapay zekâ ekranındaki formül de aynı birim fiyatları kullanır
         return OzelOlcuMotoru(db.query(Urun).all(), parametreler)
     finally:
         db.close()
 
 
 ozel_motor = _motor_kur()
+satis_asistani = SatisAsistani()   # sohbetle ihtiyaç analizi, öneri ve sözlü onayla sipariş (asistan.py)
+yz_fiyat.baslat()                  # yapay zekâ fiyat motoru arka planda yüklenir (model yoksa bir kez eğitilir)
+satis_asistani.yz_motor = yz_fiyat.motor
 bilgi_bankasi = BilgiBankasi()   # teklif metninde kullanılabilecek doğrulanmış kurumsal bilgiler (veri/bilgi_bankasi.json)
 
 
@@ -96,9 +116,31 @@ class OzelOlcuSpec(BaseModel):
     adet: int = Field(default=1, gt=0)
 
 
+class YzSpec(BaseModel):
+    """Yapay zekâ fiyat analizi için özel üretim ürün tanımı (yz_fiyat/tanim.py)."""
+    tip: str
+    en_cm: Optional[float] = None
+    boy_cm: Optional[float] = None
+    yukseklik_cm: Optional[float] = None
+    kumas: Optional[str] = None
+    dolgu: Optional[str] = None
+    yay: Optional[str] = None
+    katman: Optional[int] = None
+    cekmece: Optional[int] = None
+    havuz: Optional[bool] = None
+    dugme: Optional[int] = None
+    iscilik: Optional[int] = None
+    aksesuar: Optional[list[str]] = None
+    adet: int = Field(default=1, gt=0)
+    acil: Optional[bool] = None
+    musteri: Optional[str] = None
+
+
 class SepetKalemi(BaseModel):
     urun_id: Optional[int] = None          # katalog ürünü
     ozel: Optional[OzelOlcuSpec] = None    # ya da özel ölçü ürünü
+    yz: Optional[YzSpec] = None            # ya da yapay zekâ ile fiyatlanan özel üretim
+    kaynak: str = "ai"                     # yz kaleminde fiyat kaynağı: ai | formul
     adet: int = Field(gt=0)
 
 
@@ -174,7 +216,8 @@ def _kullanici_json(k: Kullanici) -> dict:
 def _urun_json(u: Urun) -> dict:
     return {"id": u.id, "kategori": u.kategori, "model": u.model, "ebat": u.ebat,
             "urun_adi": u.urun_adi, "liste_fiyati": u.birim_fiyati,
-            "indirimli_fiyat": u.indirimli_fiyat, "fiyat": u.gecerli_fiyat, "stok": u.stok_adedi}
+            "indirimli_fiyat": u.indirimli_fiyat, "fiyat": u.gecerli_fiyat, "stok": u.stok_adedi,
+            "gorsel": gorsel_yolu(u.kategori, u.model, satis_asistani.kb)}
 
 
 def _ozel_satir(spec: dict, adet: int) -> dict:
@@ -189,6 +232,37 @@ def _ozel_satir(spec: dict, adet: int) -> dict:
             "ozel_detay": sonuc}
 
 
+def _yz_satir(spec: dict, adet: int, kaynak: str = "ai") -> dict:
+    """Yapay zekâ ile fiyatlanan özel üretim kalemi. Fiyat sunucuda yeniden hesaplanır (istemciye güvenilmez).
+    Seçilen satış fiyatı (yapay zekâ ya da formül) teklif hesabında %15 operasyon + %20 kâr eklendikten sonra
+    aynı tutara ulaşacak şekilde baz bedele çevrilir."""
+    s = yz_tamamla({**spec, "adet": adet})
+    f = formul_fiyati(s)
+    r = None
+    if kaynak != "formul" and yz_fiyat.motor.hazir:
+        r = yz_fiyat.motor.analiz(s, senaryo=False, benzer=False)
+    satis = r["ai"]["satis_fiyati"] if r else f["satis_fiyati"]
+    baz = round(satis / ((1 + OPERASYON_ORANI) * (1 + KAR_ORANI)), 2)
+    t = YZ_TIPLER[s["tip"]]
+    ad = f"ÖZEL ÜRETİM {t['ad'].upper()} {s['en_cm']:g}x{s['boy_cm']:g}" + (f"x{s['yukseklik_cm']:g}" if s["yukseklik_cm"] else "") + " cm"
+    yontem_adi = f"Yapay zekâ fiyat tahmini ({r['ai']['model']})" if r else "Formül (malzeme listesi + standart işçilik)"
+    def para(x):
+        return f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + " TL"
+    aciklama = (f"birim satış {para(satis)} (formül {para(f['satis_fiyati'])}), tahmin güveni %{r['guven']['puan']}"
+                if r else f"birim satış {para(f['satis_fiyati'])}")
+    detay = {"spec": {**s, "tip": s["tip"]}, "yontem": "yapay_zeka" if r else "formul", "yontem_adi": yontem_adi,
+             "model": None, "standart_urun": False, "olcum": {"alan_m2": round(s["en_cm"] * s["boy_cm"] / 1e4, 3)},
+             "kesim_plani": None, "malzeme_listesi": [], "ozet": yz_ozet(s),
+             "fiyat": {"baz_fiyat": baz, "baz_aciklama": aciklama, "yukseklik_carpani": 1.0, "ozel_uretim_farki": 0.0,
+                       "birim_fiyat": baz, "beklenen_hata_yuzde": (r or {}).get("model_ozet", {}).get("ai_MAPE"), "beta": None},
+             "yz": {"kaynak": "ai" if r else "formul", "formul": f, "satis_fiyati": satis,
+                    "ai": r["ai"] if r else None, "guven": r["guven"] if r else None,
+                    "aciklama": (r.get("aciklama") or {}).get("cumle") if r else None}}
+    return {"id": None, "urun_id": None, "ozel": True, "kategori": "OZEL URETIM", "model": None, "ebat": "",
+            "urun_adi": ad, "liste_fiyati": baz, "indirimli_fiyat": None, "fiyat": baz, "stok": None, "adet": adet,
+            "birim_fiyat": baz, "tutar": round(baz * adet, 2), "ozel_detay": detay}
+
+
 def _hesapla(kalemler: list, db: Session) -> dict:
     """Maliyet dökümü üretir. Veritabanını değiştirmez.
 
@@ -197,6 +271,9 @@ def _hesapla(kalemler: list, db: Session) -> dict:
     birlesik: dict[int, int] = defaultdict(int)
     ozel_satirlar = []
     for k in kalemler:
+        if isinstance(k, dict) and k.get("yz"):
+            ozel_satirlar.append(_yz_satir(k["yz"], k["adet"], k.get("kaynak", "ai")))
+            continue
         if isinstance(k, dict):
             satir = _ozel_satir(k["ozel"], k["adet"])
             if satir["ozel_detay"].get("standart_urun"):        # istenen ölçü katalogda birebir var -> stoklu ürün
@@ -429,7 +506,8 @@ def katalog(kategori: str = "", q: str = "", siralama: str = "onerilen", db: Ses
     for u in sorgu.order_by(Urun.id).all():
         anahtar = (u.kategori, u.model)
         g = gruplar.setdefault(anahtar, {"anahtar": f"{u.kategori}|{u.model}", "kategori": u.kategori,
-                                         "model": u.model, "varyantlar": []})
+                                         "model": u.model, "varyantlar": [],
+                                         "gorsel": gorsel_yolu(u.kategori, u.model, satis_asistani.kb)})
         g["varyantlar"].append({"id": u.id, "ebat": u.ebat, "urun_adi": u.urun_adi,
                                 "liste_fiyati": u.birim_fiyati, "indirimli_fiyat": u.indirimli_fiyat,
                                 "fiyat": u.gecerli_fiyat, "stok": u.stok_adedi})
@@ -483,7 +561,9 @@ def metin_ayristir(istek: MetinIstegi, db: Session = Depends(get_db)):
 def _istek_kalemleri(kalemler: list[SepetKalemi]) -> list:
     sonuc = []
     for k in kalemler:
-        if k.ozel is not None:
+        if k.yz is not None:
+            sonuc.append({"yz": k.yz.model_dump(exclude={"adet"}, exclude_none=True), "adet": k.adet, "kaynak": k.kaynak})
+        elif k.ozel is not None:
             sonuc.append({"ozel": k.ozel.model_dump(exclude={"adet"}), "adet": k.adet})
         elif k.urun_id is not None:
             sonuc.append((k.urun_id, k.adet))
@@ -504,6 +584,42 @@ def sepet_onayla(istek: SepetIstegi, k: Kullanici = Depends(aktif_kullanici), db
     hesap = _hesapla(_istek_kalemleri(istek.kalemler), db)
     t = _siparis_olustur(hesap, k.firma or k.ad_soyad, istek.talep, k.id, db)
     return _siparis_json(t, detay=True)
+
+
+# ================================================================== SATIŞ ASİSTANI (sohbet)
+class AsistanMesaji(BaseModel):
+    sohbet_id: Optional[str] = None
+    mesaj: str = Field(default="", max_length=600)
+
+
+@app.post("/asistan/mesaj")
+def asistan_mesaj(istek: AsistanMesaji, k: Kullanici = Depends(aktif_kullanici), db: Session = Depends(get_db)):
+    """Satış asistanına bir mesaj gönderir. Asistan ihtiyacı çıkarır, ürün önerir; müşteri açıkça onay verdiğinde
+    siparişi oluşturur (fiyat/toplam yalnızca _hesapla'dan, kayıt _siparis_olustur ile)."""
+    yz_fiyat.baslat()   # yapay zekâ fiyat motoru hazır değilse yeniden yüklemeyi dener
+    urunler = db.query(Urun).filter(Urun.kategori.in_(["ALEZ", "CARSAF", "PIKE", "YASTIK", "YASTIK KILIFI", "YORGAN",
+                                                         "NEVRESIM", "YATAK", "BAZA", "BASLIK", "SET", "YATAK PEDI"])).all()
+
+    def hesapla(kalemler):
+        return _hesapla(kalemler, db)
+
+    def siparis_ver(kalemler, talep):
+        t = _siparis_olustur(_hesapla(kalemler, db), k.firma or k.ad_soyad, talep, k.id, db)
+        return _siparis_json(t, detay=True)
+
+    return satis_asistani.mesaj(istek.sohbet_id, k.id, istek.mesaj, urunler, hesapla, siparis_ver)
+
+
+@app.post("/asistan/sifirla")
+def asistan_sifirla(istek: AsistanMesaji, k: Kullanici = Depends(aktif_kullanici)):
+    satis_asistani.sifirla(istek.sohbet_id, k.id)
+    return {"tamam": True}
+
+
+@app.get("/asistan/model")
+def asistan_model():
+    """Asistanın kullandığı modellerin özeti (niyet sınıflandırıcı doğruluğu, bilgi bankası boyutu, LLM durumu)."""
+    return satis_asistani.model_bilgisi()
 
 
 def _arsiv_hesap(t: TeklifArsivi, db: Session) -> dict:
@@ -581,6 +697,52 @@ def ozel_fiyatla(spec: OzelOlcuSpec):
     return ozel_motor.fiyatla(spec.model_dump())
 
 
+# ================================================================== YAPAY ZEKÂ FİYAT TAHMİNİ (yz_fiyat/)
+@app.get("/yz-fiyat/secenekler")
+def yz_secenekler():
+    """Özel üretim formu için ürün tipleri, ölçü sınırları ve her tipe uygun malzeme/aksesuar seçenekleri."""
+    return {"tipler": [{"tip": k, "ad": t["ad"], "grup": t["grup"], "en": t["en"], "boy": t["boy"], "yukseklik": t["h"],
+                        "varsayilan": t["std"], "uygun": YZ_UYGUN[k]} for k, t in YZ_TIPLER.items()],
+            "kumaslar": YZ_KUMAS, "dolgular": YZ_DOLGU, "yaylar": YZ_YAY, "iscilik": {str(k): v for k, v in YZ_ISCILIK.items()},
+            "aksesuarlar": YZ_AKSESUAR, "musteri": YZ_MUSTERI, "durum": _yz_durum()}
+
+
+def _yz_durum() -> dict:
+    yz_fiyat.baslat()          # hazır değilse yeniden yüklemeyi dener
+    m = yz_fiyat.motor
+    return {"hazir": m.hazir, "hata": m.hata, "model": m.model_ozeti() if m.hazir else None}
+
+
+@app.post("/yz-fiyat/analiz")
+def yz_analiz(spec: YzSpec):
+    """Formül fiyatı + yapay zekâ tahmini, maliyet kırılımı, güven, benzer geçmiş işler, SHAP açıklaması ve senaryolar."""
+    try:
+        s = yz_tamamla(spec.model_dump(exclude_none=True))
+    except ValueError as e:
+        raise HTTPException(422, str(e))
+    if not yz_fiyat.motor.hazir:
+        return {"hazir": False, "durum": _yz_durum(), "spec": s, "ozet": yz_ozet(s), "formul": formul_fiyati(s)}
+    return {"hazir": True, **yz_fiyat.motor.analiz(s)}
+
+
+@app.get("/yz-fiyat/model-karti")
+def yz_model_karti():
+    """Veri seti, model karşılaştırması (MAE/MAPE/RMSE), çapraz doğrulama, güven kalibrasyonu ve SHAP önemleri."""
+    return {"durum": _yz_durum(), "kart": yz_fiyat.motor.kart}
+
+
+@app.post("/yz-fiyat/yeniden-egit")
+def yz_yeniden_egit(_: Kullanici = Depends(yonetici)):
+    """Geçmiş iş veri setini güncel birim fiyatlarla (yönetici parametreleri) yeniden üretir ve modelleri yeniden eğitir."""
+    from yz_fiyat.model import VERI, egit
+    from yz_fiyat.veri_uret import kaydet as veri_kaydet
+    veri_kaydet(VERI)
+    kart = egit(log=lambda *a: None)
+    yz_fiyat.motor.M = None
+    yz_fiyat.motor.yukle(egit_gerekirse=False)
+    return {"tamam": True, "kart": kart}
+
+
 @app.get("/siparislerim")
 def siparislerim(k: Kullanici = Depends(aktif_kullanici), db: Session = Depends(get_db)):
     q = db.query(TeklifArsivi).filter(TeklifArsivi.kullanici_id == k.id).order_by(TeklifArsivi.id.desc())
@@ -609,8 +771,12 @@ def siparis_onayla(istek: TalepIstegi, db: Session = Depends(get_db)):
 
 
 @app.get("/arsiv-pdf-indir/{siparis_id}")
-def arsiv_pdf_indir(siparis_id: int, token: str = "", db: Session = Depends(get_db)):
-    """PDF tarayıcıda yeni sekmede açıldığı için oturum anahtarı ?token= ile gelir."""
+def arsiv_pdf_indir(siparis_id: int, token: str = "", kopya: str = "", db: Session = Depends(get_db)):
+    """PDF tarayıcıda yeni sekmede açıldığı için oturum anahtarı ?token= ile gelir.
+
+    Müşteri kendi siparişinin müşteri kopyasını alır. Yönetici varsayılan olarak iç maliyet raporunu alır;
+    ?kopya=musteri ile müşteriye gönderilecek kopyayı da indirebilir. Tasarım sipariş durumuna göre değişir.
+    """
     from pdf_olustur import teklif_pdf
     k = aktif_kullanici(f"Bearer {token}", db)
     t = db.get(TeklifArsivi, siparis_id)
@@ -618,9 +784,15 @@ def arsiv_pdf_indir(siparis_id: int, token: str = "", db: Session = Depends(get_
         raise HTTPException(404, "Sipariş bulunamadı")
     if k.rol != "yonetici" and t.kullanici_id != k.id:
         raise HTTPException(403, "Bu siparişi görüntüleme yetkiniz yok.")
+    gorunum = "yonetici" if k.rol == "yonetici" and kopya != "musteri" else "musteri"
     mektup = teklif_uret(_arsiv_hesap(t, db), t.musteri_adi, t.seri_no, t.tarih, bilgi=bilgi_bankasi, mod="sablon")
-    return Response(teklif_pdf(t, mektup), media_type="application/pdf",
-                    headers={"Content-Disposition": f'inline; filename="{t.seri_no}.pdf"'})
+    sahip = db.get(Kullanici, t.kullanici_id) if t.kullanici_id else None
+    ek = {"musteri": {"eposta": sahip.eposta, "ad_soyad": sahip.ad_soyad} if sahip else {},
+          "kalem": {u.id: {"kategori": u.kategori, "stok": u.stok_adedi}
+                    for u in db.query(Urun).filter(Urun.id.in_([x.urun_id for x in t.kalemler if x.urun_id])).all()}}
+    ad = f"{t.seri_no}{'-ic-rapor' if gorunum == 'yonetici' else ''}.pdf"
+    return Response(teklif_pdf(t, mektup, gorunum=gorunum, ek=ek), media_type="application/pdf",
+                    headers={"Content-Disposition": f'inline; filename="{ad}"'})
 
 
 # ================================================================== YÖNETİCİ

@@ -3,11 +3,12 @@ import 'package:flutter/material.dart';
 import '../api.dart';
 import '../sepet.dart';
 import '../tema.dart';
-import 'akilli_siparis_sayfasi.dart';
+import 'asistan_balonu.dart';
 import 'katalog_sayfasi.dart';
 import 'ozel_olcu_sayfasi.dart';
 import 'sepet_sayfasi.dart';
 import 'siparislerim_sayfasi.dart';
+import '../yz_fiyat.dart';
 
 /// Müşterinin gördüğü e-ticaret vitrini: üst menü + sayfalar.
 class MusteriPortali extends StatefulWidget {
@@ -25,10 +26,10 @@ class _MusteriPortaliState extends State<MusteriPortali> {
 
   static const _menu = [
     (Icons.storefront_outlined, 'Ürünler'),
-    (Icons.auto_awesome_outlined, 'Akıllı Sipariş'),
     (Icons.design_services_outlined, 'Özel Ölçü'),
     (Icons.shopping_cart_outlined, 'Sepetim'),
     (Icons.receipt_long_outlined, 'Siparişlerim'),
+    (Icons.auto_graph_outlined, 'AI Fiyat'),
   ];
 
   @override
@@ -40,7 +41,7 @@ class _MusteriPortaliState extends State<MusteriPortali> {
 
   void _git(int sayfa) => setState(() {
         _sayfa = sayfa;
-        if (sayfa == 4) _siparisYenile++;
+        if (sayfa == 3) _siparisYenile++;
       });
 
   void _ara(String metin) {
@@ -89,7 +90,7 @@ class _MusteriPortaliState extends State<MusteriPortali> {
               const SizedBox(width: 16),
               if (genis)
                 for (var i = 0; i < _menu.length; i++)
-                  if (i != 3)
+                  if (i != 2)
                     _MenuDugmesi(
                       ikon: _menu[i].$1,
                       metin: _menu[i].$2,
@@ -104,10 +105,10 @@ class _MusteriPortaliState extends State<MusteriPortali> {
                   padding: const EdgeInsets.only(left: 4),
                   child: FilledButton.icon(
                     style: FilledButton.styleFrom(
-                      backgroundColor: _sayfa == 3 ? vurgu : lacivert,
+                      backgroundColor: _sayfa == 2 ? vurgu : lacivert,
                       padding: const EdgeInsets.symmetric(horizontal: 16),
                     ),
-                    onPressed: () => _git(3),
+                    onPressed: () => _git(2),
                     icon: Badge(
                       isLabelVisible: sepet.toplamAdet > 0,
                       label: Text('${sepet.toplamAdet}'),
@@ -122,12 +123,18 @@ class _MusteriPortaliState extends State<MusteriPortali> {
           ),
         ),
         Expanded(
-          child: IndexedStack(index: _sayfa, children: [
-            KatalogSayfasi(arama: _arama, akilliSiparisAc: () => _git(1), ozelOlcuAc: () => _git(2)),
-            AkilliSiparisSayfasi(sepeteGit: () => _git(3)),
-            OzelOlcuSayfasi(sepeteGit: () => _git(3)),
-            SepetSayfasi(alisveriseDon: () => _git(0), siparislerimeGit: () => _git(4)),
-            SiparislerimSayfasi(key: ValueKey(_siparisYenile)),
+          child: Stack(children: [
+            Positioned.fill(
+              child: IndexedStack(index: _sayfa, children: [
+                KatalogSayfasi(arama: _arama, aiFiyatAc: () => _git(4), ozelOlcuAc: () => _git(1)),
+                OzelOlcuSayfasi(sepeteGit: () => _git(2)),
+                SepetSayfasi(alisveriseDon: () => _git(0), siparislerimeGit: () => _git(3)),
+                SiparislerimSayfasi(key: ValueKey(_siparisYenile)),
+                YzFiyatSayfasi(sepeteGit: () => _git(2)),
+              ]),
+            ),
+            // Sağ altta her sayfada görünen satış asistanı (canlı destek balonu gibi)
+            Positioned.fill(child: AsistanBalonu(siparislerimeGit: () => _git(3))),
           ]),
         ),
       ]),

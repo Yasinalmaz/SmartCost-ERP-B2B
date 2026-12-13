@@ -19,7 +19,7 @@ class SepetSayfasi extends StatelessWidget {
           return BosDurum(
             ikon: Icons.shopping_cart_outlined,
             baslik: 'Sepetiniz boş',
-            aciklama: 'Ürünleri katalogdan ekleyebilir ya da Akıllı Sipariş ile tek seferde oluşturabilirsiniz.',
+            aciklama: 'Ürünleri katalogdan, satış asistanından ya da AI Fiyat sayfasından ekleyebilirsiniz.',
             eylem: FilledButton.icon(
               onPressed: alisveriseDon,
               icon: const Icon(Icons.storefront_outlined),
@@ -76,7 +76,7 @@ class _SepetListesi extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.fromLTRB(20, 14, 20, 14),
             child: Row(children: [
-              KategoriGorseli(kategori: s.kategori, boyut: 64, yuvarlak: 10),
+              UrunGorseli(yol: s.urun['gorsel'] as String?, kategori: s.kategori, boyut: 64, yuvarlak: 10),
               const SizedBox(width: 16),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

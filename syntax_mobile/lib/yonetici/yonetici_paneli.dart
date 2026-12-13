@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../api.dart';
 import '../tema.dart';
+import '../yz_fiyat.dart';
 import 'gosterge_paneli.dart';
 import 'musteri_yonetimi.dart';
 import 'ozel_uretim_ayarlari.dart';
@@ -27,6 +28,8 @@ class _YoneticiPaneliState extends State<YoneticiPaneli> {
     (Icons.design_services_outlined, Icons.design_services, 'Özel Üretim'),
     (Icons.groups_outlined, Icons.groups, 'Müşteriler'),
     (Icons.admin_panel_settings_outlined, Icons.admin_panel_settings, 'Personel'),
+    (Icons.auto_graph_outlined, Icons.auto_graph, 'AI Fiyat Analizi'),
+    (Icons.model_training_outlined, Icons.model_training, 'AI Model Kartı'),
   ];
 
   @override
@@ -40,7 +43,9 @@ class _YoneticiPaneliState extends State<YoneticiPaneli> {
       2 => const UrunYonetimi(),
       3 => const OzelUretimAyarlari(),
       4 => const MusteriYonetimi(),
-      _ => const PersonelYonetimi(),
+      5 => const PersonelYonetimi(),
+      6 => const YzFiyatSayfasi(),
+      _ => const ModelKartiSayfasi(),
     };
 
     return Scaffold(

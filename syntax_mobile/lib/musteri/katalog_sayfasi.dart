@@ -6,9 +6,9 @@ import '../tema.dart';
 import 'urun_detay.dart';
 
 class KatalogSayfasi extends StatefulWidget {
-  const KatalogSayfasi({super.key, required this.arama, required this.akilliSiparisAc, required this.ozelOlcuAc});
+  const KatalogSayfasi({super.key, required this.arama, required this.aiFiyatAc, required this.ozelOlcuAc});
   final ValueNotifier<String> arama;
-  final VoidCallback akilliSiparisAc;
+  final VoidCallback aiFiyatAc;
   final VoidCallback ozelOlcuAc;
 
   @override
@@ -95,7 +95,7 @@ class _KatalogSayfasiState extends State<KatalogSayfasi> {
                 padding: EdgeInsets.fromLTRB(genis ? 16 : 16, 24, genis ? 32 : 16, 0),
                 sliver: SliverList.list(children: [
                   if (_kategori.isEmpty && widget.arama.value.isEmpty) ...[
-                    _Afis(akilliSiparisAc: widget.akilliSiparisAc, ozelOlcuAc: widget.ozelOlcuAc),
+                    _Afis(aiFiyatAc: widget.aiFiyatAc, ozelOlcuAc: widget.ozelOlcuAc),
                     const SizedBox(height: 24),
                   ],
                   if (!genis) ...[
@@ -180,8 +180,8 @@ class _KatalogSayfasiState extends State<KatalogSayfasi> {
 
 // ---------------------------------------------------------------- vitrin afişi
 class _Afis extends StatelessWidget {
-  const _Afis({required this.akilliSiparisAc, required this.ozelOlcuAc});
-  final VoidCallback akilliSiparisAc;
+  const _Afis({required this.aiFiyatAc, required this.ozelOlcuAc});
+  final VoidCallback aiFiyatAc;
   final VoidCallback ozelOlcuAc;
 
   @override
@@ -197,21 +197,21 @@ class _Afis extends StatelessWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             const Rozet('YENİ', renk: vurgu, ikon: Icons.auto_awesome),
             const SizedBox(height: 14),
-            const Text('Siparişinizi yazın, teklifiniz hazır olsun.',
+            const Text('Özel üretim fiyatınızı yapay zekâ çıkarsın.',
                 style: TextStyle(color: Colors.white, fontSize: 26, fontWeight: FontWeight.w700)),
             const SizedBox(height: 8),
             Text(
-              '"20 adet golden yatak 90x200 ve 40 tane microfiber yastık" gibi yazmanız yeterli. '
-              'Ürünler, ebatlar ve adetler otomatik tanınır, stok anında kontrol edilir.',
+              'Ölçü, malzeme ve işçiliği seçin; formül fiyatının yanında geçmiş işlerden öğrenen modelin tahmini, '
+              'maliyet kırılımı, benzer işler ve fiyatı etkileyen faktörler gelsin. Sağ alttaki asistana da yazabilirsiniz.',
               style: TextStyle(color: Colors.white.withValues(alpha: 0.75), height: 1.5),
             ),
             const SizedBox(height: 20),
             Wrap(spacing: 12, runSpacing: 10, children: [
               FilledButton.icon(
                 style: FilledButton.styleFrom(backgroundColor: vurgu),
-                onPressed: akilliSiparisAc,
-                icon: const Icon(Icons.auto_awesome),
-                label: const Text('Akıllı Sipariş Oluştur'),
+                onPressed: aiFiyatAc,
+                icon: const Icon(Icons.auto_graph),
+                label: const Text('Yapay Zekâ ile Fiyatla'),
               ),
               OutlinedButton.icon(
                 style: OutlinedButton.styleFrom(
@@ -353,7 +353,10 @@ class UrunKarti extends StatelessWidget {
         onTap: () => urunDetayGoster(context, grup),
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           Stack(children: [
-            SizedBox(height: 160, width: double.infinity, child: KategoriGorseli(kategori: kategori, yuvarlak: 0, ikonBoyutu: 64)),
+            SizedBox(
+                height: 160,
+                width: double.infinity,
+                child: UrunGorseli(yol: grup['gorsel'] as String?, kategori: kategori, yuvarlak: 0, ikonBoyutu: 64)),
             if (kampanyali)
               const Positioned(
                 left: 12,

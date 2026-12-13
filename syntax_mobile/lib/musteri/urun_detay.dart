@@ -32,7 +32,7 @@ class _UrunDetayState extends State<_UrunDetay> {
   }
 
   void _sepeteEkle() {
-    sepet.ekle({..._varyant, 'kategori': _kategori}, _adet);
+    sepet.ekle({..._varyant, 'kategori': _kategori, 'gorsel': widget.grup['gorsel']}, _adet);
     Navigator.pop(context);
     bildir(context, '${_varyant['urun_adi']} × $_adet sepete eklendi');
   }
@@ -44,7 +44,8 @@ class _UrunDetayState extends State<_UrunDetay> {
     final indirimli = _varyant['indirimli_fiyat'] as num?;
     final listeFiyati = _varyant['liste_fiyati'] as num;
 
-    final gorsel = KategoriGorseli(kategori: _kategori, boyut: genis ? 300 : 160, yuvarlak: 16);
+    final gorsel = UrunGorseli(
+        yol: widget.grup['gorsel'] as String?, kategori: _kategori, boyut: genis ? 300 : 160, yuvarlak: 16);
 
     final bilgiler = Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
       Text(kategoriBilgi(_kategori).ad.toUpperCase(),

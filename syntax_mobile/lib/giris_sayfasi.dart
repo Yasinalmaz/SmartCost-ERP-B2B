@@ -399,11 +399,11 @@ class _TanitimPaneli extends StatelessWidget {
         const SizedBox(height: 18),
         Text(
           'Otel, yurt ve kurumsal müşteriler için yatak, baza ve ev tekstili tedarik portalı. '
-          'Siparişinizi yazın; ürünleri, ebatları ve adetleri sistem tanısın.',
+          'Satış asistanıyla konuşun; özel üretim fiyatını yapay zekâ çıkarsın.',
           style: TextStyle(color: Colors.white.withValues(alpha: 0.75), fontSize: 16, height: 1.5),
         ),
         const SizedBox(height: 36),
-        const _Ozellik(Icons.auto_awesome, 'Akıllı sipariş', 'Serbest metinden otomatik ürün ve adet tespiti'),
+        const _Ozellik(Icons.auto_graph, 'Yapay zekâ fiyat tahmini', 'Geçmiş işlerden öğrenen, açıklanabilir fiyat'),
         const _Ozellik(Icons.inventory_2_outlined, 'Anlık stok kontrolü', '1.400+ ürün, gerçek zamanlı stok'),
         const _Ozellik(Icons.picture_as_pdf_outlined, 'Resmi PDF teklif', 'Seri numaralı, şeffaf maliyet dökümü'),
         const Spacer(),

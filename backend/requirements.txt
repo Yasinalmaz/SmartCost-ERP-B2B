@@ -2,3 +2,11 @@ fastapi
 uvicorn
 sqlalchemy
 fpdf2
+# yapay zekâ fiyat tahmini (yz_fiyat/)
+numpy
+pandas
+scikit-learn
+lightgbm
+xgboost
+shap
+joblib

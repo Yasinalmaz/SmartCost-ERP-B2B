@@ -131,7 +131,7 @@ class _UrunYonetimiState extends State<UrunYonetimi> {
                         for (final u in urunler)
                           DataRow(cells: [
                             DataCell(Row(mainAxisSize: MainAxisSize.min, children: [
-                              KategoriGorseli(kategori: u['kategori'] as String, boyut: 34, yuvarlak: 8),
+                              UrunGorseli(yol: u['gorsel'] as String?, kategori: u['kategori'] as String, boyut: 34, yuvarlak: 8),
                               const SizedBox(width: 10),
                               Text(u['urun_adi'] as String, style: const TextStyle(fontWeight: FontWeight.w600)),
                             ])),

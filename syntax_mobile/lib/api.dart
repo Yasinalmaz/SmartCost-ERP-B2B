@@ -119,8 +119,10 @@ class Api {
     oturum.value = null;
   }
 
-  /// Sipariş PDF'ini yeni sekmede açar.
-  static Future<void> pdfAc(int siparisId) async {
-    await launchUrl(_uri('/arsiv-pdf-indir/$siparisId', {'token': _token}), webOnlyWindowName: '_blank');
+  /// Sipariş PDF'ini yeni sekmede açar. Müşteri kendi kopyasını, yönetici iç maliyet raporunu alır;
+  /// yönetici [musteriKopyasi] ile müşteriye gönderilecek kopyayı da açabilir.
+  static Future<void> pdfAc(int siparisId, {bool musteriKopyasi = false}) async {
+    await launchUrl(_uri('/arsiv-pdf-indir/$siparisId', {'token': _token, 'kopya': musteriKopyasi ? 'musteri' : null}),
+        webOnlyWindowName: '_blank');
   }
 }

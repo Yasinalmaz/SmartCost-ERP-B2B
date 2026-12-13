@@ -1,0 +1,7712 @@
+{
+ "kaynak": "Bambi / Yataş Ev Tekstili – Ürün Malzeme Analizi (07.10.2026 fiyat listesi). Malzeme bilgileri ürün adlarına ve malzemelerin genel özelliklerine dayanır; kesin içerik için üretici etiketi doğrulanmalıdır.",
+ "urunler": [
+  {
+   "kategori": "ALEZ",
+   "model": "COVERLAY FITTED ALEZ SIVI GECIRMEZ",
+   "ad": "Coverlay Fitted Alez (Sıvı Geçirmez)",
+   "kumas": "Pamuk-polyester örme (frotte/jarse) üst yüzey",
+   "dolgu": "Dolgusuz, tek katlı",
+   "alt_katman": "TPU su geçirmez membran; çevresi lastikli kenar bandı",
+   "ozellikler": "Sıvı geçirmez, nefes alır, hışırtısız, yatağı tamamen sarar, makinede yıkanır",
+   "etiketler": [
+    "sivi_gecirmez",
+    "nefes_alir",
+    "sessiz",
+    "kolay_bakim",
+    "hijyen"
+   ],
+   "onizleme": {
+    "tur": "alez",
+    "katmanlar": [
+     {
+      "ad": "Örme frotte yüzey",
+      "cm": 0.8,
+      "renk": "#FFFFFF"
+     },
+     {
+      "ad": "TPU su geçirmez membran",
+      "cm": 0.3,
+      "renk": "#60A5FA"
+     }
+    ],
+    "etek": "tam",
+    "yukseklik": 1.1,
+    "renk": "#FFFFFF"
+   },
+   "sekil": "Örme frotte yüzey + TPU su geçirmez membran; çevresi lastikli etek"
+  },
+  {
+   "kategori": "ALEZ",
+   "model": "FITTED ALEZ",
+   "ad": "Fitted Alez",
+   "kumas": "Polyester/pamuk karışım kumaş",
+   "dolgu": "İnce elyaf kapitone",
+   "alt_katman": "Lastikli etek (çevre bandı)",
+   "ozellikler": "Su geçirmez değil; toz-leke koruması, yumuşak, kaymaz",
+   "etiketler": [
+    "yumusak",
+    "ekonomik",
+    "leke_koruma"
+   ],
+   "onizleme": {
+    "tur": "alez",
+    "katmanlar": [
+     {
+      "ad": "Kapitoneli polyester yüzey",
+      "cm": 1.5,
+      "renk": "#F8FAFC"
+     }
+    ],
+    "etek": "tam",
+    "yukseklik": 1.5,
+    "renk": "#F8FAFC"
+   },
+   "sekil": "Kapitoneli polyester yüzey; çevresi lastikli etek"
+  },
+  {
+   "kategori": "ALEZ",
+   "model": "PAMUK ALEZ",
+   "ad": "Pamuk Alez",
+   "kumas": "%100 pamuk kumaş",
+   "dolgu": "Pamuk dolgu, kapitone dikiş",
+   "alt_katman": "Köşe lastikleri",
+   "ozellikler": "Doğal, nefes alır, teri emer, alerjiye dost; sıvı geçirmez değil",
+   "etiketler": [
+    "dogal",
+    "nefes_alir",
+    "alerji_dostu",
+    "ter_emer"
+   ],
+   "onizleme": {
+    "tur": "alez",
+    "katmanlar": [
+     {
+      "ad": "Pamuk kumaş + pamuk dolgu",
+      "cm": 2,
+      "renk": "#FFFBEB"
+     }
+    ],
+    "etek": "kose",
+    "yukseklik": 2,
+    "renk": "#FFFBEB"
+   },
+   "sekil": "Pamuk kumaş + pamuk dolgu; köşe lastikleri"
+  },
+  {
+   "kategori": "ALEZ",
+   "model": "YUN ALEZ",
+   "ad": "Yün Alez",
+   "kumas": "Pamuk kumaş",
+   "dolgu": "Yün dolgu, kapitone",
+   "alt_katman": "Köşe lastikleri",
+   "ozellikler": "Isı dengeleyici (kış sıcak / yaz serin), nem çeker, doğal; hassas yıkama ister",
+   "etiketler": [
+    "isi_dengeleyici",
+    "dogal",
+    "nem_ceker",
+    "sicak"
+   ],
+   "onizleme": {
+    "tur": "alez",
+    "katmanlar": [
+     {
+      "ad": "Pamuk kumaş + yün dolgu",
+      "cm": 2.5,
+      "renk": "#F5F0E1"
+     }
+    ],
+    "etek": "kose",
+    "yukseklik": 2.5,
+    "renk": "#F5F0E1"
+   },
+   "sekil": "Pamuk kumaş + yün dolgu; köşe lastikleri"
+  },
+  {
+   "kategori": "ALEZ",
+   "model": "PROFERA FITTED ALEZ SIVI GECIRMEZ",
+   "ad": "Profera Fitted Alez (Sıvı Geçirmez)",
+   "kumas": "Pamuk-polyester örme yüzey",
+   "dolgu": "Dolgusuz",
+   "alt_katman": "TPU su geçirmez membran; lastikli etek",
+   "ozellikler": "Sıvı geçirmez, hijyenik, sessiz, nefes alır",
+   "etiketler": [
+    "sivi_gecirmez",
+    "hijyen",
+    "sessiz",
+    "nefes_alir"
+   ],
+   "onizleme": {
+    "tur": "alez",
+    "katmanlar": [
+     {
+      "ad": "Örme yüzey",
+      "cm": 0.8,
+      "renk": "#F1F5F9"
+     },
+     {
+      "ad": "TPU su geçirmez membran",
+      "cm": 0.3,
+      "renk": "#3B82F6"
+     }
+    ],
+    "etek": "tam",
+    "yukseklik": 1.1,
+    "renk": "#F1F5F9"
+   },
+   "sekil": "Örme yüzey + TPU su geçirmez membran; çevresi lastikli etek"
+  },
+  {
+   "kategori": "ALEZ",
+   "model": "PROFERA KAPITONELI YASTIK ALEZI (1 CIFT)",
+   "ad": "Profera Kapitoneli Yastık Alezi (1 çift)",
+   "kumas": "Polyester/pamuk kumaş",
+   "dolgu": "Elyaf kapitone",
+   "alt_katman": "Fermuarlı/zarf kapama",
+   "ozellikler": "Yastığı leke ve terden korur, yumuşak",
+   "etiketler": [
+    "yastik_koruma",
+    "yumusak",
+    "leke_koruma"
+   ],
+   "onizleme": {
+    "tur": "yastik_alez",
+    "katmanlar": [
+     {
+      "ad": "Kapitoneli kılıf",
+      "cm": 1.2,
+      "renk": "#F8FAFC"
+     }
+    ],
+    "etek": "yastik",
+    "yukseklik": 1.2,
+    "renk": "#F8FAFC"
+   },
+   "sekil": "Kapitoneli kılıf; yastığı saran kılıf"
+  },
+  {
+   "kategori": "ALEZ",
+   "model": "YASTIK ALEZ (KAPITONELI)",
+   "ad": "Yastık Alezi (Kapitoneli)",
+   "kumas": "Polyester/pamuk kumaş",
+   "dolgu": "Elyaf kapitone",
+   "alt_katman": "Zarf kapama",
+   "ozellikler": "Yumuşak koruma, su geçirmez değil",
+   "etiketler": [
+    "yastik_koruma",
+    "yumusak",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "yastik_alez",
+    "katmanlar": [
+     {
+      "ad": "Kapitoneli kılıf",
+      "cm": 1.2,
+      "renk": "#FFFFFF"
+     }
+    ],
+    "etek": "yastik",
+    "yukseklik": 1.2,
+    "renk": "#FFFFFF"
+   },
+   "sekil": "Kapitoneli kılıf; yastığı saran kılıf"
+  },
+  {
+   "kategori": "ALEZ",
+   "model": "YASTIK ALEZ (SIVI GECIRMEZ)",
+   "ad": "Yastık Alezi (Sıvı Geçirmez)",
+   "kumas": "Örme yüzey",
+   "dolgu": "Dolgusuz",
+   "alt_katman": "TPU su geçirmez membran",
+   "ozellikler": "Sıvı ve ter geçirmez, yastığı hijyenik tutar",
+   "etiketler": [
+    "yastik_koruma",
+    "sivi_gecirmez",
+    "hijyen"
+   ],
+   "onizleme": {
+    "tur": "yastik_alez",
+    "katmanlar": [
+     {
+      "ad": "Örme yüzey + TPU membran",
+      "cm": 0.8,
+      "renk": "#DBEAFE"
+     }
+    ],
+    "etek": "yastik",
+    "yukseklik": 0.8,
+    "renk": "#DBEAFE"
+   },
+   "sekil": "Örme yüzey + TPU membran; yastığı saran kılıf"
+  },
+  {
+   "kategori": "ALEZ",
+   "model": "PED ALEZ",
+   "ad": "Ped Alez",
+   "kumas": "Polyester kumaş",
+   "dolgu": "İnce elyaf kapitone",
+   "alt_katman": "Köşe lastikleri",
+   "ozellikler": "Ekonomik, ince, hafif koruma",
+   "etiketler": [
+    "ekonomik",
+    "hafif"
+   ],
+   "onizleme": {
+    "tur": "alez",
+    "katmanlar": [
+     {
+      "ad": "İnce kapitoneli ped",
+      "cm": 1,
+      "renk": "#FFFFFF"
+     }
+    ],
+    "etek": "kose",
+    "yukseklik": 1,
+    "renk": "#FFFFFF"
+   },
+   "sekil": "İnce kapitoneli ped; köşe lastikleri"
+  },
+  {
+   "kategori": "ALEZ",
+   "model": "PED ALEZ (SIVI GECIRMEZ)",
+   "ad": "Ped Alez (Sıvı Geçirmez)",
+   "kumas": "Polyester kumaş",
+   "dolgu": "İnce elyaf",
+   "alt_katman": "TPU su geçirmez membran; köşe lastikleri",
+   "ozellikler": "Ekonomik sıvı geçirmez koruma",
+   "etiketler": [
+    "ekonomik",
+    "sivi_gecirmez"
+   ],
+   "onizleme": {
+    "tur": "alez",
+    "katmanlar": [
+     {
+      "ad": "İnce ped",
+      "cm": 0.8,
+      "renk": "#FFFFFF"
+     },
+     {
+      "ad": "TPU su geçirmez membran",
+      "cm": 0.3,
+      "renk": "#93C5FD"
+     }
+    ],
+    "etek": "kose",
+    "yukseklik": 1.1,
+    "renk": "#FFFFFF"
+   },
+   "sekil": "İnce ped + TPU su geçirmez membran; köşe lastikleri"
+  },
+  {
+   "kategori": "CARSAF",
+   "model": "PMK FITTED CARSAF TKM",
+   "ad": "PMK Fitted Çarşaf Takımı",
+   "kumas": "Pamuk dokuma (ranforce)",
+   "dolgu": "—",
+   "alt_katman": "Çevre lastikli",
+   "ozellikler": "Yatağa tam oturur, nefes alır, dayanıklı",
+   "etiketler": [
+    "dogal",
+    "nefes_alir",
+    "dayanikli",
+    "lastikli"
+   ],
+   "onizleme": {
+    "tur": "carsaf",
+    "yukseklik": 0.6,
+    "renk": "#DBEAFE",
+    "etek": "tam"
+   },
+   "sekil": "Lastikli (fitted), yatağı tamamen saran"
+  },
+  {
+   "kategori": "CARSAF",
+   "model": "PMK FITTED PENYE CARSAF TKM",
+   "ad": "PMK Fitted Penye Çarşaf Takımı",
+   "kumas": "Pamuk penye (örme)",
+   "dolgu": "—",
+   "alt_katman": "Çevre lastikli",
+   "ozellikler": "Esnek, yumuşak, ütü istemez, ekonomik",
+   "etiketler": [
+    "esnek",
+    "yumusak",
+    "utu_istemez",
+    "ekonomik",
+    "lastikli"
+   ],
+   "onizleme": {
+    "tur": "carsaf",
+    "yukseklik": 0.6,
+    "renk": "#FCE7F3",
+    "etek": "tam"
+   },
+   "sekil": "Lastikli (fitted), yatağı tamamen saran"
+  },
+  {
+   "kategori": "CARSAF",
+   "model": "LASTIKLI CARSAF (PAMUK)",
+   "ad": "Lastikli Çarşaf (Pamuk)",
+   "kumas": "%100 pamuk dokuma",
+   "dolgu": "—",
+   "alt_katman": "Çevre lastikli",
+   "ozellikler": "Doğal, ter emer, dayanıklı, renk haslığı iyi",
+   "etiketler": [
+    "dogal",
+    "ter_emer",
+    "dayanikli",
+    "lastikli"
+   ],
+   "onizleme": {
+    "tur": "carsaf",
+    "yukseklik": 0.6,
+    "renk": "#FFFFFF",
+    "etek": "tam"
+   },
+   "sekil": "Lastikli (fitted), yatağı tamamen saran"
+  },
+  {
+   "kategori": "PIKE",
+   "model": "PIKE WAFFLE",
+   "ad": "Pike Waffle",
+   "kumas": "Petek (waffle) dokulu %100 pamuk",
+   "dolgu": "Dolgusuz",
+   "alt_katman": "—",
+   "ozellikler": "Hafif, havadar, emici; yaz için ideal",
+   "etiketler": [
+    "hafif",
+    "serin",
+    "yazlik",
+    "dogal",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "pike",
+    "yukseklik": 1.5,
+    "renk": "#F5F0E6",
+    "desen": "waffle",
+    "desen_renk": "#D6CDBB"
+   },
+   "sekil": "Petek (waffle) dokulu"
+  },
+  {
+   "kategori": "PIKE",
+   "model": "PIKE BOEMO",
+   "ad": "Pike Boemo",
+   "kumas": "Pamuk/pamuk karışım jakarlı",
+   "dolgu": "Dolgusuz",
+   "alt_katman": "—",
+   "ozellikler": "Desenli, hafif, yıkanabilir",
+   "etiketler": [
+    "hafif",
+    "desenli",
+    "kolay_bakim"
+   ],
+   "onizleme": {
+    "tur": "pike",
+    "yukseklik": 1.5,
+    "renk": "#F8E1C8",
+    "desen": "karo",
+    "desen_renk": "#E07A5F"
+   },
+   "sekil": "Desenli jakar"
+  },
+  {
+   "kategori": "PIKE",
+   "model": "PIKE DAZZLE",
+   "ad": "Pike Dazzle",
+   "kumas": "Pamuk karışım jakarlı",
+   "dolgu": "Dolgusuz",
+   "alt_katman": "—",
+   "ozellikler": "Dokulu yüzey, hafif",
+   "etiketler": [
+    "hafif",
+    "dokulu"
+   ],
+   "onizleme": {
+    "tur": "pike",
+    "yukseklik": 1.5,
+    "renk": "#E0F2FE",
+    "desen": "daire",
+    "desen_renk": "#38BDF8"
+   },
+   "sekil": "Daire desenli"
+  },
+  {
+   "kategori": "PIKE",
+   "model": "PIKE FARINA",
+   "ad": "Pike Farina",
+   "kumas": "Kalın pamuk dokuma (muhtemelen muslin/gofre)",
+   "dolgu": "Dolgusuz",
+   "alt_katman": "—",
+   "ozellikler": "Büyük ebat, premium, kalın ve yumuşak",
+   "etiketler": [
+    "premium",
+    "kalin",
+    "yumusak",
+    "buyuk_ebat"
+   ],
+   "onizleme": {
+    "tur": "pike",
+    "yukseklik": 2.5,
+    "renk": "#EDE6D6",
+    "desen": "kapitone",
+    "desen_renk": "#C9BBA0"
+   },
+   "sekil": "Kalın dokulu"
+  },
+  {
+   "kategori": "PIKE",
+   "model": "PIKE LORIS",
+   "ad": "Pike Loris",
+   "kumas": "Pamuk karışım",
+   "dolgu": "Dolgusuz",
+   "alt_katman": "—",
+   "ozellikler": "Hafif, ekonomik",
+   "etiketler": [
+    "hafif",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "pike",
+    "yukseklik": 1.5,
+    "renk": "#FDE2E4",
+    "desen": "serit",
+    "desen_renk": "#F4A6B0"
+   },
+   "sekil": "Şeritli"
+  },
+  {
+   "kategori": "PIKE",
+   "model": "PIKE REMUS",
+   "ad": "Pike Remus",
+   "kumas": "Pamuk karışım",
+   "dolgu": "Dolgusuz",
+   "alt_katman": "—",
+   "ozellikler": "Hafif, ekonomik",
+   "etiketler": [
+    "hafif",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "pike",
+    "yukseklik": 1.5,
+    "renk": "#E5E7EB",
+    "desen": "cizgili",
+    "desen_renk": "#9CA3AF"
+   },
+   "sekil": "Çizgili"
+  },
+  {
+   "kategori": "PIKE",
+   "model": "PIKE TKM (SOLVE)",
+   "ad": "Pike Takımı Solve",
+   "kumas": "Pamuk pike + yastık kılıfı takımı",
+   "dolgu": "Dolgusuz",
+   "alt_katman": "Takım (kılıflar)",
+   "ozellikler": "Set halinde, premium dokuma",
+   "etiketler": [
+    "premium",
+    "takim"
+   ],
+   "onizleme": {
+    "tur": "pike",
+    "yukseklik": 1.5,
+    "renk": "#DCE6E9",
+    "desen": "waffle",
+    "desen_renk": "#9FB4BB",
+    "ek": "kilif"
+   },
+   "sekil": "Petek (waffle) dokulu"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (AIRSMART)",
+   "ad": "Airsmart Yastık",
+   "kumas": "Örme kumaş kılıf",
+   "dolgu": "Hava kanallı (delikli) köpük/elyaf",
+   "alt_katman": "—",
+   "ozellikler": "Yüksek hava sirkülasyonu, terletmez",
+   "etiketler": [
+    "serin",
+    "terletmez",
+    "nefes_alir"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "delikli",
+    "yukseklik": 13,
+    "renk": "#F8FAFC"
+   },
+   "sekil": "Hava kanallı (delikli) form, ~13 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (ANTI STRES)",
+   "ad": "Anti Stres Yastık",
+   "kumas": "Karbon iplikli kumaş",
+   "dolgu": "Silikonlu elyaf",
+   "alt_katman": "—",
+   "ozellikler": "Statik elektriği azaltır, rahatlatıcı",
+   "etiketler": [
+    "antistatik",
+    "rahatlatici",
+    "yumusak"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "standart",
+    "yukseklik": 14,
+    "renk": "#E5E7EB"
+   },
+   "sekil": "Klasik dikdörtgen form, ~14 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (BAMBU)",
+   "ad": "Bambu Yastık",
+   "kumas": "Bambu viskon karışımlı kumaş",
+   "dolgu": "Silikonlu elyaf",
+   "alt_katman": "—",
+   "ozellikler": "Antibakteriyel, nem çeker, serin, yumuşak",
+   "etiketler": [
+    "antibakteriyel",
+    "nem_ceker",
+    "serin",
+    "yumusak",
+    "hijyen"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "standart",
+    "yukseklik": 15,
+    "renk": "#E7F3E4"
+   },
+   "sekil": "Klasik dikdörtgen form, ~15 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (BIOSALT)",
+   "ad": "Biosalt Yastık",
+   "kumas": "Tuz mineralli kumaş",
+   "dolgu": "Elyaf/visco",
+   "alt_katman": "—",
+   "ozellikler": "Nem dengeleme, antibakteriyel iddiası",
+   "etiketler": [
+    "nem_ceker",
+    "antibakteriyel",
+    "premium",
+    "visco"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 11,
+    "renk": "#F5F3EE"
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~11 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (BLACKSAND)",
+   "ad": "Blacksand Yastık",
+   "kumas": "Volkanik kum mineralli kumaş",
+   "dolgu": "Visco/elyaf",
+   "alt_katman": "—",
+   "ozellikler": "Isı düzenleme, terapi amaçlı",
+   "etiketler": [
+    "isi_dengeleyici",
+    "terapi",
+    "premium",
+    "visco"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 11,
+    "renk": "#3F3F46"
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~11 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (BORJEN)",
+   "ad": "Borjen Yastık",
+   "kumas": "Bor mineralli kumaş",
+   "dolgu": "Elyaf/visco",
+   "alt_katman": "—",
+   "ozellikler": "Antibakteriyel, antifungal iddiası",
+   "etiketler": [
+    "antibakteriyel",
+    "hijyen",
+    "premium",
+    "visco"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 11,
+    "renk": "#E5E0F0"
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~11 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (CAPPADOCIA NATURA)",
+   "ad": "Cappadocia Natura Yastık",
+   "kumas": "Doğal mineral/kil katkılı kumaş",
+   "dolgu": "Doğal karışım dolgu",
+   "alt_katman": "—",
+   "ozellikler": "Doğal içerik, nefes alır",
+   "etiketler": [
+    "dogal",
+    "nefes_alir",
+    "premium"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "standart",
+    "yukseklik": 14,
+    "renk": "#E7D3BE"
+   },
+   "sekil": "Klasik dikdörtgen form, ~14 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (CLIMEXTRA)",
+   "ad": "Climextra Yastık",
+   "kumas": "Isı düzenleyici (PCM) kumaş",
+   "dolgu": "Visco/elyaf",
+   "alt_katman": "—",
+   "ozellikler": "Isı dengeleyici, terletmez",
+   "etiketler": [
+    "isi_dengeleyici",
+    "terletmez",
+    "serin",
+    "premium",
+    "visco"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 11,
+    "renk": "#DBEAFE"
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~11 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (KAPOK)",
+   "ad": "Kapok Yastık",
+   "kumas": "Pamuk kumaş",
+   "dolgu": "Kapok ağacı lifi",
+   "alt_katman": "—",
+   "ozellikler": "Çok hafif, doğal, nem iter, alerjiye dost",
+   "etiketler": [
+    "hafif",
+    "dogal",
+    "alerji_dostu",
+    "nem_iter"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "standart",
+    "yukseklik": 14,
+    "renk": "#FBF3DB"
+   },
+   "sekil": "Klasik dikdörtgen form, ~14 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (KAZ TUYU)",
+   "ad": "Kaz Tüyü Yastık",
+   "kumas": "Tüy geçirmez sık pamuk kumaş",
+   "dolgu": "Kaz tüyü/kuş tüyü",
+   "alt_katman": "—",
+   "ozellikler": "Çok yumuşak, kabarık; alerji riski",
+   "etiketler": [
+    "yumusak",
+    "kabarik",
+    "alerji_riski",
+    "premium"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kabarik",
+    "yukseklik": 19,
+    "renk": "#FFFFFF"
+   },
+   "sekil": "Kabarık, yumuşak form, ~19 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (MAGNASAND THERAPY)",
+   "ad": "Magnasand Therapy Yastık",
+   "kumas": "Mineral/manyetik katkılı kumaş",
+   "dolgu": "Visco",
+   "alt_katman": "—",
+   "ozellikler": "Terapi amaçlı, boyun desteği",
+   "etiketler": [
+    "ortopedik",
+    "boyun_destegi",
+    "terapi",
+    "premium",
+    "visco"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 11,
+    "renk": "#D9D3E8"
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~11 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (MICROFIBER)",
+   "ad": "Microfiber Yastık",
+   "kumas": "Polyester kumaş",
+   "dolgu": "Polyester mikrolif",
+   "alt_katman": "—",
+   "ozellikler": "Ekonomik, hafif, yıkanabilir, alerji yapmaz",
+   "etiketler": [
+    "ekonomik",
+    "hafif",
+    "kolay_bakim",
+    "alerji_dostu"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "standart",
+    "yukseklik": 15,
+    "renk": "#FFFFFF"
+   },
+   "sekil": "Klasik dikdörtgen form, ~15 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (MORBIDO)",
+   "ad": "Morbido Yastık",
+   "kumas": "Polyester kumaş",
+   "dolgu": "Polyester elyaf",
+   "alt_katman": "—",
+   "ozellikler": "En ekonomik, yumuşak",
+   "etiketler": [
+    "ekonomik",
+    "yumusak"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "standart",
+    "yukseklik": 13,
+    "renk": "#F3F4F6"
+   },
+   "sekil": "Klasik dikdörtgen form, ~13 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (NORA)",
+   "ad": "Nora Yastık",
+   "kumas": "Premium örme kumaş",
+   "dolgu": "Visco/özel elyaf",
+   "alt_katman": "—",
+   "ozellikler": "Konfor ve destek",
+   "etiketler": [
+    "premium",
+    "boyun_destegi",
+    "visco"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 12,
+    "renk": "#EDE9FE"
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~12 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (PAMUK)",
+   "ad": "Pamuk Yastık",
+   "kumas": "%100 pamuk kumaş",
+   "dolgu": "Pamuk dolgu",
+   "alt_katman": "—",
+   "ozellikler": "Doğal, sert-sıkı, nefes alır",
+   "etiketler": [
+    "dogal",
+    "sert",
+    "nefes_alir"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "standart",
+    "yukseklik": 11,
+    "renk": "#FFFDF7"
+   },
+   "sekil": "Klasik dikdörtgen form, ~11 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (PROFERA MICROFIBER)",
+   "ad": "Profera Microfiber Yastık",
+   "kumas": "Polyester kumaş",
+   "dolgu": "Mikrolif",
+   "alt_katman": "—",
+   "ozellikler": "Hafif, kabarık, kolay bakım",
+   "etiketler": [
+    "hafif",
+    "kabarik",
+    "kolay_bakim",
+    "yumusak"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kabarik",
+    "yukseklik": 16,
+    "renk": "#F8FAFC"
+   },
+   "sekil": "Kabarık, yumuşak form, ~16 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (ROOZY)",
+   "ad": "Roozy Yastık",
+   "kumas": "Örme kumaş",
+   "dolgu": "Visco/elyaf",
+   "alt_katman": "—",
+   "ozellikler": "Konfor yastığı",
+   "etiketler": [
+    "boyun_destegi",
+    "visco"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 12,
+    "renk": "#FCE7F3"
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~12 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (SLEEPGEL)",
+   "ad": "Sleepgel Yastık",
+   "kumas": "Serin tutan örme kumaş",
+   "dolgu": "Jel katmanlı visco",
+   "alt_katman": "—",
+   "ozellikler": "Soğutucu, ortopedik destek",
+   "etiketler": [
+    "serin",
+    "terletmez",
+    "ortopedik",
+    "boyun_destegi",
+    "premium",
+    "visco"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 12,
+    "renk": "#E0F2FE",
+    "ust_katman": {
+     "ad": "Jel katman",
+     "renk": "#60A5FA"
+    }
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~12 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (VISCOLORA)",
+   "ad": "Viscolora Yastık",
+   "kumas": "Örme kılıf",
+   "dolgu": "Visco (memory foam)",
+   "alt_katman": "—",
+   "ozellikler": "Vücudun şeklini alır, boyun desteği",
+   "etiketler": [
+    "ortopedik",
+    "boyun_destegi",
+    "visco"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 11,
+    "renk": "#EDE9FE"
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~11 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (VISCOVERA)",
+   "ad": "Viscovera Yastık",
+   "kumas": "Örme kılıf",
+   "dolgu": "Visco (memory foam)",
+   "alt_katman": "—",
+   "ozellikler": "Ortopedik, yavaş geri dönen yapı",
+   "etiketler": [
+    "ortopedik",
+    "boyun_destegi",
+    "visco",
+    "sert"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 10,
+    "renk": "#E0E7FF"
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~10 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (YUN)",
+   "ad": "Yün Yastık",
+   "kumas": "Pamuk kumaş",
+   "dolgu": "Yün dolgu",
+   "alt_katman": "—",
+   "ozellikler": "Isı dengeleyici, nem çeker",
+   "etiketler": [
+    "isi_dengeleyici",
+    "dogal",
+    "nem_ceker"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "standart",
+    "yukseklik": 14,
+    "renk": "#F5F0E1"
+   },
+   "sekil": "Klasik dikdörtgen form, ~14 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (DOVIS)",
+   "ad": "Dovis Yastık",
+   "kumas": "Polyester/pamuk kumaş",
+   "dolgu": "Elyaf",
+   "alt_katman": "—",
+   "ozellikler": "Orta segment konfor",
+   "etiketler": [
+    "yumusak"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "standart",
+    "yukseklik": 14,
+    "renk": "#EEF2F7"
+   },
+   "sekil": "Klasik dikdörtgen form, ~14 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (MAYA GOLD)",
+   "ad": "Maya Gold Yastık",
+   "kumas": "Premium kumaş",
+   "dolgu": "Visco/özel dolgu",
+   "alt_katman": "—",
+   "ozellikler": "Premium konfor",
+   "etiketler": [
+    "premium",
+    "visco",
+    "boyun_destegi"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 12,
+    "renk": "#F3E2B3"
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~12 cm"
+  },
+  {
+   "kategori": "YASTIK",
+   "model": "YASTIK (VISCOBALANCE)",
+   "ad": "Viscobalance Yastık",
+   "kumas": "Örme kılıf",
+   "dolgu": "Visco",
+   "alt_katman": "—",
+   "ozellikler": "Dengeli sertlikte ortopedik destek",
+   "etiketler": [
+    "ortopedik",
+    "boyun_destegi",
+    "visco",
+    "orta_sert"
+   ],
+   "onizleme": {
+    "tur": "yastik",
+    "stil": "kontur",
+    "yukseklik": 11,
+    "renk": "#E9E5F5"
+   },
+   "sekil": "Dalgalı (kontur) ortopedik form, ~11 cm"
+  },
+  {
+   "kategori": "YASTIK KILIFI",
+   "model": "YASTIK KILIFI PAMUK 2LI",
+   "ad": "Pamuk Yastık Kılıfı (2'li)",
+   "kumas": "%100 pamuk",
+   "dolgu": "—",
+   "alt_katman": "Zarf kapama",
+   "ozellikler": "Nefes alır, ekonomik",
+   "etiketler": [
+    "dogal",
+    "nefes_alir",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "kilif",
+    "stil": "duz",
+    "yukseklik": 14,
+    "renk": "#FFFFFF"
+   },
+   "sekil": "Zarf kapamalı sade kılıf"
+  },
+  {
+   "kategori": "YASTIK KILIFI",
+   "model": "YASTIK KILIFI PAMUK OXFORD 2LI",
+   "ad": "Pamuk Oxford Yastık Kılıfı (2'li)",
+   "kumas": "%100 pamuk",
+   "dolgu": "—",
+   "alt_katman": "Biyeli (çerçeveli) kenar",
+   "ozellikler": "Otel tipi şık görünüm",
+   "etiketler": [
+    "dogal",
+    "otel_tipi",
+    "sik"
+   ],
+   "onizleme": {
+    "tur": "kilif",
+    "stil": "oxford",
+    "yukseklik": 14,
+    "renk": "#F8FAFC"
+   },
+   "sekil": "Oxford: çevresi 5 cm biyeli (otel tipi)"
+  },
+  {
+   "kategori": "YASTIK KILIFI",
+   "model": "YASTIK KILIFI PAMUK BAGCIKLI 2LI",
+   "ad": "Pamuk Bağcıklı Yastık Kılıfı (2'li)",
+   "kumas": "%100 pamuk",
+   "dolgu": "—",
+   "alt_katman": "Bağcık kapama",
+   "ozellikler": "Dekoratif kapanış",
+   "etiketler": [
+    "dogal",
+    "dekoratif"
+   ],
+   "onizleme": {
+    "tur": "kilif",
+    "stil": "bagcikli",
+    "yukseklik": 14,
+    "renk": "#FFF7ED"
+   },
+   "sekil": "Uçları bağcıklı dekoratif kılıf"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN (ANTI STRES)",
+   "ad": "Anti Stres Yorgan",
+   "kumas": "Karbon iplikli kumaş",
+   "dolgu": "Silikonlu elyaf",
+   "alt_katman": "Kapitone dikiş",
+   "ozellikler": "Antistatik, hafif",
+   "etiketler": [
+    "antistatik",
+    "hafif"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 4,
+    "renk": "#E5E7EB",
+    "desen": "kapitone",
+    "desen_renk": "#9CA3AF"
+   },
+   "sekil": "Kalınlık ~4 cm; kare kapitone dikiş"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN (BAMBU)",
+   "ad": "Bambu Yorgan",
+   "kumas": "Bambu viskon karışımlı kumaş",
+   "dolgu": "Bambu lifi/elyaf",
+   "alt_katman": "Kapitone",
+   "ozellikler": "Antibakteriyel, serin, nem çeker",
+   "etiketler": [
+    "antibakteriyel",
+    "serin",
+    "nem_ceker",
+    "hijyen"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 4,
+    "renk": "#E7F3E4",
+    "desen": "kapitone",
+    "desen_renk": "#86A884"
+   },
+   "sekil": "Kalınlık ~4 cm; kare kapitone dikiş"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN (KAPOK)",
+   "ad": "Kapok Yorgan",
+   "kumas": "Pamuk kumaş",
+   "dolgu": "Kapok lifi",
+   "alt_katman": "Kapitone",
+   "ozellikler": "Çok hafif, doğal, alerjiye dost",
+   "etiketler": [
+    "hafif",
+    "dogal",
+    "alerji_dostu",
+    "premium"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 3.5,
+    "renk": "#FBF3DB",
+    "desen": "kapitone",
+    "desen_renk": "#C9B27C"
+   },
+   "sekil": "Kalınlık ~3.5 cm; kare kapitone dikiş"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN (MICROFIBER)",
+   "ad": "Microfiber Yorgan",
+   "kumas": "Polyester kumaş",
+   "dolgu": "Mikrolif",
+   "alt_katman": "Kapitone",
+   "ozellikler": "Ekonomik, hafif, makinede yıkanır",
+   "etiketler": [
+    "ekonomik",
+    "hafif",
+    "kolay_bakim"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 4.5,
+    "renk": "#FFFFFF",
+    "desen": "kapitone",
+    "desen_renk": "#CBD5E1"
+   },
+   "sekil": "Kalınlık ~4.5 cm; kare kapitone dikiş"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN (PAMUK)",
+   "ad": "Pamuk Yorgan",
+   "kumas": "%100 pamuk kumaş",
+   "dolgu": "Pamuk dolgu",
+   "alt_katman": "Kapitone",
+   "ozellikler": "Ağır, çok sıcak tutar, doğal",
+   "etiketler": [
+    "sicak",
+    "dogal",
+    "agir"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 7,
+    "renk": "#FFFDF7",
+    "desen": "kapitone",
+    "desen_renk": "#D6CBB0"
+   },
+   "sekil": "Kalınlık ~7 cm; kare kapitone dikiş"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN (PROFERA MICROFIBER)",
+   "ad": "Profera Microfiber Yorgan",
+   "kumas": "Polyester/pamuk kumaş",
+   "dolgu": "Mikrolif",
+   "alt_katman": "Kapitone",
+   "ozellikler": "Kabarık, kolay bakım",
+   "etiketler": [
+    "kabarik",
+    "kolay_bakim",
+    "yumusak"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 5.5,
+    "renk": "#F8FAFC",
+    "desen": "kapitone",
+    "desen_renk": "#CBD5E1"
+   },
+   "sekil": "Kalınlık ~5.5 cm; kare kapitone dikiş"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN (YUN)",
+   "ad": "Yün Yorgan",
+   "kumas": "Pamuk kumaş",
+   "dolgu": "Yün dolgu",
+   "alt_katman": "Kapitone",
+   "ozellikler": "Isı dengeleyici, nem çeker",
+   "etiketler": [
+    "isi_dengeleyici",
+    "dogal",
+    "nem_ceker",
+    "sicak"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 6,
+    "renk": "#F5F0E1",
+    "desen": "kapitone",
+    "desen_renk": "#CDBF9C"
+   },
+   "sekil": "Kalınlık ~6 cm; kare kapitone dikiş"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN (MICROLINE CIZGILI)",
+   "ad": "Microline Çizgili Yorgan",
+   "kumas": "Polyester kumaş",
+   "dolgu": "Mikrolif",
+   "alt_katman": "Çizgili dikiş (dolgu kaymaz)",
+   "ozellikler": "Hafif, ekonomik",
+   "etiketler": [
+    "hafif",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 4,
+    "renk": "#F1F5F9",
+    "desen": "cizgili",
+    "desen_renk": "#94A3B8"
+   },
+   "sekil": "Kalınlık ~4 cm; çizgi dikiş (dolgu kaymaz)"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN SET SLEEPSOFT (YORGAN+YASTIK KILIFI)",
+   "ad": "Sleepsoft Yorgan Seti",
+   "kumas": "Polyester yumuşak kumaş",
+   "dolgu": "Mikrolif yorgan",
+   "alt_katman": "+ yastık kılıfı",
+   "ozellikler": "Set, yumuşak tuşe",
+   "etiketler": [
+    "takim",
+    "yumusak"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 4.5,
+    "renk": "#E9D5FF",
+    "desen": "kapitone",
+    "desen_renk": "#C4B5FD",
+    "ek": "kilif"
+   },
+   "sekil": "Kalınlık ~4.5 cm; kare kapitone dikiş"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN SET DOWNY (YORGAN+YASTIK KILIFI) CK (SOMON-MAVI-ANTRASIT-EKRU)",
+   "ad": "Downy Yorgan Seti",
+   "kumas": "Polyester kumaş (renkli)",
+   "dolgu": "Mikrolif",
+   "alt_katman": "+ yastık kılıfı",
+   "ozellikler": "Kabarık, renk seçenekli",
+   "etiketler": [
+    "takim",
+    "kabarik",
+    "renkli"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 5,
+    "renk": "#F8B4A0",
+    "desen": "kapitone",
+    "desen_renk": "#E8806A",
+    "ek": "kilif"
+   },
+   "sekil": "Kalınlık ~5 cm; kare kapitone dikiş"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN SET MARIS (YOR+NEVRSM+Y.KILIFI)",
+   "ad": "Maris Yorgan Seti",
+   "kumas": "Pamuklu nevresim + yorgan",
+   "dolgu": "Mikrolif",
+   "alt_katman": "+ nevresim + yastık kılıfı",
+   "ozellikler": "Komple set",
+   "etiketler": [
+    "takim",
+    "komple_set"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 5,
+    "renk": "#BFD7EA",
+    "desen": "serit",
+    "desen_renk": "#5B8DB8",
+    "ek": "kilif"
+   },
+   "sekil": "Kalınlık ~5 cm; şeritli nevresimli set"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "YORGAN SET KILIS",
+   "ad": "Kilis Yorgan Seti",
+   "kumas": "Pamuk/saten kumaş",
+   "dolgu": "Yün/pamuk (geleneksel)",
+   "alt_katman": "Set",
+   "ozellikler": "Geleneksel el işi tarzı, ağır, çok sıcak",
+   "etiketler": [
+    "takim",
+    "sicak",
+    "agir",
+    "dogal",
+    "premium"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 7,
+    "renk": "#8B1E3F",
+    "desen": "karo",
+    "desen_renk": "#E9C46A",
+    "ek": "kilif"
+   },
+   "sekil": "Kalınlık ~7 cm; geleneksel karo kapitone"
+  },
+  {
+   "kategori": "YORGAN",
+   "model": "UYKU SETI 4 MEVSIM KILIS",
+   "ad": "4 Mevsim Kilis Uyku Seti",
+   "kumas": "Pamuk kumaş",
+   "dolgu": "Yün/pamuk, iki katlı",
+   "alt_katman": "Çıtçıtla birleşen katlar",
+   "ozellikler": "Yaz-kış kullanım, katmanlı",
+   "etiketler": [
+    "dort_mevsim",
+    "isi_dengeleyici",
+    "dogal",
+    "premium"
+   ],
+   "onizleme": {
+    "tur": "yorgan",
+    "yukseklik": 6,
+    "renk": "#F5F0E1",
+    "desen": "karo",
+    "desen_renk": "#B08D57",
+    "ek": "iki_kat"
+   },
+   "sekil": "Kalınlık ~6 cm; geleneksel karo kapitone"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM TKM (ESPIGA)",
+   "ad": "Espiga Nevresim Takımı",
+   "kumas": "Pamuk dokuma (balıksırtı desen)",
+   "dolgu": "—",
+   "alt_katman": "Nevresim + çarşaf + kılıf",
+   "ozellikler": "Dokulu, dayanıklı",
+   "etiketler": [
+    "dogal",
+    "dayanikli",
+    "dokulu"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#E8E2D6",
+    "desen": "cizgili",
+    "desen_renk": "#B9AE98"
+   },
+   "sekil": "İnce çizgili"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM TKM (VENTRA SOFT)",
+   "ad": "Ventra Soft Nevresim Takımı",
+   "kumas": "Yumuşak tuşeli pamuk/mikro karışım",
+   "dolgu": "—",
+   "alt_katman": "Takım",
+   "ozellikler": "Çok yumuşak, az buruşur",
+   "etiketler": [
+    "yumusak",
+    "utu_istemez"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#C9D6E3",
+    "desen": "duz",
+    "desen_renk": null
+   },
+   "sekil": "Düz renk"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM TKM (ARMURLU) (ANTRASIT-BEJ-HARDAL-INDIGO)",
+   "ad": "Armürlü Nevresim Takımı",
+   "kumas": "Armür dokuma pamuk",
+   "dolgu": "—",
+   "alt_katman": "Takım",
+   "ozellikler": "Kabartma dokulu, kalın",
+   "etiketler": [
+    "dogal",
+    "kalin",
+    "dokulu"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#4B5563",
+    "desen": "karo",
+    "desen_renk": "#6B7280"
+   },
+   "sekil": "Kareli/jakar desenli"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM TKM (POLY-COTTON-2) (MIRA) TRIPOLI-ORBITAL",
+   "ad": "Mira Poly-Cotton Nevresim Takımı",
+   "kumas": "Polyester-pamuk karışım",
+   "dolgu": "—",
+   "alt_katman": "Takım",
+   "ozellikler": "Az buruşur, çabuk kurur, ekonomik",
+   "etiketler": [
+    "utu_istemez",
+    "kolay_bakim",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#F1F5F9",
+    "desen": "daire",
+    "desen_renk": "#94A3B8"
+   },
+   "sekil": "Daire/puantiye desenli"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM TKM (RANFORCE-3) (LUMI) SAWON-SUNLIGHT-TROSIA",
+   "ad": "Lumi Ranforce Nevresim Takımı",
+   "kumas": "%100 pamuk ranforce",
+   "dolgu": "—",
+   "alt_katman": "Takım",
+   "ozellikler": "Sıkı dokuma, mat, dayanıklı",
+   "etiketler": [
+    "dogal",
+    "dayanikli",
+    "nefes_alir"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#FFF7E6",
+    "desen": "serit",
+    "desen_renk": "#F2C14E"
+   },
+   "sekil": "Geniş şeritli"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM TKM (JOVELYN)",
+   "ad": "Jovelyn Saten Nevresim Takımı",
+   "kumas": "Pamuk saten (premium)",
+   "dolgu": "—",
+   "alt_katman": "Takım",
+   "ozellikler": "Parlak, kaygan, lüks",
+   "etiketler": [
+    "saten",
+    "premium",
+    "parlak"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#E9D8C4",
+    "desen": "duz",
+    "desen_renk": null
+   },
+   "sekil": "Düz renk"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM TKM (ELY SATEN)",
+   "ad": "Ely Saten Nevresim Takımı",
+   "kumas": "Pamuk saten",
+   "dolgu": "—",
+   "alt_katman": "Takım",
+   "ozellikler": "Parlak, yumuşak",
+   "etiketler": [
+    "saten",
+    "parlak",
+    "yumusak",
+    "premium"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#F4F1EA",
+    "desen": "duz",
+    "desen_renk": null
+   },
+   "sekil": "Düz renk"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM TKM (MARINE)",
+   "ad": "Marine Saten Nevresim Takımı",
+   "kumas": "Pamuk saten",
+   "dolgu": "—",
+   "alt_katman": "Takım",
+   "ozellikler": "Premium, parlak",
+   "etiketler": [
+    "saten",
+    "premium",
+    "parlak"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#1E3A5F",
+    "desen": "duz",
+    "desen_renk": null
+   },
+   "sekil": "Düz renk"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM TKM (SATEN)",
+   "ad": "Saten Nevresim Takımı",
+   "kumas": "Pamuk saten",
+   "dolgu": "—",
+   "alt_katman": "Takım",
+   "ozellikler": "Pürüzsüz, serin",
+   "etiketler": [
+    "saten",
+    "serin",
+    "premium"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#F6EFE3",
+    "desen": "duz",
+    "desen_renk": null
+   },
+   "sekil": "Düz renk"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (COMO)",
+   "ad": "Como Nevresim Seti",
+   "kumas": "Pamuk/ranforce",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Günlük kullanım",
+   "etiketler": [
+    "dogal",
+    "gunluk"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#E2E8F0",
+    "desen": "serit",
+    "desen_renk": "#64748B"
+   },
+   "sekil": "Geniş şeritli"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (MUSLIN)",
+   "ad": "Müslin Nevresim Seti",
+   "kumas": "Çok katlı pamuk müslin",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Havadar, yıkandıkça yumuşar",
+   "etiketler": [
+    "dogal",
+    "nefes_alir",
+    "serin",
+    "yumusak"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#E7C8C8",
+    "desen": "kapitone",
+    "desen_renk": "#D4A5A5"
+   },
+   "sekil": "Kabarık dokulu"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (NUVELLA)",
+   "ad": "Nuvella Nevresim Seti",
+   "kumas": "Pamuk karışım",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Ekonomik",
+   "etiketler": [
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#FDF2F8",
+    "desen": "daire",
+    "desen_renk": "#DB98B5"
+   },
+   "sekil": "Daire/puantiye desenli"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (ORLINA)",
+   "ad": "Orlina Nevresim Seti",
+   "kumas": "Pamuk",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Orta segment",
+   "etiketler": [
+    "dogal"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#C9D8C5",
+    "desen": "duz",
+    "desen_renk": null
+   },
+   "sekil": "Düz renk"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (RANFORCE) ADISA",
+   "ad": "Ranforce Nevresim Seti Adisa",
+   "kumas": "%100 pamuk ranforce",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Dayanıklı, nefes alır, ekonomik; desen farkı",
+   "etiketler": [
+    "dogal",
+    "dayanikli",
+    "nefes_alir",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#FFFFFF",
+    "desen": "cizgili",
+    "desen_renk": "#60A5FA"
+   },
+   "sekil": "İnce çizgili"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (RANFORCE) ANETTA",
+   "ad": "Ranforce Nevresim Seti Anetta",
+   "kumas": "%100 pamuk ranforce",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Dayanıklı, nefes alır, ekonomik; desen farkı",
+   "etiketler": [
+    "dogal",
+    "dayanikli",
+    "nefes_alir",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#FEF3C7",
+    "desen": "daire",
+    "desen_renk": "#F59E0B"
+   },
+   "sekil": "Daire/puantiye desenli"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (RANFORCE) RAVELLA",
+   "ad": "Ranforce Nevresim Seti Ravella",
+   "kumas": "%100 pamuk ranforce",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Dayanıklı, nefes alır, ekonomik; desen farkı",
+   "etiketler": [
+    "dogal",
+    "dayanikli",
+    "nefes_alir",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#E0E7FF",
+    "desen": "serit",
+    "desen_renk": "#6366F1"
+   },
+   "sekil": "Geniş şeritli"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (RANFORCE) TESSA",
+   "ad": "Ranforce Nevresim Seti Tessa",
+   "kumas": "%100 pamuk ranforce",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Dayanıklı, nefes alır, ekonomik; desen farkı",
+   "etiketler": [
+    "dogal",
+    "dayanikli",
+    "nefes_alir",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#F5F5F4",
+    "desen": "karo",
+    "desen_renk": "#A8A29E"
+   },
+   "sekil": "Kareli/jakar desenli"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (RANFORCE) UMORA",
+   "ad": "Ranforce Nevresim Seti Umora",
+   "kumas": "%100 pamuk ranforce",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Dayanıklı, nefes alır, ekonomik; desen farkı",
+   "etiketler": [
+    "dogal",
+    "dayanikli",
+    "nefes_alir",
+    "ekonomik"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#ECFCCB",
+    "desen": "cizgili",
+    "desen_renk": "#65A30D"
+   },
+   "sekil": "İnce çizgili"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (VENTANA)",
+   "ad": "Ventana Nevresim Seti",
+   "kumas": "Pamuk karışım",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Desenli",
+   "etiketler": [
+    "desenli"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#E0F2FE",
+    "desen": "karo",
+    "desen_renk": "#0EA5E9"
+   },
+   "sekil": "Kareli/jakar desenli"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM TKM (DUANO SOFT)",
+   "ad": "Duano Soft Nevresim Takımı",
+   "kumas": "Yumuşak tuşeli pamuk karışım",
+   "dolgu": "—",
+   "alt_katman": "Takım",
+   "ozellikler": "Yumuşak, az buruşur",
+   "etiketler": [
+    "yumusak",
+    "utu_istemez"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#D1D5DB",
+    "desen": "duz",
+    "desen_renk": null
+   },
+   "sekil": "Düz renk"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (PAMUK TENCEL) STRAIGHT",
+   "ad": "Pamuk Tencel Nevresim Seti Straight",
+   "kumas": "Pamuk + Tencel (lyocell)",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Çok yumuşak, nem çeker, serin, çevre dostu",
+   "etiketler": [
+    "yumusak",
+    "nem_ceker",
+    "serin",
+    "cevre_dostu",
+    "dogal"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#F8FAFC",
+    "desen": "cizgili",
+    "desen_renk": "#94A3B8"
+   },
+   "sekil": "İnce çizgili"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (PAMUK TENCEL) CIRCLE",
+   "ad": "Pamuk Tencel Nevresim Seti Circle",
+   "kumas": "Pamuk + Tencel (lyocell)",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Çok yumuşak, nem çeker, serin, çevre dostu",
+   "etiketler": [
+    "yumusak",
+    "nem_ceker",
+    "serin",
+    "cevre_dostu",
+    "dogal"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#F8FAFC",
+    "desen": "daire",
+    "desen_renk": "#94A3B8"
+   },
+   "sekil": "Daire/puantiye desenli"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM SETI (PAMUK TENCEL) STRIPE",
+   "ad": "Pamuk Tencel Nevresim Seti Stripe",
+   "kumas": "Pamuk + Tencel (lyocell)",
+   "dolgu": "—",
+   "alt_katman": "Set",
+   "ozellikler": "Çok yumuşak, nem çeker, serin, çevre dostu",
+   "etiketler": [
+    "yumusak",
+    "nem_ceker",
+    "serin",
+    "cevre_dostu",
+    "dogal"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#F8FAFC",
+    "desen": "serit",
+    "desen_renk": "#94A3B8"
+   },
+   "sekil": "Geniş şeritli"
+  },
+  {
+   "kategori": "NEVRESIM",
+   "model": "NEVRESIM TKM (PAMUK TENCEL) ARIUS",
+   "ad": "Pamuk Tencel Arius Nevresim Takımı",
+   "kumas": "Pamuk + Tencel (lyocell)",
+   "dolgu": "—",
+   "alt_katman": "Takım",
+   "ozellikler": "Premium, ipeksi tuşe",
+   "etiketler": [
+    "premium",
+    "yumusak",
+    "serin",
+    "cevre_dostu"
+   ],
+   "onizleme": {
+    "tur": "nevresim",
+    "yukseklik": 4,
+    "renk": "#B7C9B5",
+    "desen": "duz",
+    "desen_renk": null
+   },
+   "sekil": "Düz renk"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "FORNEA BASLIK",
+   "aile": "FORNEA",
+   "segment": "Ekonomik",
+   "kumas": "Keten görünümlü döşemelik, bej",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; düz dolgulu panel",
+   "alt_katman": "Yükseklik ~110 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Düz dolgulu panel; bej keten görünümlü döşemelik; Fornea serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 110,
+    "renk": "#C8B79E",
+    "stil": "duz",
+    "biye": false,
+    "renk_adi": "Bej"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "ekonomik"
+   ],
+   "ad": "Fornea Başlık",
+   "sekil": "düz dolgulu panel, ~110 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "PINEDA BASLIK",
+   "aile": "PINEDA",
+   "segment": "Ekonomik",
+   "kumas": "Keten görünümlü döşemelik, gri",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; yatay dikişli şerit panel",
+   "alt_katman": "Yükseklik ~115 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Yatay dikişli şerit panel; gri keten görünümlü döşemelik; Pineda serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 115,
+    "renk": "#9CA3AF",
+    "stil": "yatay_serit",
+    "biye": false,
+    "renk_adi": "Gri"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "ekonomik"
+   ],
+   "ad": "Pineda Başlık",
+   "sekil": "yatay dikişli şerit panel, ~115 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "OVIEDO BASLIK",
+   "aile": "OVIEDO",
+   "segment": "Ekonomik",
+   "kumas": "Şönil kumaş, antrasit",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; dikey dikişli şerit panel",
+   "alt_katman": "Yükseklik ~115 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Dikey dikişli şerit panel; antrasit şönil kumaş; Oviedo serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 115,
+    "renk": "#4B5563",
+    "stil": "dikey_serit",
+    "biye": false,
+    "renk_adi": "Antrasit"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "ekonomik"
+   ],
+   "ad": "Oviedo Başlık",
+   "sekil": "dikey dikişli şerit panel, ~115 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "GOLDEN PRIME BASLIK",
+   "aile": "GOLDEN",
+   "segment": "Ekonomik",
+   "kumas": "Dayanıklı döşemelik (otel tipi), kahve",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; çerçeveli dolgulu panel",
+   "alt_katman": "Yükseklik ~115 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Çerçeveli dolgulu panel; kahve dayanıklı döşemelik (otel tipi); Golden serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 115,
+    "renk": "#7C5E46",
+    "stil": "cerceveli",
+    "biye": false,
+    "renk_adi": "Kahve"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "ekonomik"
+   ],
+   "ad": "Golden Prime Başlık",
+   "sekil": "çerçeveli dolgulu panel, ~115 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "COMFORT BALANCE 2022 BASLIK",
+   "aile": "COMFORT BALANCE",
+   "segment": "Ekonomik",
+   "kumas": "Kadife, lacivert",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; dikey dikişli şerit panel",
+   "alt_katman": "Yükseklik ~120 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Dikey dikişli şerit panel; lacivert kadife; Comfort Balance serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 120,
+    "renk": "#1E3A5F",
+    "stil": "dikey_serit",
+    "biye": false,
+    "renk_adi": "Lacivert"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "ekonomik"
+   ],
+   "ad": "Comfort Balance Başlık",
+   "sekil": "dikey dikişli şerit panel, ~120 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "DOZY BASLIK",
+   "aile": "DOZY",
+   "segment": "Ekonomik",
+   "kumas": "Pamuklu döşemelik, pudra",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; üstü oval, yumuşak hatlı panel",
+   "alt_katman": "Yükseklik ~105 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Üstü oval, yumuşak hatlı panel; pudra pamuklu döşemelik; Dozy serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 105,
+    "renk": "#E3BDBD",
+    "stil": "yuvarlak",
+    "biye": false,
+    "renk_adi": "Pudra"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "genc_odasi",
+    "ekonomik"
+   ],
+   "ad": "Dozy Başlık",
+   "sekil": "üstü oval, yumuşak hatlı panel, ~105 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "THERM-ALL BASLIK",
+   "aile": "THERM-ALL",
+   "segment": "Ekonomik",
+   "kumas": "Keten görünümlü döşemelik, taş gri",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; üç parçalı dolgulu panel",
+   "alt_katman": "Yükseklik ~120 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Üç parçalı dolgulu panel; taş gri keten görünümlü döşemelik; Therm-All serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 120,
+    "renk": "#A8A29E",
+    "stil": "panel3",
+    "biye": false,
+    "renk_adi": "Taş gri"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "ekonomik"
+   ],
+   "ad": "Therm-All Başlık",
+   "sekil": "üç parçalı dolgulu panel, ~120 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "BOHEMELA BASLIK",
+   "aile": "BOHEMELA",
+   "segment": "Ekonomik",
+   "kumas": "Bukle kumaş, krem",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; yanları kanatlı, saran form",
+   "alt_katman": "Yükseklik ~125 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Yanları kanatlı, saran form; krem bukle kumaş; Bohemela serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 125,
+    "renk": "#E8DFCC",
+    "stil": "kanatli",
+    "biye": true,
+    "renk_adi": "Krem"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "ekonomik"
+   ],
+   "ad": "Bohemela Başlık",
+   "sekil": "yanları kanatlı, saran form, ~125 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "FRESH CELL PRIME BASLIK",
+   "aile": "FRESH CELL PRIME",
+   "segment": "Ekonomik",
+   "kumas": "Hava dokulu kumaş, açık gri",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; yatay dikişli şerit panel",
+   "alt_katman": "Yükseklik ~120 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Yatay dikişli şerit panel; açık gri hava dokulu kumaş; Fresh Cell Prime serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 120,
+    "renk": "#CBD0D8",
+    "stil": "yatay_serit",
+    "biye": false,
+    "renk_adi": "Açık gri"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "ekonomik"
+   ],
+   "ad": "Fresh Cell Prime Başlık",
+   "sekil": "yatay dikişli şerit panel, ~120 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "SERENITY BASLIK",
+   "aile": "SERENITY",
+   "segment": "Ekonomik",
+   "kumas": "Kadife, gül kurusu",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; düğmeli kapitone (chesterfield) panel",
+   "alt_katman": "Yükseklik ~125 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Düğmeli kapitone (chesterfield) panel; gül kurusu kadife; Serenity serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 125,
+    "renk": "#B98389",
+    "stil": "kapitone",
+    "biye": true,
+    "renk_adi": "Gül kurusu"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "ekonomik"
+   ],
+   "ad": "Serenity Başlık",
+   "sekil": "düğmeli kapitone (chesterfield) panel, ~125 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "SILVER VOYAGE BASLIK",
+   "aile": "SILVER VOYAGE",
+   "segment": "Orta",
+   "kumas": "Gümüş tonlu kadife, gümüş",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; dikey dikişli şerit panel",
+   "alt_katman": "Yükseklik ~120 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Dikey dikişli şerit panel; gümüş gümüş tonlu kadife; Silver Voyage serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 120,
+    "renk": "#BFC4CC",
+    "stil": "dikey_serit",
+    "biye": false,
+    "renk_adi": "Gümüş"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak"
+   ],
+   "ad": "Silver Voyage Başlık",
+   "sekil": "dikey dikişli şerit panel, ~120 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "SLEEPURE BASLIK",
+   "aile": "SLEEPURE",
+   "segment": "Orta",
+   "kumas": "Keten görünümlü döşemelik, vizon",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; üç parçalı dolgulu panel",
+   "alt_katman": "Yükseklik ~120 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Üç parçalı dolgulu panel; vizon keten görünümlü döşemelik; Sleepure serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 120,
+    "renk": "#A89A8A",
+    "stil": "panel3",
+    "biye": false,
+    "renk_adi": "Vizon"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak"
+   ],
+   "ad": "Sleepure Başlık",
+   "sekil": "üç parçalı dolgulu panel, ~120 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "COTTON MASTER BASLIK",
+   "aile": "COTTON MASTER",
+   "segment": "Orta",
+   "kumas": "Pamuk dokulu döşemelik, ekru",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; çerçeveli dolgulu panel",
+   "alt_katman": "Yükseklik ~125 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Çerçeveli dolgulu panel; ekru pamuk dokulu döşemelik; Cotton Master serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 125,
+    "renk": "#EAE2CF",
+    "stil": "cerceveli",
+    "biye": true,
+    "renk_adi": "Ekru"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak"
+   ],
+   "ad": "Cotton Master Başlık",
+   "sekil": "çerçeveli dolgulu panel, ~125 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "CLIMEXTRA BASLIK",
+   "aile": "CLIMEXTRA",
+   "segment": "Orta",
+   "kumas": "Şönil kumaş, petrol mavisi",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; yatay dikişli şerit panel",
+   "alt_katman": "Yükseklik ~125 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Yatay dikişli şerit panel; petrol mavisi şönil kumaş; Climextra serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 125,
+    "renk": "#2F5D6B",
+    "stil": "yatay_serit",
+    "biye": false,
+    "renk_adi": "Petrol mavisi"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak"
+   ],
+   "ad": "Climextra Başlık",
+   "sekil": "yatay dikişli şerit panel, ~125 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "THERMO CONTROL BEYAZ/ANTRASIT BASLIK",
+   "aile": "THERMO CONTROL BEYAZ/ANTRASIT",
+   "segment": "Orta",
+   "kumas": "Kadife, antrasit",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; dikey dikişli şerit panel",
+   "alt_katman": "Yükseklik ~125 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Dikey dikişli şerit panel; antrasit kadife; Thermo Control Beyaz/Antrasit serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 125,
+    "renk": "#374151",
+    "stil": "dikey_serit",
+    "biye": true,
+    "renk_adi": "Antrasit"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak"
+   ],
+   "ad": "Thermo Control Beyaz/Antrasit Başlık",
+   "sekil": "dikey dikişli şerit panel, ~125 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "CLIMA NATUREL BASLIK",
+   "aile": "CLIMA NATUREL",
+   "segment": "Orta",
+   "kumas": "Keten, doğal bej",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; çerçeveli dolgulu panel",
+   "alt_katman": "Yükseklik ~125 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Çerçeveli dolgulu panel; doğal bej keten; Clima Naturel serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 125,
+    "renk": "#D6C7AE",
+    "stil": "cerceveli",
+    "biye": false,
+    "renk_adi": "Doğal bej"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak"
+   ],
+   "ad": "Clima Naturel Başlık",
+   "sekil": "çerçeveli dolgulu panel, ~125 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "NIRVANA ZEN BASLIK",
+   "aile": "NIRVANA ZEN",
+   "segment": "Orta",
+   "kumas": "Kadife, adaçayı yeşili",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; yanları kanatlı, saran form",
+   "alt_katman": "Yükseklik ~125 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Yanları kanatlı, saran form; adaçayı yeşili kadife; Nirvana Zen serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 125,
+    "renk": "#8DA78E",
+    "stil": "kanatli",
+    "biye": true,
+    "renk_adi": "Adaçayı yeşili"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak"
+   ],
+   "ad": "Nirvana Zen Başlık",
+   "sekil": "yanları kanatlı, saran form, ~125 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "MAGNASAND THERAPY BASLIK",
+   "aile": "MAGNASAND THERAPY",
+   "segment": "Orta",
+   "kumas": "Nubuk deri görünümlü, mürdüm",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; düğmeli kapitone (chesterfield) panel",
+   "alt_katman": "Yükseklik ~130 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Düğmeli kapitone (chesterfield) panel; mürdüm nubuk deri görünümlü; Magnasand Therapy serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 130,
+    "renk": "#5B3A55",
+    "stil": "kapitone",
+    "biye": true,
+    "renk_adi": "Mürdüm"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "premium"
+   ],
+   "ad": "Magnasand Therapy Başlık",
+   "sekil": "düğmeli kapitone (chesterfield) panel, ~130 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "KAPOK NATUREL BASLIK",
+   "aile": "KAPOK NATUREL",
+   "segment": "Üst",
+   "kumas": "Organik pamuk döşemelik, kum",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; üç parçalı dolgulu panel",
+   "alt_katman": "Yükseklik ~125 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Üç parçalı dolgulu panel; kum organik pamuk döşemelik; Kapok Naturel serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 125,
+    "renk": "#E0D2B4",
+    "stil": "panel3",
+    "biye": false,
+    "renk_adi": "Kum"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "premium"
+   ],
+   "ad": "Kapok Naturel Başlık",
+   "sekil": "üç parçalı dolgulu panel, ~125 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "BAMBOO SLEEP BASLIK",
+   "aile": "BAMBOO SLEEP",
+   "segment": "Orta",
+   "kumas": "Bambu dokulu kumaş, yeşil-gri",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; dikey dikişli şerit panel",
+   "alt_katman": "Yükseklik ~125 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Dikey dikişli şerit panel; yeşil-gri bambu dokulu kumaş; Bamboo Sleep serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 125,
+    "renk": "#A3B19B",
+    "stil": "dikey_serit",
+    "biye": false,
+    "renk_adi": "Yeşil-gri"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak"
+   ],
+   "ad": "Bamboo Sleep Başlık",
+   "sekil": "dikey dikişli şerit panel, ~125 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "VISCOFRESH EXCLUSIVE BASLIK",
+   "aile": "VISCOFRESH EXCLUSIVE",
+   "segment": "Üst",
+   "kumas": "Kadife, buz mavisi",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; yanları kanatlı, saran form",
+   "alt_katman": "Yükseklik ~130 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Yanları kanatlı, saran form; buz mavisi kadife; Viscofresh Exclusive serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 130,
+    "renk": "#A9C4D6",
+    "stil": "kanatli",
+    "biye": true,
+    "renk_adi": "Buz mavisi"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "premium"
+   ],
+   "ad": "Viscofresh Exclusive Başlık",
+   "sekil": "yanları kanatlı, saran form, ~130 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "BORJEN BASLIK",
+   "aile": "BORJEN",
+   "segment": "Üst",
+   "kumas": "Şönil kumaş, lavanta",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; düğmeli kapitone (chesterfield) panel",
+   "alt_katman": "Yükseklik ~130 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Düğmeli kapitone (chesterfield) panel; lavanta şönil kumaş; Borjen serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 130,
+    "renk": "#9C8DB5",
+    "stil": "kapitone",
+    "biye": true,
+    "renk_adi": "Lavanta"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "premium"
+   ],
+   "ad": "Borjen Başlık",
+   "sekil": "düğmeli kapitone (chesterfield) panel, ~130 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "BLACKSAND BASLIK",
+   "aile": "BLACKSAND",
+   "segment": "Üst",
+   "kumas": "Deri görünümlü döşemelik, siyah",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; yatay dikişli şerit panel",
+   "alt_katman": "Yükseklik ~130 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Yatay dikişli şerit panel; siyah deri görünümlü döşemelik; Blacksand serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 130,
+    "renk": "#1F2937",
+    "stil": "yatay_serit",
+    "biye": true,
+    "renk_adi": "Siyah"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "premium"
+   ],
+   "ad": "Blacksand Başlık",
+   "sekil": "yatay dikişli şerit panel, ~130 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "CAPPADOCIA NATURA BASLIK",
+   "aile": "CAPPADOCIA NATURA",
+   "segment": "Üst",
+   "kumas": "Keten, toprak",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; çerçeveli dolgulu panel",
+   "alt_katman": "Yükseklik ~130 cm; duvar/baza bağlantı aparatı",
+   "ozellikler": "Çerçeveli dolgulu panel; toprak keten; Cappadocia Natura serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 130,
+    "renk": "#B07D5B",
+    "stil": "cerceveli",
+    "biye": false,
+    "renk_adi": "Toprak"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "premium"
+   ],
+   "ad": "Cappadocia Natura Başlık",
+   "sekil": "çerçeveli dolgulu panel, ~130 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "BIOSALT BASLIK",
+   "aile": "BIOSALT",
+   "segment": "Üst",
+   "kumas": "Bukle kumaş, tuz beyazı",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; düğmeli kapitone (chesterfield) panel",
+   "alt_katman": "Yükseklik ~135 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Düğmeli kapitone (chesterfield) panel; tuz beyazı bukle kumaş; Biosalt serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 135,
+    "renk": "#F1EEE8",
+    "stil": "kapitone",
+    "biye": true,
+    "renk_adi": "Tuz beyazı"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "premium"
+   ],
+   "ad": "Biosalt Başlık",
+   "sekil": "düğmeli kapitone (chesterfield) panel, ~135 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "VANILLA DREAM BASLIK",
+   "aile": "VANILLA DREAM",
+   "segment": "Üst",
+   "kumas": "Kadife, vanilya",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; yanları kanatlı, saran form",
+   "alt_katman": "Yükseklik ~140 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Yanları kanatlı, saran form; vanilya kadife; Vanilla Dream serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 140,
+    "renk": "#F0E2C3",
+    "stil": "kanatli",
+    "biye": true,
+    "renk_adi": "Vanilya"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "premium"
+   ],
+   "ad": "Vanilla Dream Başlık",
+   "sekil": "yanları kanatlı, saran form, ~140 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "COMFIZONE BASLIK",
+   "aile": "COMFIZONE",
+   "segment": "Üst",
+   "kumas": "Kadife, gece mavisi",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; düğmeli kapitone (chesterfield) panel",
+   "alt_katman": "Yükseklik ~140 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Düğmeli kapitone (chesterfield) panel; gece mavisi kadife; Comfizone serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 140,
+    "renk": "#1E2A4A",
+    "stil": "kapitone",
+    "biye": true,
+    "renk_adi": "Gece mavisi"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "premium"
+   ],
+   "ad": "Comfizone Başlık",
+   "sekil": "düğmeli kapitone (chesterfield) panel, ~140 cm"
+  },
+  {
+   "kategori": "BASLIK",
+   "model": "LATEX MASTER BASLIK",
+   "aile": "LATEX MASTER",
+   "segment": "Üst",
+   "kumas": "Nubuk deri görünümlü, konyak",
+   "dolgu": "18 mm MDF gövde + 4 cm sünger + elyaf vatka; çerçeveli dolgulu panel",
+   "alt_katman": "Yükseklik ~140 cm; duvar/baza bağlantı aparatı; kontrast biye",
+   "ozellikler": "Çerçeveli dolgulu panel; konyak nubuk deri görünümlü; Latex Master serisiyle uyumlu",
+   "onizleme": {
+    "tur": "baslik",
+    "yukseklik": 140,
+    "renk": "#8B5A2B",
+    "stil": "cerceveli",
+    "biye": true,
+    "renk_adi": "Konyak"
+   },
+   "etiketler": [
+    "dekoratif",
+    "yumusak",
+    "premium"
+   ],
+   "ad": "Latex Master Başlık",
+   "sekil": "çerçeveli dolgulu panel, ~140 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "FORNEA-S BAZA",
+   "aile": "FORNEA",
+   "segment": "Ekonomik",
+   "kumas": "Keten görünümlü döşemelik, bej",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Plastik ayak; yükseklik 30 cm",
+   "ozellikler": "Sağlam taban; bej keten görünümlü döşemelik; Fornea yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 30,
+    "renk": "#C8B79E",
+    "havuzlu": false,
+    "ayak": "plastik",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Bej"
+   },
+   "etiketler": [
+    "ekonomik"
+   ],
+   "ad": "Fornea-S Baza",
+   "sekil": "plastik ayak, 30 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "PINEDA-S BAZA",
+   "aile": "PINEDA",
+   "segment": "Ekonomik",
+   "kumas": "Keten görünümlü döşemelik, gri",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Plastik ayak; yükseklik 30 cm",
+   "ozellikler": "Sağlam taban; gri keten görünümlü döşemelik; Pineda yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 30,
+    "renk": "#9CA3AF",
+    "havuzlu": false,
+    "ayak": "plastik",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Gri"
+   },
+   "etiketler": [
+    "ekonomik"
+   ],
+   "ad": "Pineda-S Baza",
+   "sekil": "plastik ayak, 30 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "OVIEDO-S BAZA",
+   "aile": "OVIEDO",
+   "segment": "Ekonomik",
+   "kumas": "Şönil kumaş, antrasit",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 32 cm",
+   "ozellikler": "Sağlam taban; antrasit şönil kumaş; Oviedo yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 32,
+    "renk": "#4B5563",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Antrasit"
+   },
+   "etiketler": [
+    "ekonomik"
+   ],
+   "ad": "Oviedo-S Baza",
+   "sekil": "ahşap konik ayak, 32 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "COMFORT BALANCE-S BAZA",
+   "aile": "COMFORT BALANCE",
+   "segment": "Ekonomik",
+   "kumas": "Kadife, lacivert",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Metal ayak; yükseklik 33 cm",
+   "ozellikler": "Sağlam taban; lacivert kadife; Comfort Balance yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 33,
+    "renk": "#1E3A5F",
+    "havuzlu": false,
+    "ayak": "metal",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Lacivert"
+   },
+   "etiketler": [
+    "ekonomik"
+   ],
+   "ad": "Comfort Balance-S Baza",
+   "sekil": "metal ayak, 33 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "GOLDEN PRIME-S BAZA",
+   "aile": "GOLDEN",
+   "segment": "Ekonomik",
+   "kumas": "Dayanıklı döşemelik (otel tipi), kahve",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 33 cm",
+   "ozellikler": "Sağlam taban; kahve dayanıklı döşemelik (otel tipi); Golden yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 33,
+    "renk": "#7C5E46",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Kahve"
+   },
+   "etiketler": [
+    "otel_tipi",
+    "dayanikli",
+    "ekonomik"
+   ],
+   "ad": "Golden Prime-S Baza",
+   "sekil": "ahşap konik ayak, 33 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "GOLDEN PRIME-S BAZA CIFT PARCA",
+   "aile": "GOLDEN",
+   "segment": "Orta",
+   "kumas": "Dayanıklı döşemelik (otel tipi), kahve",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 33 cm; iki parça",
+   "ozellikler": "Sağlam taban; kahve dayanıklı döşemelik (otel tipi); Golden yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 33,
+    "renk": "#7C5E46",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": false,
+    "iki_parca": true,
+    "renk_adi": "Kahve"
+   },
+   "etiketler": [
+    "iki_parca",
+    "otel_tipi",
+    "dayanikli"
+   ],
+   "ad": "Golden Prime-S Baza Çift Parça",
+   "sekil": "ahşap konik ayak, 33 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "DOZY BAZA",
+   "aile": "DOZY",
+   "segment": "Ekonomik",
+   "kumas": "Pamuklu döşemelik, pudra",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 28 cm",
+   "ozellikler": "Sağlam taban; pudra pamuklu döşemelik; Dozy yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 28,
+    "renk": "#E3BDBD",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Pudra"
+   },
+   "etiketler": [
+    "genc_odasi",
+    "ekonomik"
+   ],
+   "ad": "Dozy Baza",
+   "sekil": "ahşap konik ayak, 28 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "SILVER VOYAGE-S BAZA",
+   "aile": "SILVER VOYAGE",
+   "segment": "Ekonomik",
+   "kumas": "Gümüş tonlu kadife, gümüş",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Metal ayak; yükseklik 33 cm",
+   "ozellikler": "Sağlam taban; gümüş gümüş tonlu kadife; Silver Voyage yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 33,
+    "renk": "#BFC4CC",
+    "havuzlu": false,
+    "ayak": "metal",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Gümüş"
+   },
+   "etiketler": [
+    "ekonomik"
+   ],
+   "ad": "Silver Voyage-S Baza",
+   "sekil": "metal ayak, 33 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "FRESH CELL PRIME BAZA",
+   "aile": "FRESH CELL PRIME",
+   "segment": "Ekonomik",
+   "kumas": "Hava dokulu kumaş, açık gri",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Metal ayak; yükseklik 33 cm",
+   "ozellikler": "Sağlam taban; açık gri hava dokulu kumaş; Fresh Cell Prime yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 33,
+    "renk": "#CBD0D8",
+    "havuzlu": false,
+    "ayak": "metal",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Açık gri"
+   },
+   "etiketler": [
+    "ekonomik"
+   ],
+   "ad": "Fresh Cell Prime Baza",
+   "sekil": "metal ayak, 33 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "CLIMEXTRA BAZA",
+   "aile": "CLIMEXTRA",
+   "segment": "Ekonomik",
+   "kumas": "Şönil kumaş, petrol mavisi",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Metal ayak; yükseklik 35 cm",
+   "ozellikler": "Sağlam taban; petrol mavisi şönil kumaş; Climextra yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 35,
+    "renk": "#2F5D6B",
+    "havuzlu": false,
+    "ayak": "metal",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Petrol mavisi"
+   },
+   "etiketler": [
+    "ekonomik"
+   ],
+   "ad": "Climextra Baza",
+   "sekil": "metal ayak, 35 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "BAMBOO SLEEP BAZA",
+   "aile": "BAMBOO SLEEP",
+   "segment": "Ekonomik",
+   "kumas": "Bambu dokulu kumaş, yeşil-gri",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 35 cm",
+   "ozellikler": "Sağlam taban; yeşil-gri bambu dokulu kumaş; Bamboo Sleep yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 35,
+    "renk": "#A3B19B",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Yeşil-gri"
+   },
+   "etiketler": [
+    "ekonomik"
+   ],
+   "ad": "Bamboo Sleep Baza",
+   "sekil": "ahşap konik ayak, 35 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "SLEEPURE BAZA",
+   "aile": "SLEEPURE",
+   "segment": "Orta",
+   "kumas": "Keten görünümlü döşemelik, vizon",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 34 cm",
+   "ozellikler": "Sağlam taban; vizon keten görünümlü döşemelik; Sleepure yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 34,
+    "renk": "#A89A8A",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Vizon"
+   },
+   "etiketler": [],
+   "ad": "Sleepure Baza",
+   "sekil": "ahşap konik ayak, 34 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "THERMO CONTROL BEYAZ/ANTRASIT BAZA",
+   "aile": "THERMO CONTROL BEYAZ/ANTRASIT",
+   "segment": "Orta",
+   "kumas": "Kadife, antrasit",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Metal ayak; yükseklik 35 cm; kontrast biye",
+   "ozellikler": "Sağlam taban; antrasit kadife; Thermo Control Beyaz/Antrasit yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 35,
+    "renk": "#374151",
+    "havuzlu": false,
+    "ayak": "metal",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Antrasit"
+   },
+   "etiketler": [],
+   "ad": "Thermo Control Beyaz/Antrasit Baza",
+   "sekil": "metal ayak, 35 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "BIOSALT BAZA",
+   "aile": "BIOSALT",
+   "segment": "Orta",
+   "kumas": "Bukle kumaş, tuz beyazı",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 36 cm; kontrast biye",
+   "ozellikler": "Sağlam taban; tuz beyazı bukle kumaş; Biosalt yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 36,
+    "renk": "#F1EEE8",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Tuz beyazı"
+   },
+   "etiketler": [],
+   "ad": "Biosalt Baza",
+   "sekil": "ahşap konik ayak, 36 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "NIRVANA ZEN BAZA",
+   "aile": "NIRVANA ZEN",
+   "segment": "Ekonomik",
+   "kumas": "Kadife, adaçayı yeşili",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 35 cm; kontrast biye",
+   "ozellikler": "Sağlam taban; adaçayı yeşili kadife; Nirvana Zen yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 35,
+    "renk": "#8DA78E",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Adaçayı yeşili"
+   },
+   "etiketler": [
+    "ekonomik"
+   ],
+   "ad": "Nirvana Zen Baza",
+   "sekil": "ahşap konik ayak, 35 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "BLACKSAND BAZA",
+   "aile": "BLACKSAND",
+   "segment": "Orta",
+   "kumas": "Deri görünümlü döşemelik, siyah",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Metal ayak; yükseklik 36 cm; kontrast biye",
+   "ozellikler": "Sağlam taban; siyah deri görünümlü döşemelik; Blacksand yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 36,
+    "renk": "#1F2937",
+    "havuzlu": false,
+    "ayak": "metal",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Siyah"
+   },
+   "etiketler": [],
+   "ad": "Blacksand Baza",
+   "sekil": "metal ayak, 36 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "CAPPADOCIA NATURA BAZA",
+   "aile": "CAPPADOCIA NATURA",
+   "segment": "Orta",
+   "kumas": "Keten, toprak",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 36 cm",
+   "ozellikler": "Sağlam taban; toprak keten; Cappadocia Natura yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 36,
+    "renk": "#B07D5B",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Toprak"
+   },
+   "etiketler": [],
+   "ad": "Cappadocia Natura Baza",
+   "sekil": "ahşap konik ayak, 36 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "SERENITY BAZA",
+   "aile": "SERENITY",
+   "segment": "Orta",
+   "kumas": "Kadife, gül kurusu",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 34 cm; kontrast biye",
+   "ozellikler": "Sağlam taban; gül kurusu kadife; Serenity yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 34,
+    "renk": "#B98389",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Gül kurusu"
+   },
+   "etiketler": [],
+   "ad": "Serenity Baza",
+   "sekil": "ahşap konik ayak, 34 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "BORJEN BAZA",
+   "aile": "BORJEN",
+   "segment": "Orta",
+   "kumas": "Şönil kumaş, lavanta",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Metal ayak; yükseklik 36 cm; kontrast biye",
+   "ozellikler": "Sağlam taban; lavanta şönil kumaş; Borjen yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 36,
+    "renk": "#9C8DB5",
+    "havuzlu": false,
+    "ayak": "metal",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Lavanta"
+   },
+   "etiketler": [],
+   "ad": "Borjen Baza",
+   "sekil": "metal ayak, 36 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "KAPOK NATUREL BAZA",
+   "aile": "KAPOK NATUREL",
+   "segment": "Orta",
+   "kumas": "Organik pamuk döşemelik, kum",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 35 cm",
+   "ozellikler": "Sağlam taban; kum organik pamuk döşemelik; Kapok Naturel yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 35,
+    "renk": "#E0D2B4",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Kum"
+   },
+   "etiketler": [],
+   "ad": "Kapok Naturel Baza",
+   "sekil": "ahşap konik ayak, 35 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "VISCOFRESH EXCLUSIVE BAZA",
+   "aile": "VISCOFRESH EXCLUSIVE",
+   "segment": "Üst",
+   "kumas": "Kadife, buz mavisi",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Metal ayak; yükseklik 36 cm; kontrast biye",
+   "ozellikler": "Sağlam taban; buz mavisi kadife; Viscofresh Exclusive yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 36,
+    "renk": "#A9C4D6",
+    "havuzlu": false,
+    "ayak": "metal",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Buz mavisi"
+   },
+   "etiketler": [
+    "premium"
+   ],
+   "ad": "Viscofresh Exclusive Baza",
+   "sekil": "metal ayak, 36 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "MAGNASAND THERAPY BAZA",
+   "aile": "MAGNASAND THERAPY",
+   "segment": "Orta",
+   "kumas": "Nubuk deri görünümlü, mürdüm",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Metal ayak; yükseklik 36 cm; kontrast biye",
+   "ozellikler": "Sağlam taban; mürdüm nubuk deri görünümlü; Magnasand Therapy yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 36,
+    "renk": "#5B3A55",
+    "havuzlu": false,
+    "ayak": "metal",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Mürdüm"
+   },
+   "etiketler": [],
+   "ad": "Magnasand Therapy Baza",
+   "sekil": "metal ayak, 36 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "CLIMA NATUREL BAZA",
+   "aile": "CLIMA NATUREL",
+   "segment": "Orta",
+   "kumas": "Keten, doğal bej",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 35 cm",
+   "ozellikler": "Sağlam taban; doğal bej keten; Clima Naturel yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 35,
+    "renk": "#D6C7AE",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Doğal bej"
+   },
+   "etiketler": [],
+   "ad": "Clima Naturel Baza",
+   "sekil": "ahşap konik ayak, 35 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "COTTON MASTER BAZA",
+   "aile": "COTTON MASTER",
+   "segment": "Üst",
+   "kumas": "Pamuk dokulu döşemelik, ekru",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 35 cm; kontrast biye",
+   "ozellikler": "Sağlam taban; ekru pamuk dokulu döşemelik; Cotton Master yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 35,
+    "renk": "#EAE2CF",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Ekru"
+   },
+   "etiketler": [
+    "premium"
+   ],
+   "ad": "Cotton Master Baza",
+   "sekil": "ahşap konik ayak, 35 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "THERM-ALL BAZA",
+   "aile": "THERM-ALL",
+   "segment": "Üst",
+   "kumas": "Keten görünümlü döşemelik, taş gri",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Metal ayak; yükseklik 34 cm",
+   "ozellikler": "Sağlam taban; taş gri keten görünümlü döşemelik; Therm-All yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 34,
+    "renk": "#A8A29E",
+    "havuzlu": false,
+    "ayak": "metal",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Taş gri"
+   },
+   "etiketler": [
+    "premium"
+   ],
+   "ad": "Therm-All Baza",
+   "sekil": "metal ayak, 34 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "COMFIZONE BAZA",
+   "aile": "COMFIZONE",
+   "segment": "Üst",
+   "kumas": "Kadife, gece mavisi",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Gizli (içe çekik) ayak; yükseklik 38 cm; kontrast biye",
+   "ozellikler": "Sağlam taban; gece mavisi kadife; Comfizone yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 38,
+    "renk": "#1E2A4A",
+    "havuzlu": false,
+    "ayak": "gizli",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Gece mavisi"
+   },
+   "etiketler": [
+    "premium"
+   ],
+   "ad": "Comfizone Baza",
+   "sekil": "gizli (içe çekik) ayak, 38 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "BOHEMELA BAZA",
+   "aile": "BOHEMELA",
+   "segment": "Üst",
+   "kumas": "Bukle kumaş, krem",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Ahşap konik ayak; yükseklik 34 cm; kontrast biye",
+   "ozellikler": "Sağlam taban; krem bukle kumaş; Bohemela yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 34,
+    "renk": "#E8DFCC",
+    "havuzlu": false,
+    "ayak": "ahsap",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Krem"
+   },
+   "etiketler": [
+    "premium"
+   ],
+   "ad": "Bohemela Baza",
+   "sekil": "ahşap konik ayak, 34 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "LATEX MASTER HAVUZLU BAZA",
+   "aile": "LATEX MASTER",
+   "segment": "Üst",
+   "kumas": "Nubuk deri görünümlü, konyak",
+   "dolgu": "Ahşap karkas + MDF taban, amortisörlü (pistonlu) kaldırma kapağı, ~22 cm derin depolama havuzu",
+   "alt_katman": "Gizli (içe çekik) ayak; yükseklik 38 cm; kontrast biye",
+   "ozellikler": "Havuzlu: altında geniş eşya saklama alanı; konyak nubuk deri görünümlü; Latex Master yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 38,
+    "renk": "#8B5A2B",
+    "havuzlu": true,
+    "ayak": "gizli",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Konyak"
+   },
+   "etiketler": [
+    "depolama",
+    "premium"
+   ],
+   "ad": "Latex Master Havuzlu Baza",
+   "sekil": "gizli (içe çekik) ayak, 38 cm, havuzlu"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "VANILLA DREAM HVZ SOFT BAZA",
+   "aile": "VANILLA DREAM",
+   "segment": "Üst",
+   "kumas": "Kadife, vanilya",
+   "dolgu": "Ahşap karkas + MDF taban, amortisörlü (pistonlu) kaldırma kapağı, ~22 cm derin depolama havuzu",
+   "alt_katman": "Gizli (içe çekik) ayak; yükseklik 38 cm; kontrast biye",
+   "ozellikler": "Havuzlu: altında geniş eşya saklama alanı; vanilya kadife; Vanilla Dream yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 38,
+    "renk": "#F0E2C3",
+    "havuzlu": true,
+    "ayak": "gizli",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Vanilya"
+   },
+   "etiketler": [
+    "depolama",
+    "premium"
+   ],
+   "ad": "Vanilla Dream HVZ Soft Baza",
+   "sekil": "gizli (içe çekik) ayak, 38 cm, havuzlu"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "VANILLA DREAM HVZ LOOP BAZA",
+   "aile": "VANILLA DREAM",
+   "segment": "Üst",
+   "kumas": "Kadife, vanilya",
+   "dolgu": "Ahşap karkas + MDF taban, amortisörlü (pistonlu) kaldırma kapağı, ~22 cm derin depolama havuzu",
+   "alt_katman": "Gizli (içe çekik) ayak; yükseklik 38 cm; kontrast biye",
+   "ozellikler": "Havuzlu: altında geniş eşya saklama alanı; vanilya kadife; Vanilla Dream yatağıyla aynı seri",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 38,
+    "renk": "#F0E2C3",
+    "havuzlu": true,
+    "ayak": "gizli",
+    "biye": true,
+    "iki_parca": false,
+    "renk_adi": "Vanilya"
+   },
+   "etiketler": [
+    "depolama",
+    "premium"
+   ],
+   "ad": "Vanilla Dream HVZ Loop Baza",
+   "sekil": "gizli (içe çekik) ayak, 38 cm, havuzlu"
+  },
+  {
+   "kategori": "YATAK PEDI",
+   "model": "VISCO TOPPER",
+   "aile": "VISCO TOPPER",
+   "segment": "Orta",
+   "kumas": "Fermuarlı, yıkanabilir örme kılıf",
+   "dolgu": "Visco (hafızalı) sünger",
+   "alt_katman": "Köşe lastikleri",
+   "ozellikler": "Mevcut yatağın üstüne serilir; sert yatağı yumuşatır, konforu artırır",
+   "onizleme": {
+    "tur": "ped",
+    "yukseklik": 5,
+    "renk": "#C4B5FD"
+   },
+   "etiketler": [
+    "visco",
+    "ortopedik",
+    "yumusak",
+    "vucuda_uyum"
+   ],
+   "ad": "Visco Yatak Pedi (Topper)",
+   "sekil": "5 cm kalınlık; fermuarlı, yıkanabilir kılıf"
+  },
+  {
+   "kategori": "YATAK PEDI",
+   "model": "LATEX TOPPER",
+   "aile": "LATEX TOPPER",
+   "segment": "Orta",
+   "kumas": "Fermuarlı, yıkanabilir örme kılıf",
+   "dolgu": "Lateks katman",
+   "alt_katman": "Köşe lastikleri",
+   "ozellikler": "Mevcut yatağın üstüne serilir; sert yatağı yumuşatır, konforu artırır",
+   "onizleme": {
+    "tur": "ped",
+    "yukseklik": 5,
+    "renk": "#FDE68A"
+   },
+   "etiketler": [
+    "lateks",
+    "esnek",
+    "nefes_alir",
+    "yumusak"
+   ],
+   "ad": "Lateks Yatak Pedi (Topper)",
+   "sekil": "5 cm kalınlık; fermuarlı, yıkanabilir kılıf"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "KAPALI BAZA",
+   "aile": "KAPALI",
+   "segment": "Üst",
+   "kumas": "Döşemelik kumaş, gri",
+   "dolgu": "Ahşap karkas + ızgaralı üst tabla, kapalı gövde",
+   "alt_katman": "Gizli (içe çekik) ayak; yükseklik 36 cm",
+   "ozellikler": "Sağlam taban; gri döşemelik kumaş",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 36,
+    "renk": "#9CA3AF",
+    "havuzlu": false,
+    "ayak": "gizli",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Gri"
+   },
+   "etiketler": [
+    "kapali",
+    "premium"
+   ],
+   "ad": "Kapalı Baza",
+   "sekil": "gizli (içe çekik) ayak, 36 cm"
+  },
+  {
+   "kategori": "BAZA",
+   "model": "HAVUZLU BAZA",
+   "aile": "HAVUZLU",
+   "segment": "Üst",
+   "kumas": "Döşemelik kumaş, antrasit",
+   "dolgu": "Ahşap karkas + MDF taban, amortisörlü (pistonlu) kaldırma kapağı, ~22 cm derin depolama havuzu",
+   "alt_katman": "Gizli (içe çekik) ayak; yükseklik 38 cm",
+   "ozellikler": "Havuzlu: altında geniş eşya saklama alanı; antrasit döşemelik kumaş",
+   "onizleme": {
+    "tur": "baza",
+    "yukseklik": 38,
+    "renk": "#4B5563",
+    "havuzlu": true,
+    "ayak": "gizli",
+    "biye": false,
+    "iki_parca": false,
+    "renk_adi": "Antrasit"
+   },
+   "etiketler": [
+    "depolama",
+    "premium"
+   ],
+   "ad": "Havuzlu Baza",
+   "sekil": "gizli (içe çekik) ayak, 38 cm, havuzlu"
+  },
+  {
+   "kategori": "SET",
+   "model": "FORNEA-S SET",
+   "aile": "FORNEA",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (bej)",
+   "dolgu": "bonel yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; başlık: düz dolgulu panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#C8B79E",
+    "havuzlu": false,
+    "stil": "duz",
+    "baslik_yukseklik": 110,
+    "ayak": "plastik",
+    "baza_yukseklik": 30,
+    "biye": false,
+    "renk_adi": "Bej",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EDE9DF"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 16,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EDE9DF"
+     }
+    ],
+    "yatak_yukseklik": 24,
+    "yatak_ad": "Fornea Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "sert",
+    "orta_sert",
+    "dayanikli",
+    "ekonomik"
+   ],
+   "ad": "Fornea-S Set (yatak + baza + başlık)",
+   "sekil": "Fornea Yatak (24 cm) + baza (30 cm, plastik ayak) + düz dolgulu panel başlık (~110 cm), bej"
+  },
+  {
+   "kategori": "SET",
+   "model": "PINEDA-S SET",
+   "aile": "PINEDA",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (gri)",
+   "dolgu": "bonel yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; başlık: yatay dikişli şerit panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#9CA3AF",
+    "havuzlu": false,
+    "stil": "yatay_serit",
+    "baslik_yukseklik": 115,
+    "ayak": "plastik",
+    "baza_yukseklik": 30,
+    "biye": false,
+    "renk_adi": "Gri",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EEE7DA"
+     },
+     {
+      "ad": "Standart sünger",
+      "cm": 2,
+      "renk": "#FDE68A"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EEE7DA"
+     }
+    ],
+    "yatak_yukseklik": 25,
+    "yatak_ad": "Pineda Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "sert",
+    "orta_sert",
+    "dayanikli",
+    "ekonomik"
+   ],
+   "ad": "Pineda-S Set (yatak + baza + başlık)",
+   "sekil": "Pineda Yatak (25 cm) + baza (30 cm, plastik ayak) + yatay dikişli şerit panel başlık (~115 cm), gri"
+  },
+  {
+   "kategori": "SET",
+   "model": "GOLDEN PRIME-S SET",
+   "aile": "GOLDEN",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (kahve)",
+   "dolgu": "bonel yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; yoğun kullanıma uygun (otel tipi); başlık: çerçeveli dolgulu panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#7C5E46",
+    "havuzlu": false,
+    "stil": "cerceveli",
+    "baslik_yukseklik": 115,
+    "ayak": "ahsap",
+    "baza_yukseklik": 33,
+    "biye": false,
+    "renk_adi": "Kahve",
+    "katmanlar": [
+     {
+      "ad": "Dayanıklı jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F1E3C6"
+     },
+     {
+      "ad": "Sert destek süngeri",
+      "cm": 3,
+      "renk": "#FB923C"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Güçlendirilmiş bonel yay",
+      "cm": 16,
+      "renk": "#78716C"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Dayanıklı jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F1E3C6"
+     }
+    ],
+    "yatak_yukseklik": 27,
+    "yatak_ad": "Golden Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "otel_tipi",
+    "dayanikli",
+    "sert",
+    "orta_sert",
+    "ekonomik"
+   ],
+   "ad": "Golden Prime-S Set (yatak + baza + başlık)",
+   "sekil": "Golden Yatak (27 cm) + baza (33 cm, ahşap konik ayak) + çerçeveli dolgulu panel başlık (~115 cm), kahve"
+  },
+  {
+   "kategori": "SET",
+   "model": "OVIEDO-S SET",
+   "aile": "OVIEDO",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (antrasit)",
+   "dolgu": "bonel yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; başlık: dikey dikişli şerit panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#4B5563",
+    "havuzlu": false,
+    "stil": "dikey_serit",
+    "baslik_yukseklik": 115,
+    "ayak": "ahsap",
+    "baza_yukseklik": 32,
+    "biye": false,
+    "renk_adi": "Antrasit",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E7E5E4"
+     },
+     {
+      "ad": "Ortopedik sert sünger",
+      "cm": 3,
+      "renk": "#FDBA74"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E7E5E4"
+     }
+    ],
+    "yatak_yukseklik": 26,
+    "yatak_ad": "Oviedo Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "sert",
+    "orta_sert",
+    "dayanikli",
+    "ekonomik"
+   ],
+   "ad": "Oviedo-S Set (yatak + baza + başlık)",
+   "sekil": "Oviedo Yatak (26 cm) + baza (32 cm, ahşap konik ayak) + dikey dikişli şerit panel başlık (~115 cm), antrasit"
+  },
+  {
+   "kategori": "SET",
+   "model": "COMFORT BALANCE-S SET",
+   "aile": "COMFORT BALANCE",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (lacivert)",
+   "dolgu": "bonel yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; başlık: dikey dikişli şerit panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#1E3A5F",
+    "havuzlu": false,
+    "stil": "dikey_serit",
+    "baslik_yukseklik": 120,
+    "ayak": "metal",
+    "baza_yukseklik": 33,
+    "biye": false,
+    "renk_adi": "Lacivert",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E9E4F0"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E9E4F0"
+     }
+    ],
+    "yatak_yukseklik": 26,
+    "yatak_ad": "Comfort Balance Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "sert",
+    "orta_sert",
+    "dayanikli",
+    "ekonomik"
+   ],
+   "ad": "Comfort Balance-S Set (yatak + baza + başlık)",
+   "sekil": "Comfort Balance Yatak (26 cm) + baza (33 cm, metal ayak) + dikey dikişli şerit panel başlık (~120 cm), lacivert"
+  },
+  {
+   "kategori": "SET",
+   "model": "DOZY SET",
+   "aile": "DOZY",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (pudra)",
+   "dolgu": "bonel yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; küçük ebatlar: genç/çocuk odası; başlık: üstü oval, yumuşak hatlı panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#E3BDBD",
+    "havuzlu": false,
+    "stil": "yuvarlak",
+    "baslik_yukseklik": 105,
+    "ayak": "ahsap",
+    "baza_yukseklik": 28,
+    "biye": false,
+    "renk_adi": "Pudra",
+    "katmanlar": [
+     {
+      "ad": "Yumuşak örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FCE7F3"
+     },
+     {
+      "ad": "Standart sünger",
+      "cm": 2,
+      "renk": "#FDE68A"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 13,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Yumuşak örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FCE7F3"
+     }
+    ],
+    "yatak_yukseklik": 23,
+    "yatak_ad": "Dozy Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "genc_odasi",
+    "sert",
+    "orta_sert",
+    "dayanikli",
+    "ekonomik"
+   ],
+   "ad": "Dozy Set (yatak + baza + başlık)",
+   "sekil": "Dozy Yatak (23 cm) + baza (28 cm, ahşap konik ayak) + üstü oval, yumuşak hatlı panel başlık (~105 cm), pudra"
+  },
+  {
+   "kategori": "SET",
+   "model": "SILVER VOYAGE SET",
+   "aile": "SILVER VOYAGE",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (gümüş)",
+   "dolgu": "bonel yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; gümüş iyonlu (antibakteriyel) yüzey; başlık: dikey dikişli şerit panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#BFC4CC",
+    "havuzlu": false,
+    "stil": "dikey_serit",
+    "baslik_yukseklik": 120,
+    "ayak": "metal",
+    "baza_yukseklik": 33,
+    "biye": false,
+    "renk_adi": "Gümüş",
+    "katmanlar": [
+     {
+      "ad": "Gümüş iyonlu kumaş + kapitone",
+      "cm": 3,
+      "renk": "#D1D5DB"
+     },
+     {
+      "ad": "Konfor süngeri",
+      "cm": 3,
+      "renk": "#FDE68A"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Gümüş iyonlu kumaş + kapitone",
+      "cm": 3,
+      "renk": "#D1D5DB"
+     }
+    ],
+    "yatak_yukseklik": 26,
+    "yatak_ad": "Silver Voyage Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "antibakteriyel",
+    "hijyen",
+    "sert",
+    "orta_sert",
+    "dayanikli",
+    "ekonomik"
+   ],
+   "ad": "Silver Voyage Set (yatak + baza + başlık)",
+   "sekil": "Silver Voyage Yatak (26 cm) + baza (33 cm, metal ayak) + dikey dikişli şerit panel başlık (~120 cm), gümüş"
+  },
+  {
+   "kategori": "SET",
+   "model": "FRESH CELL PRIME SET",
+   "aile": "FRESH CELL PRIME",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (açık gri)",
+   "dolgu": "bonel yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; hava kanallı, nefes alan yapı; başlık: yatay dikişli şerit panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#CBD0D8",
+    "havuzlu": false,
+    "stil": "yatay_serit",
+    "baslik_yukseklik": 120,
+    "ayak": "metal",
+    "baza_yukseklik": 33,
+    "biye": false,
+    "renk_adi": "Açık gri",
+    "katmanlar": [
+     {
+      "ad": "Hava kanallı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E0F2FE"
+     },
+     {
+      "ad": "Delikli (hava kanallı) sünger",
+      "cm": 4,
+      "renk": "#A7F3D0"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Hava kanallı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E0F2FE"
+     }
+    ],
+    "yatak_yukseklik": 27,
+    "yatak_ad": "Fresh Cell Prime Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "nefes_alir",
+    "serin",
+    "sert",
+    "orta_sert",
+    "dayanikli",
+    "ekonomik"
+   ],
+   "ad": "Fresh Cell Prime Set (yatak + baza + başlık)",
+   "sekil": "Fresh Cell Prime Yatak (27 cm) + baza (33 cm, metal ayak) + yatay dikişli şerit panel başlık (~120 cm), açık gri"
+  },
+  {
+   "kategori": "SET",
+   "model": "SLEEPURE SET",
+   "aile": "SLEEPURE",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (vizon)",
+   "dolgu": "paket yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; başlık: üç parçalı dolgulu panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#A89A8A",
+    "havuzlu": false,
+    "stil": "panel3",
+    "baslik_yukseklik": 120,
+    "ayak": "ahsap",
+    "baza_yukseklik": 34,
+    "biye": false,
+    "renk_adi": "Vizon",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EDE9FE"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EDE9FE"
+     }
+    ],
+    "yatak_yukseklik": 27,
+    "yatak_ad": "Sleepure Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "orta_sert",
+    "hareket_izolasyonu",
+    "ekonomik"
+   ],
+   "ad": "Sleepure Set (yatak + baza + başlık)",
+   "sekil": "Sleepure Yatak (27 cm) + baza (34 cm, ahşap konik ayak) + üç parçalı dolgulu panel başlık (~120 cm), vizon"
+  },
+  {
+   "kategori": "SET",
+   "model": "THERM-ALL SET",
+   "aile": "THERM-ALL",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (taş gri)",
+   "dolgu": "paket yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; ısı dengeleyici yüzey; başlık: üç parçalı dolgulu panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#A8A29E",
+    "havuzlu": false,
+    "stil": "panel3",
+    "baslik_yukseklik": 120,
+    "ayak": "metal",
+    "baza_yukseklik": 34,
+    "biye": false,
+    "renk_adi": "Taş gri",
+    "katmanlar": [
+     {
+      "ad": "Termo kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E0E7FF"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 4,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Termo kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E0E7FF"
+     }
+    ],
+    "yatak_yukseklik": 28,
+    "yatak_ad": "Therm-All Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "isi_dengeleyici",
+    "orta_sert",
+    "hareket_izolasyonu",
+    "ekonomik"
+   ],
+   "ad": "Therm-All Set (yatak + baza + başlık)",
+   "sekil": "Therm-All Yatak (28 cm) + baza (34 cm, metal ayak) + üç parçalı dolgulu panel başlık (~120 cm), taş gri"
+  },
+  {
+   "kategori": "SET",
+   "model": "THERMO CONTROL BEYAZ/ANTRASIT SET",
+   "aile": "THERMO CONTROL BEYAZ/ANTRASIT",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (antrasit)",
+   "dolgu": "bonel yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; ısı düzenleyici (termo) kumaş; başlık: dikey dikişli şerit panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#374151",
+    "havuzlu": false,
+    "stil": "dikey_serit",
+    "baslik_yukseklik": 125,
+    "ayak": "metal",
+    "baza_yukseklik": 35,
+    "biye": true,
+    "renk_adi": "Antrasit",
+    "katmanlar": [
+     {
+      "ad": "Termo kumaş (beyaz yüz: yaz) + kapitone",
+      "cm": 3,
+      "renk": "#F8FAFC"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Termo kumaş (antrasit yüz: kış) + kapitone",
+      "cm": 3,
+      "renk": "#374151"
+     }
+    ],
+    "yatak_yukseklik": 26,
+    "yatak_ad": "Thermo Control Beyaz/Antrasit Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "isi_dengeleyici",
+    "terletmez",
+    "sert",
+    "orta_sert",
+    "dayanikli",
+    "ekonomik"
+   ],
+   "ad": "Thermo Control Beyaz/Antrasit Set (yatak + baza + başlık)",
+   "sekil": "Thermo Control Beyaz/Antrasit Yatak (26 cm) + baza (35 cm, metal ayak) + dikey dikişli şerit panel başlık (~125 cm), antrasit"
+  },
+  {
+   "kategori": "SET",
+   "model": "BAMBOO SLEEP SET",
+   "aile": "BAMBOO SLEEP",
+   "segment": "Orta",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (yeşil-gri)",
+   "dolgu": "bonel yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; bambu katkılı yüzey: antibakteriyel, nem çeker; başlık: dikey dikişli şerit panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#A3B19B",
+    "havuzlu": false,
+    "stil": "dikey_serit",
+    "baslik_yukseklik": 125,
+    "ayak": "ahsap",
+    "baza_yukseklik": 35,
+    "biye": false,
+    "renk_adi": "Yeşil-gri",
+    "katmanlar": [
+     {
+      "ad": "Bambu katkılı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#DCFCE7"
+     },
+     {
+      "ad": "Bambu elyaf vatka",
+      "cm": 2,
+      "renk": "#BBF7D0"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bambu katkılı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#DCFCE7"
+     }
+    ],
+    "yatak_yukseklik": 28,
+    "yatak_ad": "Bamboo Sleep Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "antibakteriyel",
+    "nem_ceker",
+    "serin",
+    "sert",
+    "orta_sert",
+    "dayanikli"
+   ],
+   "ad": "Bamboo Sleep Set (yatak + baza + başlık)",
+   "sekil": "Bamboo Sleep Yatak (28 cm) + baza (35 cm, ahşap konik ayak) + dikey dikişli şerit panel başlık (~125 cm), yeşil-gri"
+  },
+  {
+   "kategori": "SET",
+   "model": "SERENITY SET",
+   "aile": "SERENITY",
+   "segment": "Ekonomik",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (gül kurusu)",
+   "dolgu": "paket yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; rahatlatıcı konfor serisi; başlık: düğmeli kapitone (chesterfield) panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#B98389",
+    "havuzlu": false,
+    "stil": "kapitone",
+    "baslik_yukseklik": 125,
+    "ayak": "ahsap",
+    "baza_yukseklik": 34,
+    "biye": true,
+    "renk_adi": "Gül kurusu",
+    "katmanlar": [
+     {
+      "ad": "Yumuşak dokulu kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FDE2E4"
+     },
+     {
+      "ad": "Yumuşak konfor süngeri",
+      "cm": 4,
+      "renk": "#FBCFE8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Yumuşak dokulu kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FDE2E4"
+     }
+    ],
+    "yatak_yukseklik": 28,
+    "yatak_ad": "Serenity Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "rahatlatici",
+    "orta_sert",
+    "hareket_izolasyonu",
+    "ekonomik"
+   ],
+   "ad": "Serenity Set (yatak + baza + başlık)",
+   "sekil": "Serenity Yatak (28 cm) + baza (34 cm, ahşap konik ayak) + düğmeli kapitone (chesterfield) panel başlık (~125 cm), gül kurusu"
+  },
+  {
+   "kategori": "SET",
+   "model": "CLIMEXTRA SET",
+   "aile": "CLIMEXTRA",
+   "segment": "Orta",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (petrol mavisi)",
+   "dolgu": "paket yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; ısı düzenleyici yüzey, terletmez; başlık: yatay dikişli şerit panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#2F5D6B",
+    "havuzlu": false,
+    "stil": "yatay_serit",
+    "baslik_yukseklik": 125,
+    "ayak": "metal",
+    "baza_yukseklik": 35,
+    "biye": false,
+    "renk_adi": "Petrol mavisi",
+    "katmanlar": [
+     {
+      "ad": "PCM ısı düzenleyici kumaş + kapitone",
+      "cm": 3,
+      "renk": "#DBEAFE"
+     },
+     {
+      "ad": "Jel sünger",
+      "cm": 3,
+      "renk": "#93C5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 2,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "PCM ısı düzenleyici kumaş + kapitone",
+      "cm": 3,
+      "renk": "#DBEAFE"
+     }
+    ],
+    "yatak_yukseklik": 29,
+    "yatak_ad": "Climextra Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "isi_dengeleyici",
+    "terletmez",
+    "serin",
+    "orta_sert",
+    "hareket_izolasyonu"
+   ],
+   "ad": "Climextra Set (yatak + baza + başlık)",
+   "sekil": "Climextra Yatak (29 cm) + baza (35 cm, metal ayak) + yatay dikişli şerit panel başlık (~125 cm), petrol mavisi"
+  },
+  {
+   "kategori": "SET",
+   "model": "BOHEMELA SET",
+   "aile": "BOHEMELA",
+   "segment": "Orta",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (krem)",
+   "dolgu": "paket yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; başlık: yanları kanatlı, saran form",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#E8DFCC",
+    "havuzlu": false,
+    "stil": "kanatli",
+    "baslik_yukseklik": 125,
+    "ayak": "ahsap",
+    "baza_yukseklik": 34,
+    "biye": true,
+    "renk_adi": "Krem",
+    "katmanlar": [
+     {
+      "ad": "Desenli jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F3E8FF"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 4,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Konfor süngeri",
+      "cm": 2,
+      "renk": "#FDE68A"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Desenli jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F3E8FF"
+     }
+    ],
+    "yatak_yukseklik": 30,
+    "yatak_ad": "Bohemela Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "orta_sert",
+    "hareket_izolasyonu"
+   ],
+   "ad": "Bohemela Set (yatak + baza + başlık)",
+   "sekil": "Bohemela Yatak (30 cm) + baza (34 cm, ahşap konik ayak) + yanları kanatlı, saran form başlık (~125 cm), krem"
+  },
+  {
+   "kategori": "SET",
+   "model": "KAPOK NATUREL SET",
+   "aile": "KAPOK NATUREL",
+   "segment": "Orta",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (kum)",
+   "dolgu": "paket yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; kapok lifi: doğal, alerjiye dost; başlık: üç parçalı dolgulu panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#E0D2B4",
+    "havuzlu": false,
+    "stil": "panel3",
+    "baslik_yukseklik": 125,
+    "ayak": "ahsap",
+    "baza_yukseklik": 35,
+    "biye": false,
+    "renk_adi": "Kum",
+    "katmanlar": [
+     {
+      "ad": "Kapok elyaflı doğal kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FBF3DB"
+     },
+     {
+      "ad": "Kapok elyaf katmanı",
+      "cm": 3,
+      "renk": "#FEF3C7"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 15,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Kapok elyaflı doğal kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FBF3DB"
+     }
+    ],
+    "yatak_yukseklik": 29,
+    "yatak_ad": "Kapok Naturel Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "dogal",
+    "alerji_dostu",
+    "orta_sert",
+    "hareket_izolasyonu"
+   ],
+   "ad": "Kapok Naturel Set (yatak + baza + başlık)",
+   "sekil": "Kapok Naturel Yatak (29 cm) + baza (35 cm, ahşap konik ayak) + üç parçalı dolgulu panel başlık (~125 cm), kum"
+  },
+  {
+   "kategori": "SET",
+   "model": "CLIMA NATUREL PRIME SET",
+   "aile": "CLIMA NATUREL",
+   "segment": "Orta",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (doğal bej)",
+   "dolgu": "paket yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; doğal ve ısı dengeleyici yüzey; başlık: çerçeveli dolgulu panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#D6C7AE",
+    "havuzlu": false,
+    "stil": "cerceveli",
+    "baslik_yukseklik": 125,
+    "ayak": "ahsap",
+    "baza_yukseklik": 35,
+    "biye": false,
+    "renk_adi": "Doğal bej",
+    "katmanlar": [
+     {
+      "ad": "Pamuk-yün doğal kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F5F5DC"
+     },
+     {
+      "ad": "Yün vatka",
+      "cm": 2,
+      "renk": "#FAFAF0"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 15,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Pamuk-yün doğal kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F5F5DC"
+     }
+    ],
+    "yatak_yukseklik": 28,
+    "yatak_ad": "Clima Naturel Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "isi_dengeleyici",
+    "dogal",
+    "orta_sert",
+    "hareket_izolasyonu"
+   ],
+   "ad": "Clima Naturel Prime Set (yatak + baza + başlık)",
+   "sekil": "Clima Naturel Yatak (28 cm) + baza (35 cm, ahşap konik ayak) + çerçeveli dolgulu panel başlık (~125 cm), doğal bej"
+  },
+  {
+   "kategori": "SET",
+   "model": "COTTON MASTER SET",
+   "aile": "COTTON MASTER",
+   "segment": "Orta",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (ekru)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; pamuk ağırlıklı yüzey; başlık: çerçeveli dolgulu panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#EAE2CF",
+    "havuzlu": false,
+    "stil": "cerceveli",
+    "baslik_yukseklik": 125,
+    "ayak": "ahsap",
+    "baza_yukseklik": 35,
+    "biye": true,
+    "renk_adi": "Ekru",
+    "katmanlar": [
+     {
+      "ad": "Organik pamuk kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FFFBEB"
+     },
+     {
+      "ad": "Pamuk vatka",
+      "cm": 2,
+      "renk": "#FEF9C3"
+     },
+     {
+      "ad": "Visco",
+      "cm": 3,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Organik pamuk kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FFFBEB"
+     }
+    ],
+    "yatak_yukseklik": 32,
+    "yatak_ad": "Cotton Master Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "dogal",
+    "nefes_alir",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu"
+   ],
+   "ad": "Cotton Master Set (yatak + baza + başlık)",
+   "sekil": "Cotton Master Yatak (32 cm) + baza (35 cm, ahşap konik ayak) + çerçeveli dolgulu panel başlık (~125 cm), ekru"
+  },
+  {
+   "kategori": "SET",
+   "model": "NIRVANA ZEN SET",
+   "aile": "NIRVANA ZEN",
+   "segment": "Orta",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (adaçayı yeşili)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; rahatlatıcı konfor serisi; başlık: yanları kanatlı, saran form",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#8DA78E",
+    "havuzlu": false,
+    "stil": "kanatli",
+    "baslik_yukseklik": 125,
+    "ayak": "ahsap",
+    "baza_yukseklik": 35,
+    "biye": true,
+    "renk_adi": "Adaçayı yeşili",
+    "katmanlar": [
+     {
+      "ad": "Yumuşak örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#ECFDF5"
+     },
+     {
+      "ad": "Visco",
+      "cm": 3,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "Yumuşak konfor süngeri",
+      "cm": 3,
+      "renk": "#FBCFE8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Yumuşak örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#ECFDF5"
+     }
+    ],
+    "yatak_yukseklik": 30,
+    "yatak_ad": "Nirvana Zen Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "rahatlatici",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu"
+   ],
+   "ad": "Nirvana Zen Set (yatak + baza + başlık)",
+   "sekil": "Nirvana Zen Yatak (30 cm) + baza (35 cm, ahşap konik ayak) + yanları kanatlı, saran form başlık (~125 cm), adaçayı yeşili"
+  },
+  {
+   "kategori": "SET",
+   "model": "MAGNASAND THERAPY SET",
+   "aile": "MAGNASAND THERAPY",
+   "segment": "Orta",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (mürdüm)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; mineral/manyetik terapi yüzeyi; başlık: düğmeli kapitone (chesterfield) panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#5B3A55",
+    "havuzlu": false,
+    "stil": "kapitone",
+    "baslik_yukseklik": 130,
+    "ayak": "metal",
+    "baza_yukseklik": 36,
+    "biye": true,
+    "renk_adi": "Mürdüm",
+    "katmanlar": [
+     {
+      "ad": "Manyetik mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#D9D3E8"
+     },
+     {
+      "ad": "Visco",
+      "cm": 5,
+      "renk": "#A78BFA"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Manyetik mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#D9D3E8"
+     }
+    ],
+    "yatak_yukseklik": 32,
+    "yatak_ad": "Magnasand Therapy Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "terapi",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu"
+   ],
+   "ad": "Magnasand Therapy Set (yatak + baza + başlık)",
+   "sekil": "Magnasand Therapy Yatak (32 cm) + baza (36 cm, metal ayak) + düğmeli kapitone (chesterfield) panel başlık (~130 cm), mürdüm"
+  },
+  {
+   "kategori": "SET",
+   "model": "BORJEN SET",
+   "aile": "BORJEN",
+   "segment": "Orta",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (lavanta)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; bor mineralli, antibakteriyel yüzey; başlık: düğmeli kapitone (chesterfield) panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#9C8DB5",
+    "havuzlu": false,
+    "stil": "kapitone",
+    "baslik_yukseklik": 130,
+    "ayak": "metal",
+    "baza_yukseklik": 36,
+    "biye": true,
+    "renk_adi": "Lavanta",
+    "katmanlar": [
+     {
+      "ad": "Bor mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E8E4F3"
+     },
+     {
+      "ad": "Visco",
+      "cm": 4,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bor mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E8E4F3"
+     }
+    ],
+    "yatak_yukseklik": 31,
+    "yatak_ad": "Borjen Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "antibakteriyel",
+    "hijyen",
+    "terapi",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu"
+   ],
+   "ad": "Borjen Set (yatak + baza + başlık)",
+   "sekil": "Borjen Yatak (31 cm) + baza (36 cm, metal ayak) + düğmeli kapitone (chesterfield) panel başlık (~130 cm), lavanta"
+  },
+  {
+   "kategori": "SET",
+   "model": "BLACKSAND SET",
+   "aile": "BLACKSAND",
+   "segment": "Orta",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (siyah)",
+   "dolgu": "paket yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; volkanik kum mineralli yüzey; başlık: yatay dikişli şerit panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#1F2937",
+    "havuzlu": false,
+    "stil": "yatay_serit",
+    "baslik_yukseklik": 130,
+    "ayak": "metal",
+    "baza_yukseklik": 36,
+    "biye": true,
+    "renk_adi": "Siyah",
+    "katmanlar": [
+     {
+      "ad": "Volkanik kum mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#3F3F46"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 4,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Volkanik kum mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#3F3F46"
+     }
+    ],
+    "yatak_yukseklik": 28,
+    "yatak_ad": "Blacksand Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "terapi",
+    "isi_dengeleyici",
+    "orta_sert",
+    "hareket_izolasyonu"
+   ],
+   "ad": "Blacksand Set (yatak + baza + başlık)",
+   "sekil": "Blacksand Yatak (28 cm) + baza (36 cm, metal ayak) + yatay dikişli şerit panel başlık (~130 cm), siyah"
+  },
+  {
+   "kategori": "SET",
+   "model": "CAPPADOCIA NATURA SET",
+   "aile": "CAPPADOCIA NATURA",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (toprak)",
+   "dolgu": "paket yaylı yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; doğal içerikli yüzey; başlık: çerçeveli dolgulu panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#B07D5B",
+    "havuzlu": false,
+    "stil": "cerceveli",
+    "baslik_yukseklik": 130,
+    "ayak": "ahsap",
+    "baza_yukseklik": 36,
+    "biye": false,
+    "renk_adi": "Toprak",
+    "katmanlar": [
+     {
+      "ad": "Doğal kil katkılı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E7D3BE"
+     },
+     {
+      "ad": "Doğal lateks",
+      "cm": 3,
+      "renk": "#FEF08A"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Doğal kil katkılı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E7D3BE"
+     }
+    ],
+    "yatak_yukseklik": 30,
+    "yatak_ad": "Cappadocia Natura Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "dogal",
+    "alerji_dostu",
+    "orta_sert",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Cappadocia Natura Set (yatak + baza + başlık)",
+   "sekil": "Cappadocia Natura Yatak (30 cm) + baza (36 cm, ahşap konik ayak) + çerçeveli dolgulu panel başlık (~130 cm), toprak"
+  },
+  {
+   "kategori": "SET",
+   "model": "VISCOFRESH EXCLUSIVE SET",
+   "aile": "VISCOFRESH EXCLUSIVE",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (buz mavisi)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; hava kanallı, nefes alan yapı; serin tutan visco serisi; başlık: yanları kanatlı, saran form",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#A9C4D6",
+    "havuzlu": false,
+    "stil": "kanatli",
+    "baslik_yukseklik": 130,
+    "ayak": "metal",
+    "baza_yukseklik": 36,
+    "biye": true,
+    "renk_adi": "Buz mavisi",
+    "katmanlar": [
+     {
+      "ad": "Serin Tencel kumaş + kapitone",
+      "cm": 3,
+      "renk": "#CFFAFE"
+     },
+     {
+      "ad": "Jel visco",
+      "cm": 5,
+      "renk": "#93C5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Serin Tencel kumaş + kapitone",
+      "cm": 3,
+      "renk": "#CFFAFE"
+     }
+    ],
+    "yatak_yukseklik": 32,
+    "yatak_ad": "Viscofresh Exclusive Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "nefes_alir",
+    "serin",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Viscofresh Exclusive Set (yatak + baza + başlık)",
+   "sekil": "Viscofresh Exclusive Yatak (32 cm) + baza (36 cm, metal ayak) + yanları kanatlı, saran form başlık (~130 cm), buz mavisi"
+  },
+  {
+   "kategori": "SET",
+   "model": "BIOSALT LAMBA HEDIYELI SET",
+   "aile": "BIOSALT",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (tuz beyazı)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; tuz mineralli yüzey; başlık: düğmeli kapitone (chesterfield) panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#F1EEE8",
+    "havuzlu": false,
+    "stil": "kapitone",
+    "baslik_yukseklik": 135,
+    "ayak": "ahsap",
+    "baza_yukseklik": 36,
+    "biye": true,
+    "renk_adi": "Tuz beyazı",
+    "katmanlar": [
+     {
+      "ad": "Tuz mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F1EEE9"
+     },
+     {
+      "ad": "Visco",
+      "cm": 4,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 4,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Tuz mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F1EEE9"
+     }
+    ],
+    "yatak_yukseklik": 32,
+    "yatak_ad": "Biosalt Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "terapi",
+    "nem_ceker",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Biosalt Set (yatak + baza + başlık)",
+   "sekil": "Biosalt Yatak (32 cm) + baza (36 cm, ahşap konik ayak) + düğmeli kapitone (chesterfield) panel başlık (~135 cm), tuz beyazı"
+  },
+  {
+   "kategori": "SET",
+   "model": "COMFIZONE SET",
+   "aile": "COMFIZONE",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (gece mavisi)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; başlık: düğmeli kapitone (chesterfield) panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#1E2A4A",
+    "havuzlu": false,
+    "stil": "kapitone",
+    "baslik_yukseklik": 140,
+    "ayak": "gizli",
+    "baza_yukseklik": 38,
+    "biye": true,
+    "renk_adi": "Gece mavisi",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E0F2FE"
+     },
+     {
+      "ad": "Visco",
+      "cm": 4,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Mikro paket yay",
+      "cm": 3,
+      "renk": "#A1A1AA"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "7 bölgeli paket yay",
+      "cm": 16,
+      "renk": "#475569"
+     },
+     {
+      "ad": "Alt kumaş (tek taraflı)",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     }
+    ],
+    "yatak_yukseklik": 31,
+    "yatak_ad": "Comfizone Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Comfizone Set (yatak + baza + başlık)",
+   "sekil": "Comfizone Yatak (31 cm) + baza (38 cm, gizli (içe çekik) ayak) + düğmeli kapitone (chesterfield) panel başlık (~140 cm), gece mavisi"
+  },
+  {
+   "kategori": "SET",
+   "model": "CLIMA NATUREL PRIME HVZ SET",
+   "aile": "CLIMA NATUREL",
+   "segment": "Orta",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (doğal bej)",
+   "dolgu": "paket yaylı yatak + havuzlu (depolamalı) baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; doğal ve ısı dengeleyici yüzey; başlık: çerçeveli dolgulu panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#D6C7AE",
+    "havuzlu": true,
+    "stil": "cerceveli",
+    "baslik_yukseklik": 125,
+    "ayak": "ahsap",
+    "baza_yukseklik": 35,
+    "biye": false,
+    "renk_adi": "Doğal bej",
+    "katmanlar": [
+     {
+      "ad": "Pamuk-yün doğal kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F5F5DC"
+     },
+     {
+      "ad": "Yün vatka",
+      "cm": 2,
+      "renk": "#FAFAF0"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 15,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Pamuk-yün doğal kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F5F5DC"
+     }
+    ],
+    "yatak_yukseklik": 28,
+    "yatak_ad": "Clima Naturel Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "depolama",
+    "isi_dengeleyici",
+    "dogal",
+    "orta_sert",
+    "hareket_izolasyonu"
+   ],
+   "ad": "Clima Naturel Prime HVZ Set (yatak + baza + başlık)",
+   "sekil": "Clima Naturel Yatak (28 cm) + havuzlu baza (35 cm, ahşap konik ayak) + çerçeveli dolgulu panel başlık (~125 cm), doğal bej"
+  },
+  {
+   "kategori": "SET",
+   "model": "COTTON MASTER HVZ SET",
+   "aile": "COTTON MASTER",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (ekru)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + havuzlu (depolamalı) baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; pamuk ağırlıklı yüzey; başlık: çerçeveli dolgulu panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#EAE2CF",
+    "havuzlu": true,
+    "stil": "cerceveli",
+    "baslik_yukseklik": 125,
+    "ayak": "ahsap",
+    "baza_yukseklik": 35,
+    "biye": true,
+    "renk_adi": "Ekru",
+    "katmanlar": [
+     {
+      "ad": "Organik pamuk kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FFFBEB"
+     },
+     {
+      "ad": "Pamuk vatka",
+      "cm": 2,
+      "renk": "#FEF9C3"
+     },
+     {
+      "ad": "Visco",
+      "cm": 3,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Organik pamuk kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FFFBEB"
+     }
+    ],
+    "yatak_yukseklik": 32,
+    "yatak_ad": "Cotton Master Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "depolama",
+    "dogal",
+    "nefes_alir",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Cotton Master HVZ Set (yatak + baza + başlık)",
+   "sekil": "Cotton Master Yatak (32 cm) + havuzlu baza (35 cm, ahşap konik ayak) + çerçeveli dolgulu panel başlık (~125 cm), ekru"
+  },
+  {
+   "kategori": "SET",
+   "model": "NIRVANA ZEN HVZ SET",
+   "aile": "NIRVANA ZEN",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (adaçayı yeşili)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + havuzlu (depolamalı) baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; rahatlatıcı konfor serisi; başlık: yanları kanatlı, saran form",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#8DA78E",
+    "havuzlu": true,
+    "stil": "kanatli",
+    "baslik_yukseklik": 125,
+    "ayak": "ahsap",
+    "baza_yukseklik": 35,
+    "biye": true,
+    "renk_adi": "Adaçayı yeşili",
+    "katmanlar": [
+     {
+      "ad": "Yumuşak örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#ECFDF5"
+     },
+     {
+      "ad": "Visco",
+      "cm": 3,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "Yumuşak konfor süngeri",
+      "cm": 3,
+      "renk": "#FBCFE8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Yumuşak örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#ECFDF5"
+     }
+    ],
+    "yatak_yukseklik": 30,
+    "yatak_ad": "Nirvana Zen Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "depolama",
+    "rahatlatici",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Nirvana Zen HVZ Set (yatak + baza + başlık)",
+   "sekil": "Nirvana Zen Yatak (30 cm) + havuzlu baza (35 cm, ahşap konik ayak) + yanları kanatlı, saran form başlık (~125 cm), adaçayı yeşili"
+  },
+  {
+   "kategori": "SET",
+   "model": "MAGNASAND THERAPY HVZ SET",
+   "aile": "MAGNASAND THERAPY",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (mürdüm)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + havuzlu (depolamalı) baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; mineral/manyetik terapi yüzeyi; başlık: düğmeli kapitone (chesterfield) panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#5B3A55",
+    "havuzlu": true,
+    "stil": "kapitone",
+    "baslik_yukseklik": 130,
+    "ayak": "metal",
+    "baza_yukseklik": 36,
+    "biye": true,
+    "renk_adi": "Mürdüm",
+    "katmanlar": [
+     {
+      "ad": "Manyetik mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#D9D3E8"
+     },
+     {
+      "ad": "Visco",
+      "cm": 5,
+      "renk": "#A78BFA"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Manyetik mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#D9D3E8"
+     }
+    ],
+    "yatak_yukseklik": 32,
+    "yatak_ad": "Magnasand Therapy Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "depolama",
+    "terapi",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Magnasand Therapy HVZ Set (yatak + baza + başlık)",
+   "sekil": "Magnasand Therapy Yatak (32 cm) + havuzlu baza (36 cm, metal ayak) + düğmeli kapitone (chesterfield) panel başlık (~130 cm), mürdüm"
+  },
+  {
+   "kategori": "SET",
+   "model": "BORJEN HVZ SET",
+   "aile": "BORJEN",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (lavanta)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + havuzlu (depolamalı) baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; bor mineralli, antibakteriyel yüzey; başlık: düğmeli kapitone (chesterfield) panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#9C8DB5",
+    "havuzlu": true,
+    "stil": "kapitone",
+    "baslik_yukseklik": 130,
+    "ayak": "metal",
+    "baza_yukseklik": 36,
+    "biye": true,
+    "renk_adi": "Lavanta",
+    "katmanlar": [
+     {
+      "ad": "Bor mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E8E4F3"
+     },
+     {
+      "ad": "Visco",
+      "cm": 4,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bor mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E8E4F3"
+     }
+    ],
+    "yatak_yukseklik": 31,
+    "yatak_ad": "Borjen Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "depolama",
+    "antibakteriyel",
+    "hijyen",
+    "terapi",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Borjen HVZ Set (yatak + baza + başlık)",
+   "sekil": "Borjen Yatak (31 cm) + havuzlu baza (36 cm, metal ayak) + düğmeli kapitone (chesterfield) panel başlık (~130 cm), lavanta"
+  },
+  {
+   "kategori": "SET",
+   "model": "COMFIZONE HVZ SET",
+   "aile": "COMFIZONE",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (gece mavisi)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + havuzlu (depolamalı) baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; başlık: düğmeli kapitone (chesterfield) panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#1E2A4A",
+    "havuzlu": true,
+    "stil": "kapitone",
+    "baslik_yukseklik": 140,
+    "ayak": "gizli",
+    "baza_yukseklik": 38,
+    "biye": true,
+    "renk_adi": "Gece mavisi",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E0F2FE"
+     },
+     {
+      "ad": "Visco",
+      "cm": 4,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Mikro paket yay",
+      "cm": 3,
+      "renk": "#A1A1AA"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "7 bölgeli paket yay",
+      "cm": 16,
+      "renk": "#475569"
+     },
+     {
+      "ad": "Alt kumaş (tek taraflı)",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     }
+    ],
+    "yatak_yukseklik": 31,
+    "yatak_ad": "Comfizone Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "depolama",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Comfizone HVZ Set (yatak + baza + başlık)",
+   "sekil": "Comfizone Yatak (31 cm) + havuzlu baza (38 cm, gizli (içe çekik) ayak) + düğmeli kapitone (chesterfield) panel başlık (~140 cm), gece mavisi"
+  },
+  {
+   "kategori": "SET",
+   "model": "VANILLA DREAM HVZ SOFT SET",
+   "aile": "VANILLA DREAM",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (vanilya)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + havuzlu (depolamalı) baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; başlık: yanları kanatlı, saran form",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#F0E2C3",
+    "havuzlu": true,
+    "stil": "kanatli",
+    "baslik_yukseklik": 140,
+    "ayak": "gizli",
+    "baza_yukseklik": 38,
+    "biye": true,
+    "renk_adi": "Vanilya",
+    "katmanlar": [
+     {
+      "ad": "Kaşmir dokulu soft kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FDF2F8"
+     },
+     {
+      "ad": "Pillow-top yastık katmanı",
+      "cm": 5,
+      "renk": "#FCE7F3"
+     },
+     {
+      "ad": "Visco",
+      "cm": 4,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Mikro paket yay",
+      "cm": 3,
+      "renk": "#A1A1AA"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 15,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Alt kumaş (tek taraflı)",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     }
+    ],
+    "yatak_yukseklik": 35,
+    "yatak_ad": "Vanilla Dream Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "depolama",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Vanilla Dream HVZ Soft Set (yatak + baza + başlık)",
+   "sekil": "Vanilla Dream Yatak (35 cm) + havuzlu baza (38 cm, gizli (içe çekik) ayak) + yanları kanatlı, saran form başlık (~140 cm), vanilya"
+  },
+  {
+   "kategori": "SET",
+   "model": "VANILLA DREAM HVZ LOOP SET",
+   "aile": "VANILLA DREAM",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (vanilya)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + havuzlu (depolamalı) baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; başlık: yanları kanatlı, saran form",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#F0E2C3",
+    "havuzlu": true,
+    "stil": "kanatli",
+    "baslik_yukseklik": 140,
+    "ayak": "gizli",
+    "baza_yukseklik": 38,
+    "biye": true,
+    "renk_adi": "Vanilya",
+    "katmanlar": [
+     {
+      "ad": "Kaşmir dokulu soft kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FDF2F8"
+     },
+     {
+      "ad": "Pillow-top yastık katmanı",
+      "cm": 5,
+      "renk": "#FCE7F3"
+     },
+     {
+      "ad": "Visco",
+      "cm": 4,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Mikro paket yay",
+      "cm": 3,
+      "renk": "#A1A1AA"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 15,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Alt kumaş (tek taraflı)",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     }
+    ],
+    "yatak_yukseklik": 35,
+    "yatak_ad": "Vanilla Dream Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "depolama",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Vanilla Dream HVZ Loop Set (yatak + baza + başlık)",
+   "sekil": "Vanilla Dream Yatak (35 cm) + havuzlu baza (38 cm, gizli (içe çekik) ayak) + yanları kanatlı, saran form başlık (~140 cm), vanilya"
+  },
+  {
+   "kategori": "SET",
+   "model": "LATEX MASTER HVZ SET",
+   "aile": "LATEX MASTER",
+   "segment": "Üst",
+   "kumas": "Yatak: jakar/fonksiyonel kumaş; baza ve başlık: döşemelik kumaş (konyak)",
+   "dolgu": "paket yay + visco/lateks konforlu yatak + havuzlu (depolamalı) baza + dolgulu başlık",
+   "alt_katman": "Aynı seriden üç parça",
+   "ozellikler": "Yatak, baza ve başlık tek seferde; renk ve ölçü uyumu hazır; lateks konfor katmanı; başlık: çerçeveli dolgulu panel",
+   "onizleme": {
+    "tur": "set",
+    "yukseklik": 26,
+    "renk": "#8B5A2B",
+    "havuzlu": true,
+    "stil": "cerceveli",
+    "baslik_yukseklik": 140,
+    "ayak": "gizli",
+    "baza_yukseklik": 38,
+    "biye": true,
+    "renk_adi": "Konyak",
+    "katmanlar": [
+     {
+      "ad": "Lateks uyumlu örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FEFCE8"
+     },
+     {
+      "ad": "Doğal lateks",
+      "cm": 6,
+      "renk": "#FEF08A"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Lateks uyumlu örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FEFCE8"
+     }
+    ],
+    "yatak_yukseklik": 33,
+    "yatak_ad": "Latex Master Yatak"
+   },
+   "etiketler": [
+    "takim",
+    "komple_set",
+    "depolama",
+    "lateks",
+    "nefes_alir",
+    "esnek",
+    "ortopedik",
+    "yumusak",
+    "hareket_izolasyonu",
+    "premium"
+   ],
+   "ad": "Latex Master HVZ Set (yatak + baza + başlık)",
+   "sekil": "Latex Master Yatak (33 cm) + havuzlu baza (38 cm, gizli (içe çekik) ayak) + çerçeveli dolgulu panel başlık (~140 cm), konyak"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "KATLANIR YATAK VE SOMYA",
+   "aile": "KATLANIR YATAK VE SOMYA",
+   "segment": "Orta",
+   "kumas": "Örme kumaş (tek taraflı)",
+   "dolgu": "Yüksek dansiteli sünger 12 cm + Metal somya 6 cm",
+   "alt_katman": "Toplam yükseklik 22 cm; 8 cm sert sünger kenar desteği; tek taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-sert. Katlanabilir metal somya üzerinde süngerli yatak; misafir ve dar alanlar için",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 22,
+    "renk": "#E5E7EB",
+    "katmanlar": [
+     {
+      "ad": "Örme kumaş",
+      "cm": 2,
+      "renk": "#E5E7EB"
+     },
+     {
+      "ad": "Yüksek dansiteli sünger",
+      "cm": 12,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Örme kumaş",
+      "cm": 2,
+      "renk": "#E5E7EB"
+     },
+     {
+      "ad": "Metal somya",
+      "cm": 6,
+      "renk": "#6B7280"
+     }
+    ],
+    "yapi": "paket"
+   },
+   "etiketler": [
+    "orta_sert"
+   ],
+   "ad": "Katlanır Yatak ve Somya",
+   "sekil": "Toplam 22 cm; 4 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "FORNEA",
+   "aile": "FORNEA",
+   "segment": "Ekonomik",
+   "kumas": "Örme jakar kumaş (çift taraflı)",
+   "dolgu": "Bonel yay 16 cm",
+   "alt_katman": "Toplam yükseklik 24 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Sert. Sağlam bonel yay gövdesi, dayanıklı ve ekonomik",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 24,
+    "renk": "#EDE9DF",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EDE9DF"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 16,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EDE9DF"
+     }
+    ],
+    "yapi": "bonel"
+   },
+   "etiketler": [
+    "dayanikli",
+    "cift_tarafli",
+    "yay_bonel",
+    "sert",
+    "ekonomik"
+   ],
+   "ad": "Fornea Yatak",
+   "sekil": "Toplam 24 cm; 5 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "PINEDA",
+   "aile": "PINEDA",
+   "segment": "Ekonomik",
+   "kumas": "Örme jakar kumaş (çift taraflı)",
+   "dolgu": "Standart sünger 2 cm + Bonel yay 15 cm",
+   "alt_katman": "Toplam yükseklik 25 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Sert. Sağlam bonel yay gövdesi, dayanıklı ve ekonomik",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 25,
+    "renk": "#EEE7DA",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EEE7DA"
+     },
+     {
+      "ad": "Standart sünger",
+      "cm": 2,
+      "renk": "#FDE68A"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EEE7DA"
+     }
+    ],
+    "yapi": "bonel"
+   },
+   "etiketler": [
+    "dayanikli",
+    "cift_tarafli",
+    "yay_bonel",
+    "sert",
+    "ekonomik"
+   ],
+   "ad": "Pineda Yatak",
+   "sekil": "Toplam 25 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "OVIEDO",
+   "aile": "OVIEDO",
+   "segment": "Ekonomik",
+   "kumas": "Örme jakar kumaş (çift taraflı)",
+   "dolgu": "Ortopedik sert sünger 3 cm + Bonel yay 15 cm",
+   "alt_katman": "Toplam yükseklik 26 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Sert (ortopedik). Sağlam bonel yay gövdesi, dayanıklı ve ekonomik",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 26,
+    "renk": "#E7E5E4",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E7E5E4"
+     },
+     {
+      "ad": "Ortopedik sert sünger",
+      "cm": 3,
+      "renk": "#FDBA74"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E7E5E4"
+     }
+    ],
+    "yapi": "bonel"
+   },
+   "etiketler": [
+    "dayanikli",
+    "cift_tarafli",
+    "yay_bonel",
+    "sert",
+    "ortopedik",
+    "ekonomik"
+   ],
+   "ad": "Oviedo Yatak",
+   "sekil": "Toplam 26 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "GOLDEN",
+   "aile": "GOLDEN",
+   "segment": "Ekonomik",
+   "kumas": "Dayanıklı jakar kumaş (çift taraflı)",
+   "dolgu": "Sert destek süngeri 3 cm + Güçlendirilmiş bonel yay 16 cm",
+   "alt_katman": "Toplam yükseklik 27 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Sert. Sağlam bonel yay gövdesi, dayanıklı ve ekonomik; yoğun kullanıma uygun (otel tipi)",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 27,
+    "renk": "#F1E3C6",
+    "katmanlar": [
+     {
+      "ad": "Dayanıklı jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F1E3C6"
+     },
+     {
+      "ad": "Sert destek süngeri",
+      "cm": 3,
+      "renk": "#FB923C"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Güçlendirilmiş bonel yay",
+      "cm": 16,
+      "renk": "#78716C"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Dayanıklı jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F1E3C6"
+     }
+    ],
+    "yapi": "bonel"
+   },
+   "etiketler": [
+    "dayanikli",
+    "cift_tarafli",
+    "yay_bonel",
+    "otel_tipi",
+    "sert",
+    "ekonomik"
+   ],
+   "ad": "Golden Yatak",
+   "sekil": "Toplam 27 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "COMFORT BALANCE",
+   "aile": "COMFORT BALANCE",
+   "segment": "Ekonomik",
+   "kumas": "Örme jakar kumaş (çift taraflı)",
+   "dolgu": "HR sünger 3 cm + Bonel yay 15 cm",
+   "alt_katman": "Toplam yükseklik 26 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-sert. Sağlam bonel yay gövdesi, dayanıklı ve ekonomik",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 26,
+    "renk": "#E9E4F0",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E9E4F0"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E9E4F0"
+     }
+    ],
+    "yapi": "bonel"
+   },
+   "etiketler": [
+    "dayanikli",
+    "cift_tarafli",
+    "yay_bonel",
+    "orta_sert",
+    "ekonomik"
+   ],
+   "ad": "Comfort Balance Yatak",
+   "sekil": "Toplam 26 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "DOZY",
+   "aile": "DOZY",
+   "segment": "Ekonomik",
+   "kumas": "Yumuşak örme kumaş (çift taraflı)",
+   "dolgu": "Standart sünger 2 cm + Bonel yay 13 cm",
+   "alt_katman": "Toplam yükseklik 23 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-sert. Sağlam bonel yay gövdesi, dayanıklı ve ekonomik; küçük ebatlar: genç/çocuk odası",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 23,
+    "renk": "#FCE7F3",
+    "katmanlar": [
+     {
+      "ad": "Yumuşak örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FCE7F3"
+     },
+     {
+      "ad": "Standart sünger",
+      "cm": 2,
+      "renk": "#FDE68A"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 13,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Yumuşak örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FCE7F3"
+     }
+    ],
+    "yapi": "bonel"
+   },
+   "etiketler": [
+    "dayanikli",
+    "cift_tarafli",
+    "yay_bonel",
+    "genc_odasi",
+    "orta_sert",
+    "ekonomik"
+   ],
+   "ad": "Dozy Yatak",
+   "sekil": "Toplam 23 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "SILVER VOYAGE",
+   "aile": "SILVER VOYAGE",
+   "segment": "Ekonomik",
+   "kumas": "Gümüş iyonlu kumaş (çift taraflı)",
+   "dolgu": "Konfor süngeri 3 cm + Bonel yay 15 cm",
+   "alt_katman": "Toplam yükseklik 26 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-sert. Sağlam bonel yay gövdesi, dayanıklı ve ekonomik; gümüş iyonlu (antibakteriyel) yüzey",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 26,
+    "renk": "#D1D5DB",
+    "katmanlar": [
+     {
+      "ad": "Gümüş iyonlu kumaş + kapitone",
+      "cm": 3,
+      "renk": "#D1D5DB"
+     },
+     {
+      "ad": "Konfor süngeri",
+      "cm": 3,
+      "renk": "#FDE68A"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Gümüş iyonlu kumaş + kapitone",
+      "cm": 3,
+      "renk": "#D1D5DB"
+     }
+    ],
+    "yapi": "bonel"
+   },
+   "etiketler": [
+    "dayanikli",
+    "cift_tarafli",
+    "yay_bonel",
+    "antibakteriyel",
+    "hijyen",
+    "orta_sert",
+    "ekonomik"
+   ],
+   "ad": "Silver Voyage Yatak",
+   "sekil": "Toplam 26 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "BAMBOO SLEEP",
+   "aile": "BAMBOO SLEEP",
+   "segment": "Ekonomik",
+   "kumas": "Bambu katkılı kumaş (çift taraflı)",
+   "dolgu": "Bambu elyaf vatka 2 cm + HR sünger 3 cm + Bonel yay 15 cm",
+   "alt_katman": "Toplam yükseklik 28 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-sert. Sağlam bonel yay gövdesi, dayanıklı ve ekonomik; bambu katkılı yüzey: antibakteriyel, nem çeker",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 28,
+    "renk": "#DCFCE7",
+    "katmanlar": [
+     {
+      "ad": "Bambu katkılı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#DCFCE7"
+     },
+     {
+      "ad": "Bambu elyaf vatka",
+      "cm": 2,
+      "renk": "#BBF7D0"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bambu katkılı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#DCFCE7"
+     }
+    ],
+    "yapi": "bonel"
+   },
+   "etiketler": [
+    "dayanikli",
+    "cift_tarafli",
+    "yay_bonel",
+    "antibakteriyel",
+    "nem_ceker",
+    "serin",
+    "orta_sert",
+    "ekonomik"
+   ],
+   "ad": "Bamboo Sleep Yatak",
+   "sekil": "Toplam 28 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "THERMO CONTROL BEYAZ/ANTRASIT",
+   "aile": "THERMO CONTROL BEYAZ/ANTRASIT",
+   "segment": "Ekonomik",
+   "kumas": "Termo kumaş (beyaz yüz: yaz) / Termo kumaş (antrasit yüz: kış)",
+   "dolgu": "HR sünger 3 cm + Bonel yay 15 cm",
+   "alt_katman": "Toplam yükseklik 26 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-sert. Sağlam bonel yay gövdesi, dayanıklı ve ekonomik; ısı düzenleyici (termo) kumaş",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 26,
+    "renk": "#F8FAFC",
+    "katmanlar": [
+     {
+      "ad": "Termo kumaş (beyaz yüz: yaz) + kapitone",
+      "cm": 3,
+      "renk": "#F8FAFC"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Termo kumaş (antrasit yüz: kış) + kapitone",
+      "cm": 3,
+      "renk": "#374151"
+     }
+    ],
+    "yapi": "bonel"
+   },
+   "etiketler": [
+    "dayanikli",
+    "cift_tarafli",
+    "yay_bonel",
+    "isi_dengeleyici",
+    "terletmez",
+    "orta_sert",
+    "dort_mevsim",
+    "ekonomik"
+   ],
+   "ad": "Thermo Control Beyaz/Antrasit Yatak",
+   "sekil": "Toplam 26 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "FRESH CELL PRIME",
+   "aile": "FRESH CELL PRIME",
+   "segment": "Ekonomik",
+   "kumas": "Hava kanallı kumaş (çift taraflı)",
+   "dolgu": "Delikli (hava kanallı) sünger 4 cm + Bonel yay 15 cm",
+   "alt_katman": "Toplam yükseklik 27 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-sert. Sağlam bonel yay gövdesi, dayanıklı ve ekonomik; hava kanallı, nefes alan yapı",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 27,
+    "renk": "#E0F2FE",
+    "katmanlar": [
+     {
+      "ad": "Hava kanallı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E0F2FE"
+     },
+     {
+      "ad": "Delikli (hava kanallı) sünger",
+      "cm": 4,
+      "renk": "#A7F3D0"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bonel yay",
+      "cm": 15,
+      "renk": "#94A3B8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Hava kanallı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E0F2FE"
+     }
+    ],
+    "yapi": "bonel"
+   },
+   "etiketler": [
+    "dayanikli",
+    "cift_tarafli",
+    "yay_bonel",
+    "nefes_alir",
+    "serin",
+    "orta_sert",
+    "ekonomik"
+   ],
+   "ad": "Fresh Cell Prime Yatak",
+   "sekil": "Toplam 27 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "SLEEPURE",
+   "aile": "SLEEPURE",
+   "segment": "Orta",
+   "kumas": "Örme jakar kumaş (çift taraflı)",
+   "dolgu": "HR sünger 3 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 27 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-sert. Her yay ayrı çalışır; vücuda uyum sağlar, eşin hareketini azaltır",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 27,
+    "renk": "#EDE9FE",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EDE9FE"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#EDE9FE"
+     }
+    ],
+    "yapi": "paket"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "orta_sert",
+    "cift_tarafli"
+   ],
+   "ad": "Sleepure Yatak",
+   "sekil": "Toplam 27 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "KAPOK NATUREL",
+   "aile": "KAPOK NATUREL",
+   "segment": "Orta",
+   "kumas": "Kapok elyaflı doğal kumaş (çift taraflı)",
+   "dolgu": "Kapok elyaf katmanı 3 cm + HR sünger 3 cm + Paket yay 15 cm",
+   "alt_katman": "Toplam yükseklik 29 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta. Her yay ayrı çalışır; vücuda uyum sağlar, eşin hareketini azaltır; kapok lifi: doğal, alerjiye dost",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 29,
+    "renk": "#FBF3DB",
+    "katmanlar": [
+     {
+      "ad": "Kapok elyaflı doğal kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FBF3DB"
+     },
+     {
+      "ad": "Kapok elyaf katmanı",
+      "cm": 3,
+      "renk": "#FEF3C7"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 15,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Kapok elyaflı doğal kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FBF3DB"
+     }
+    ],
+    "yapi": "paket"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "dogal",
+    "alerji_dostu",
+    "orta_sert",
+    "cift_tarafli"
+   ],
+   "ad": "Kapok Naturel Yatak",
+   "sekil": "Toplam 29 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "CLIMEXTRA",
+   "aile": "CLIMEXTRA",
+   "segment": "Orta",
+   "kumas": "PCM ısı düzenleyici kumaş (çift taraflı)",
+   "dolgu": "Jel sünger 3 cm + HR sünger 2 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 29 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta. Her yay ayrı çalışır; vücuda uyum sağlar, eşin hareketini azaltır; ısı düzenleyici yüzey, terletmez",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 29,
+    "renk": "#DBEAFE",
+    "katmanlar": [
+     {
+      "ad": "PCM ısı düzenleyici kumaş + kapitone",
+      "cm": 3,
+      "renk": "#DBEAFE"
+     },
+     {
+      "ad": "Jel sünger",
+      "cm": 3,
+      "renk": "#93C5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 2,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "PCM ısı düzenleyici kumaş + kapitone",
+      "cm": 3,
+      "renk": "#DBEAFE"
+     }
+    ],
+    "yapi": "paket"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "isi_dengeleyici",
+    "terletmez",
+    "serin",
+    "orta_sert",
+    "cift_tarafli"
+   ],
+   "ad": "Climextra Yatak",
+   "sekil": "Toplam 29 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "THERM-ALL",
+   "aile": "THERM-ALL",
+   "segment": "Orta",
+   "kumas": "Termo kumaş (çift taraflı)",
+   "dolgu": "HR sünger 4 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 28 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-sert. Her yay ayrı çalışır; vücuda uyum sağlar, eşin hareketini azaltır; ısı dengeleyici yüzey",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 28,
+    "renk": "#E0E7FF",
+    "katmanlar": [
+     {
+      "ad": "Termo kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E0E7FF"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 4,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Termo kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E0E7FF"
+     }
+    ],
+    "yapi": "paket"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "isi_dengeleyici",
+    "orta_sert",
+    "cift_tarafli"
+   ],
+   "ad": "Therm-All Yatak",
+   "sekil": "Toplam 28 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "CLIMA NATUREL",
+   "aile": "CLIMA NATUREL",
+   "segment": "Orta",
+   "kumas": "Pamuk-yün doğal kumaş (çift taraflı)",
+   "dolgu": "Yün vatka 2 cm + HR sünger 3 cm + Paket yay 15 cm",
+   "alt_katman": "Toplam yükseklik 28 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta. Her yay ayrı çalışır; vücuda uyum sağlar, eşin hareketini azaltır; doğal ve ısı dengeleyici yüzey",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 28,
+    "renk": "#F5F5DC",
+    "katmanlar": [
+     {
+      "ad": "Pamuk-yün doğal kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F5F5DC"
+     },
+     {
+      "ad": "Yün vatka",
+      "cm": 2,
+      "renk": "#FAFAF0"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 15,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Pamuk-yün doğal kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F5F5DC"
+     }
+    ],
+    "yapi": "paket"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "isi_dengeleyici",
+    "dogal",
+    "orta_sert",
+    "cift_tarafli"
+   ],
+   "ad": "Clima Naturel Yatak",
+   "sekil": "Toplam 28 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "BOHEMELA",
+   "aile": "BOHEMELA",
+   "segment": "Orta",
+   "kumas": "Desenli jakar kumaş (çift taraflı)",
+   "dolgu": "HR sünger 4 cm + Konfor süngeri 2 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 30 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta. Her yay ayrı çalışır; vücuda uyum sağlar, eşin hareketini azaltır",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 30,
+    "renk": "#F3E8FF",
+    "katmanlar": [
+     {
+      "ad": "Desenli jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F3E8FF"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 4,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Konfor süngeri",
+      "cm": 2,
+      "renk": "#FDE68A"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Desenli jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F3E8FF"
+     }
+    ],
+    "yapi": "paket"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "orta_sert",
+    "cift_tarafli"
+   ],
+   "ad": "Bohemela Yatak",
+   "sekil": "Toplam 30 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "BLACKSAND",
+   "aile": "BLACKSAND",
+   "segment": "Orta",
+   "kumas": "Volkanik kum mineralli kumaş (çift taraflı)",
+   "dolgu": "HR sünger 4 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 28 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-sert. Her yay ayrı çalışır; vücuda uyum sağlar, eşin hareketini azaltır; volkanik kum mineralli yüzey",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 28,
+    "renk": "#3F3F46",
+    "katmanlar": [
+     {
+      "ad": "Volkanik kum mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#3F3F46"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 4,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Volkanik kum mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#3F3F46"
+     }
+    ],
+    "yapi": "paket"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "terapi",
+    "isi_dengeleyici",
+    "orta_sert",
+    "cift_tarafli"
+   ],
+   "ad": "Blacksand Yatak",
+   "sekil": "Toplam 28 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "SERENITY",
+   "aile": "SERENITY",
+   "segment": "Orta",
+   "kumas": "Yumuşak dokulu kumaş (çift taraflı)",
+   "dolgu": "Yumuşak konfor süngeri 4 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 28 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-yumuşak. Her yay ayrı çalışır; vücuda uyum sağlar, eşin hareketini azaltır; rahatlatıcı konfor serisi",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 28,
+    "renk": "#FDE2E4",
+    "katmanlar": [
+     {
+      "ad": "Yumuşak dokulu kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FDE2E4"
+     },
+     {
+      "ad": "Yumuşak konfor süngeri",
+      "cm": 4,
+      "renk": "#FBCFE8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Yumuşak dokulu kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FDE2E4"
+     }
+    ],
+    "yapi": "paket"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "rahatlatici",
+    "yumusak",
+    "cift_tarafli"
+   ],
+   "ad": "Serenity Yatak",
+   "sekil": "Toplam 28 cm; 6 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "CAPPADOCIA NATURA",
+   "aile": "CAPPADOCIA NATURA",
+   "segment": "Orta",
+   "kumas": "Doğal kil katkılı kumaş (çift taraflı)",
+   "dolgu": "Doğal lateks 3 cm + HR sünger 3 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 30 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta. Her yay ayrı çalışır; vücuda uyum sağlar, eşin hareketini azaltır; doğal içerikli yüzey",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 30,
+    "renk": "#E7D3BE",
+    "katmanlar": [
+     {
+      "ad": "Doğal kil katkılı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E7D3BE"
+     },
+     {
+      "ad": "Doğal lateks",
+      "cm": 3,
+      "renk": "#FEF08A"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Doğal kil katkılı kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E7D3BE"
+     }
+    ],
+    "yapi": "paket"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "dogal",
+    "alerji_dostu",
+    "orta_sert",
+    "lateks",
+    "cift_tarafli"
+   ],
+   "ad": "Cappadocia Natura Yatak",
+   "sekil": "Toplam 30 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "BORJEN",
+   "aile": "BORJEN",
+   "segment": "Üst",
+   "kumas": "Bor mineralli kumaş (çift taraflı)",
+   "dolgu": "Visco 4 cm + HR sünger 3 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 31 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-yumuşak. Visco/lateks konfor katmanı vücudu sarar; ortopedik destek, hareket yalıtımı; bor mineralli, antibakteriyel yüzey",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 31,
+    "renk": "#E8E4F3",
+    "katmanlar": [
+     {
+      "ad": "Bor mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E8E4F3"
+     },
+     {
+      "ad": "Visco",
+      "cm": 4,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Bor mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E8E4F3"
+     }
+    ],
+    "yapi": "visco"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "antibakteriyel",
+    "hijyen",
+    "terapi",
+    "yumusak",
+    "visco",
+    "cift_tarafli",
+    "premium"
+   ],
+   "ad": "Borjen Yatak",
+   "sekil": "Toplam 31 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "MAGNASAND THERAPY",
+   "aile": "MAGNASAND THERAPY",
+   "segment": "Üst",
+   "kumas": "Manyetik mineralli kumaş (çift taraflı)",
+   "dolgu": "Visco 5 cm + HR sünger 3 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 32 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-yumuşak. Visco/lateks konfor katmanı vücudu sarar; ortopedik destek, hareket yalıtımı; mineral/manyetik terapi yüzeyi",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 32,
+    "renk": "#D9D3E8",
+    "katmanlar": [
+     {
+      "ad": "Manyetik mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#D9D3E8"
+     },
+     {
+      "ad": "Visco",
+      "cm": 5,
+      "renk": "#A78BFA"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Manyetik mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#D9D3E8"
+     }
+    ],
+    "yapi": "visco"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "terapi",
+    "yumusak",
+    "visco",
+    "ortopedik",
+    "cift_tarafli",
+    "premium"
+   ],
+   "ad": "Magnasand Therapy Yatak",
+   "sekil": "Toplam 32 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "NIRVANA ZEN",
+   "aile": "NIRVANA ZEN",
+   "segment": "Üst",
+   "kumas": "Yumuşak örme kumaş (çift taraflı)",
+   "dolgu": "Visco 3 cm + Yumuşak konfor süngeri 3 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 30 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Yumuşak. Visco/lateks konfor katmanı vücudu sarar; ortopedik destek, hareket yalıtımı; rahatlatıcı konfor serisi",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 30,
+    "renk": "#ECFDF5",
+    "katmanlar": [
+     {
+      "ad": "Yumuşak örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#ECFDF5"
+     },
+     {
+      "ad": "Visco",
+      "cm": 3,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "Yumuşak konfor süngeri",
+      "cm": 3,
+      "renk": "#FBCFE8"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Yumuşak örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#ECFDF5"
+     }
+    ],
+    "yapi": "visco"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "rahatlatici",
+    "yumusak",
+    "visco",
+    "cift_tarafli",
+    "premium"
+   ],
+   "ad": "Nirvana Zen Yatak",
+   "sekil": "Toplam 30 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "COTTON MASTER",
+   "aile": "COTTON MASTER",
+   "segment": "Üst",
+   "kumas": "Organik pamuk kumaş (çift taraflı)",
+   "dolgu": "Pamuk vatka 2 cm + Visco 3 cm + HR sünger 3 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 32 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta. Visco/lateks konfor katmanı vücudu sarar; ortopedik destek, hareket yalıtımı; pamuk ağırlıklı yüzey",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 32,
+    "renk": "#FFFBEB",
+    "katmanlar": [
+     {
+      "ad": "Organik pamuk kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FFFBEB"
+     },
+     {
+      "ad": "Pamuk vatka",
+      "cm": 2,
+      "renk": "#FEF9C3"
+     },
+     {
+      "ad": "Visco",
+      "cm": 3,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Organik pamuk kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FFFBEB"
+     }
+    ],
+    "yapi": "visco"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "dogal",
+    "nefes_alir",
+    "orta_sert",
+    "visco",
+    "cift_tarafli",
+    "premium"
+   ],
+   "ad": "Cotton Master Yatak",
+   "sekil": "Toplam 32 cm; 8 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "BIOSALT - LAMBA HEDIYELI",
+   "aile": "BIOSALT",
+   "segment": "Üst",
+   "kumas": "Tuz mineralli kumaş (çift taraflı)",
+   "dolgu": "Visco 4 cm + HR sünger 4 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 32 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-yumuşak. Visco/lateks konfor katmanı vücudu sarar; ortopedik destek, hareket yalıtımı; tuz mineralli yüzey",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 32,
+    "renk": "#F1EEE9",
+    "katmanlar": [
+     {
+      "ad": "Tuz mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F1EEE9"
+     },
+     {
+      "ad": "Visco",
+      "cm": 4,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 4,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Tuz mineralli kumaş + kapitone",
+      "cm": 3,
+      "renk": "#F1EEE9"
+     }
+    ],
+    "yapi": "visco"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "terapi",
+    "nem_ceker",
+    "yumusak",
+    "visco",
+    "cift_tarafli",
+    "premium"
+   ],
+   "ad": "Biosalt Yatak",
+   "sekil": "Toplam 32 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "VANILLA DREAM",
+   "aile": "VANILLA DREAM",
+   "segment": "Üst",
+   "kumas": "Kaşmir dokulu soft kumaş (tek taraflı)",
+   "dolgu": "Pillow-top yastık katmanı 5 cm + Visco 4 cm + HR sünger 3 cm + Mikro paket yay 3 cm + Paket yay 15 cm",
+   "alt_katman": "Toplam yükseklik 35 cm; 8 cm sert sünger kenar desteği; tek taraflı kullanım",
+   "ozellikler": "Sertlik: Yumuşak. Visco/lateks konfor katmanı vücudu sarar; ortopedik destek, hareket yalıtımı",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 35,
+    "renk": "#FDF2F8",
+    "katmanlar": [
+     {
+      "ad": "Kaşmir dokulu soft kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FDF2F8"
+     },
+     {
+      "ad": "Pillow-top yastık katmanı",
+      "cm": 5,
+      "renk": "#FCE7F3"
+     },
+     {
+      "ad": "Visco",
+      "cm": 4,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Mikro paket yay",
+      "cm": 3,
+      "renk": "#A1A1AA"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 15,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Alt kumaş (tek taraflı)",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     }
+    ],
+    "yapi": "visco"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "yumusak",
+    "visco",
+    "premium"
+   ],
+   "ad": "Vanilla Dream Yatak",
+   "sekil": "Toplam 35 cm; 8 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "VISCOFRESH EXCLUSIVE",
+   "aile": "VISCOFRESH EXCLUSIVE",
+   "segment": "Üst",
+   "kumas": "Serin Tencel kumaş (çift taraflı)",
+   "dolgu": "Jel visco 5 cm + HR sünger 3 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 32 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta-yumuşak. Visco/lateks konfor katmanı vücudu sarar; ortopedik destek, hareket yalıtımı; hava kanallı, nefes alan yapı; serin tutan visco serisi",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 32,
+    "renk": "#CFFAFE",
+    "katmanlar": [
+     {
+      "ad": "Serin Tencel kumaş + kapitone",
+      "cm": 3,
+      "renk": "#CFFAFE"
+     },
+     {
+      "ad": "Jel visco",
+      "cm": 5,
+      "renk": "#93C5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Serin Tencel kumaş + kapitone",
+      "cm": 3,
+      "renk": "#CFFAFE"
+     }
+    ],
+    "yapi": "visco"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "nefes_alir",
+    "serin",
+    "yumusak",
+    "visco",
+    "terletmez",
+    "cift_tarafli",
+    "premium"
+   ],
+   "ad": "Viscofresh Exclusive Yatak",
+   "sekil": "Toplam 32 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "COMFIZONE",
+   "aile": "COMFIZONE",
+   "segment": "Üst",
+   "kumas": "Örme jakar kumaş (tek taraflı)",
+   "dolgu": "Visco 4 cm + HR sünger 3 cm + Mikro paket yay 3 cm + 7 bölgeli paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 31 cm; 8 cm sert sünger kenar desteği; tek taraflı kullanım",
+   "ozellikler": "Sertlik: Orta (bölgesel destek). Visco/lateks konfor katmanı vücudu sarar; ortopedik destek, hareket yalıtımı",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 31,
+    "renk": "#E0F2FE",
+    "katmanlar": [
+     {
+      "ad": "Örme jakar kumaş + kapitone",
+      "cm": 3,
+      "renk": "#E0F2FE"
+     },
+     {
+      "ad": "Visco",
+      "cm": 4,
+      "renk": "#C4B5FD"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Mikro paket yay",
+      "cm": 3,
+      "renk": "#A1A1AA"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "7 bölgeli paket yay",
+      "cm": 16,
+      "renk": "#475569"
+     },
+     {
+      "ad": "Alt kumaş (tek taraflı)",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     }
+    ],
+    "yapi": "visco"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "orta_sert",
+    "visco",
+    "ortopedik",
+    "premium"
+   ],
+   "ad": "Comfizone Yatak",
+   "sekil": "Toplam 31 cm; 7 katman"
+  },
+  {
+   "kategori": "YATAK",
+   "model": "LATEX MASTER",
+   "aile": "LATEX MASTER",
+   "segment": "Üst",
+   "kumas": "Lateks uyumlu örme kumaş (çift taraflı)",
+   "dolgu": "Doğal lateks 6 cm + HR sünger 3 cm + Paket yay 16 cm",
+   "alt_katman": "Toplam yükseklik 33 cm; 8 cm sert sünger kenar desteği; çift taraflı kullanım",
+   "ozellikler": "Sertlik: Orta (esnek). Visco/lateks konfor katmanı vücudu sarar; ortopedik destek, hareket yalıtımı; lateks konfor katmanı",
+   "onizleme": {
+    "tur": "yatak",
+    "yukseklik": 33,
+    "renk": "#FEFCE8",
+    "katmanlar": [
+     {
+      "ad": "Lateks uyumlu örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FEFCE8"
+     },
+     {
+      "ad": "Doğal lateks",
+      "cm": 6,
+      "renk": "#FEF08A"
+     },
+     {
+      "ad": "HR sünger",
+      "cm": 3,
+      "renk": "#FCD34D"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Paket yay",
+      "cm": 16,
+      "renk": "#64748B"
+     },
+     {
+      "ad": "Keçe",
+      "cm": 1,
+      "renk": "#9CA3AF"
+     },
+     {
+      "ad": "Lateks uyumlu örme kumaş + kapitone",
+      "cm": 3,
+      "renk": "#FEFCE8"
+     }
+    ],
+    "yapi": "visco"
+   },
+   "etiketler": [
+    "hareket_izolasyonu",
+    "vucuda_uyum",
+    "yay_paket",
+    "nefes_alir",
+    "esnek",
+    "lateks",
+    "ortopedik",
+    "cift_tarafli",
+    "premium"
+   ],
+   "ad": "Latex Master Yatak",
+   "sekil": "Toplam 33 cm; 7 katman"
+  }
+ ],
+ "kaynak_yatak": "Yatak/baza/başlık yapı bilgileri SmartCost bileşen reçetesinden (segment bazlı tahmin) ve ürün adından türetilmiştir; kesin yapı için üretici teknik föyü doğrulanmalıdır."
+}

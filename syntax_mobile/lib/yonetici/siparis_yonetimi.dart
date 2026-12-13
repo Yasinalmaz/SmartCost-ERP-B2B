@@ -139,10 +139,14 @@ class _SiparisYonetimiState extends State<SiparisYonetimi> {
                               icon: const Icon(Icons.visibility_outlined),
                               onPressed: () => siparisDetayGoster(context, s),
                             ),
-                            IconButton(
+                            PopupMenuButton<bool>(
                               tooltip: 'PDF',
                               icon: const Icon(Icons.picture_as_pdf_outlined, color: kirmizi),
-                              onPressed: () => Api.pdfAc(s['id'] as int),
+                              onSelected: (musteri) => Api.pdfAc(s['id'] as int, musteriKopyasi: musteri),
+                              itemBuilder: (_) => const [
+                                PopupMenuItem(value: false, child: Text('İç rapor (maliyet ve kârlılık)')),
+                                PopupMenuItem(value: true, child: Text('Müşteri kopyası')),
+                              ],
                             ),
                           ])),
                         ]),
@@ -241,10 +245,15 @@ Future<void> siparisDetayGoster(BuildContext context, Map<String, dynamic> s) {
       ),
       actions: [
         TextButton(onPressed: () => Navigator.pop(c), child: const Text('Kapat')),
+        OutlinedButton.icon(
+          onPressed: () => Api.pdfAc(s['id'] as int, musteriKopyasi: true),
+          icon: const Icon(Icons.person_outline),
+          label: const Text('Müşteri kopyası'),
+        ),
         FilledButton.icon(
           onPressed: () => Api.pdfAc(s['id'] as int),
           icon: const Icon(Icons.picture_as_pdf_outlined),
-          label: const Text('PDF'),
+          label: const Text('İç rapor PDF'),
         ),
       ],
     ),
